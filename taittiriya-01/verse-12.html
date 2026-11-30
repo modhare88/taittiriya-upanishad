@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Taittirīya 1.5.3 — Śikṣāvallī — The Chapter on Study: “मह इति ब्रह्म। ब्रह्मणा वाव सर्वे वेदा महीयन्ते। भूरिति वै प्राणः। भुव इत्यपानः। सुवरिति व्यानः। मह…” — English and Marathi translation, word-by-word analysis and commentary. Taittirīya Upaniṣad Study.">
+<title>Taittirīya 1.5.3 — Śikṣāvallī — The Chapter on Study</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Taittirīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Taittirīya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Śikṣāvallī — The Chapter on Study</a><span>&rsaquo;</span>
+  <span class="here">Mantra 1.5.3</span>
+</div>
+<h1>Mantra 1.5.3</h1>
+<p class="meta">Vallī 1: Śikṣāvallī — The Chapter on Study &middot; शिक्षावल्ली &middot; Mantra 12 of 52</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 11 sentences (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">मह इति ब्रह्म। ब्रह्मणा वाव सर्वे वेदा महीयन्ते। भूरिति वै प्राणः। भुव इत्यपानः। सुवरिति व्यानः। मह इत्यन्नम्। अन्नेन वाव सर्वे प्राणा महीयन्ते। ता वा एताश्चतस्रश्चतुर्धा चतस्रश्चतस्रो व्याहृतयः। ता यो वेद। स वेद ब्रह्म। सर्वेऽस्मै देवा बलिमावहन्ति।।3।।</div>
+  <div class="verse-iast">maha iti brahma | brahmaṇā vāva sarve vedā mahīyante | bhūr iti vai prāṇaḥ | bhuva ity apānaḥ | suvar iti vyānaḥ | maha ity annam | annena vāva sarve prāṇā mahīyante | tā vā etāś catasraś caturdhā catasraś catasro vyāhṛtayaḥ | tā yo veda | sa veda brahma | sarve &#x27;smai devā balim āvahanti ||3||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">महः इति ब्रह्म। ब्रह्मणा वाव सर्वे वेदाः महीयन्ते। भूः इति वै प्राणः। भुवः इति अपानः। सुवः इति व्यानः। महः इति अन्नम्। अन्नेन वाव सर्वे प्राणाः महीयन्ते। ताः वा एताः चतस्रः चतुर्धा चतस्रः चतस्रः व्याहृतयः। ताः यः वेद। सः वेद ब्रह्म। सर्वे अस्मै देवाः बलिम् आवहन्ति॥३॥</div><div class="vig-iast">mahaḥ iti brahma | brahmaṇā vāva sarve vedāḥ mahīyante | bhūḥ iti vai prāṇaḥ | bhuvaḥ iti apānaḥ | suvaḥ iti vyānaḥ | mahaḥ iti annam | annena vāva sarve prāṇāḥ mahīyante | tāḥ vā etāḥ catasraḥ caturdhā catasraḥ catasraḥ vyāhṛtayaḥ | tāḥ yaḥ veda | saḥ veda brahma | sarve asmai devāḥ balim āvahanti ||3||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">महः इति ब्रह्म । ब्रह्मणा वाव सर्वे वेदाः महीयन्ते । भूः इति वै प्राणः । भुवः इति अपानः । सुवः इति व्यानः । महः इति अन्नम् । अन्नेन वाव सर्वे प्राणाः महीयन्ते । ताः वा एताः चतस्रः चतुर्धा चतस्रः चतस्रः व्याहृतयः । यः ताः वेद, सः ब्रह्म वेद । सर्वे देवाः अस्मै बलिम् आवहन्ति ॥</div><div class="vig-iast">mahaḥ iti brahma | brahmaṇā vāva sarve vedāḥ mahīyante | bhūḥ iti vai prāṇaḥ | bhuvaḥ iti apānaḥ | suvaḥ iti vyānaḥ | mahaḥ iti annam | annena vāva sarve prāṇāḥ mahīyante | tāḥ vā etāḥ catasraḥ caturdhā catasraḥ catasraḥ vyāhṛtayaḥ | yaḥ tāḥ veda, saḥ brahma veda | sarve devāḥ asmai balim āvahanti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Mahaḥ&#x27; is Brahman; by Brahman indeed all the Vedas are magnified. &#x27;Bhūr&#x27; is prāṇa; &#x27;bhuvaḥ&#x27; is apāna; &#x27;suvaḥ&#x27; is vyāna. &#x27;Mahaḥ&#x27; is food; by food indeed all the prāṇas are magnified. These four fours, then — the four vyāhṛtis, each fourfold. He who knows them knows Brahman. To him all the gods bring tribute.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;महः&#x27; हे ब्रह्म; ब्रह्माद्वारेच खरोखर सर्व वेदांची महती वाढते. &#x27;भूः&#x27; हा प्राण; &#x27;भुवः&#x27; हा अपान; &#x27;सुवः&#x27; हा व्यान. &#x27;महः&#x27; हे अन्न; अन्नाद्वारेच खरोखर सर्व प्राणांची महती वाढते. ह्या चार चतुष्के — चार व्याहृती, प्रत्येकी चार प्रकारच्या. त्यांना जो जाणतो तो ब्रह्म जाणतो. त्याला सर्व देव बली आणतात.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Śāṅkarabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>अस्य मन्त्रस्य भाष्यं १.५.१ इत्यत्र द्रष्टव्यम्।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The commentary on this mantra is to be seen under 1.5.1 (the bhāṣya there covers mantras 1.5.1–1.5.3 jointly).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ह्या मंत्राचे भाष्य 1.5.1 येथे पहावे (तेथील भाष्य 1.5.1–1.5.3 ह्या मंत्रांवर संयुक्तपणे आहे).</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मन्</span>
+    <span class="word-iast">brahman</span>
+  </div>
+  <div><span class="word-grammar">n. noun</span></div>
+  
+  <p class="word-meaning lang-en">Brahman, the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म, परमतत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">मह इति ब्रह्म ध्येयमुपदिश्यते।</div>
+    <div class="usage-iast">maha iti brahma dhyeyam upadiśyate।</div>
+    <div class="usage-meaning lang-en">&#x27;Mahaḥ&#x27; is taught as Brahman to be meditated upon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;महः&#x27; हे ब्रह्म ध्यान करण्याजोगे सांगितले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणः</span>
+    <span class="word-iast">prāṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">m. noun</span></div>
+  
+  <p class="word-meaning lang-en">vital breath</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राण</p>
+  <div class="word-usage">
+    <div class="deva">भूरिति प्राणो हृदि प्रतिष्ठितः।</div>
+    <div class="usage-iast">bhūr iti prāṇo hṛdi pratiṣṭhitaḥ।</div>
+    <div class="usage-meaning lang-en">&#x27;Bhūr&#x27; is prāṇa, established in the heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;भूः&#x27; हा प्राण हृदयात प्रतिष्ठित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपानः</span>
+    <span class="word-iast">apānaḥ</span>
+  </div>
+  <div><span class="word-grammar">m. noun</span></div>
+  
+  <p class="word-meaning lang-en">the downward breath</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपान</p>
+  <div class="word-usage">
+    <div class="deva">अपानोऽन्नं पाचयति शरीरं धारयति च।</div>
+    <div class="usage-iast">apāno &#x27;nnaṁ pācayati śarīraṁ dhārayati ca।</div>
+    <div class="usage-meaning lang-en">Apāna digests food and sustains the body.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपान अन्न पचवतो आणि शरीर धारण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यानः</span>
+    <span class="word-iast">vyānaḥ</span>
+  </div>
+  <div><span class="word-grammar">m. noun</span></div>
+  
+  <p class="word-meaning lang-en">the diffusive breath</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यान</p>
+  <div class="word-usage">
+    <div class="deva">व्यानः सर्वासु नाडीषु संचरति।</div>
+    <div class="usage-iast">vyānaḥ sarvāsu nāḍīṣu saṁcarati।</div>
+    <div class="usage-meaning lang-en">Vyāna moves through all the channels.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यान सर्व नाड्यांतून संचार करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नम्</span>
+    <span class="word-iast">annam</span>
+  </div>
+  <div><span class="word-grammar">n. noun</span></div>
+  
+  <p class="word-meaning lang-en">food</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्न</p>
+  <div class="word-usage">
+    <div class="deva">अन्नेन वाव सर्वे प्राणा महीयन्ते।</div>
+    <div class="usage-iast">annena vāva sarve prāṇā mahīyante।</div>
+    <div class="usage-meaning lang-en">By food indeed all the prāṇas are magnified.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नाद्वारेच खरोखर सर्व प्राण महान होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चतस्रः</span>
+    <span class="word-iast">catasraḥ</span>
+  </div>
+  <div><span class="word-grammar">numeral adj., f. pl.</span></div>
+  
+  <p class="word-meaning lang-en">four</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चार</p>
+  <div class="word-usage">
+    <div class="deva">चतस्रो व्याहृतय एकैकशश्चतुर्धा भवन्ति।</div>
+    <div class="usage-iast">catasro vyāhṛtaya ekaikaśaś caturdhā bhavanti।</div>
+    <div class="usage-meaning lang-en">The four vyāhṛtis are each fourfold.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चार व्याहृती प्रत्येकी चार प्रकारच्या होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चतुर्धा</span>
+    <span class="word-iast">caturdhā</span>
+  </div>
+  <div><span class="word-grammar">adv.</span></div>
+  
+  <p class="word-meaning lang-en">in four ways, fourfold</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चार प्रकारे</p>
+  <div class="word-usage">
+    <div class="deva">एका व्याहृतिश्चतुर्धा विभज्यते।</div>
+    <div class="usage-iast">ekā vyāhṛtiś caturdhā vibhajyate।</div>
+    <div class="usage-meaning lang-en">One vyāhṛti is divided fourfold.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक व्याहृती चार प्रकारे विभागली जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेद</span>
+    <span class="word-iast">veda</span>
+  </div>
+  <div><span class="word-grammar">verb, pr. 3rd sg.</span></div>
+  
+  <p class="word-meaning lang-en">knows</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणतो</p>
+  <div class="word-usage">
+    <div class="deva">ता यो वेद स वेद ब्रह्म।</div>
+    <div class="usage-iast">tā yo veda sa veda brahma।</div>
+    <div class="usage-meaning lang-en">He who knows them knows Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांना जो जाणतो तो ब्रह्म जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बलिः</span>
+    <span class="word-iast">baliḥ</span>
+  </div>
+  <div><span class="word-grammar">m. noun</span></div>
+  
+  <p class="word-meaning lang-en">tribute, offering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बली, भेट</p>
+  <div class="word-usage">
+    <div class="deva">सर्वे देवाः विदुषे बलिमावहन्ति।</div>
+    <div class="usage-iast">sarve devāḥ viduṣe balim āvahanti।</div>
+    <div class="usage-meaning lang-en">All the gods bring tribute to the knower.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व देव ज्ञानीला बली आणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आवहति</span>
+    <span class="word-iast">āvahati</span>
+  </div>
+  <div><span class="word-grammar">verb, pr. 3rd sg.</span></div>
+  
+  <p class="word-meaning lang-en">brings, fetches</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणतो</p>
+  <div class="word-usage">
+    <div class="deva">भृत्यो राज्ञे करमावहति।</div>
+    <div class="usage-iast">bhṛtyo rājñe karam āvahati।</div>
+    <div class="usage-meaning lang-en">The servant brings tribute to the king.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सेवक राजाला कर आणतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Food magnifies the breaths, Brahman magnifies the Vedas — the outer sustains the inner, the highest sustains all. He who knows the four vyāhṛtis as fourfold knows Brahman, and the gods themselves bring him tribute: the universe serves the one who has seen its unity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अन्न प्राणांना महान करते, ब्रह्म वेदांना — बाह्य आंतरिकाचे पोषण करते, सर्वोच्च सर्वांचे. चार व्याहृती चार प्रकारच्या म्हणून जो जाणतो तो ब्रह्म जाणतो, आणि देव स्वतः त्याला बली आणतात: ज्याने विश्वाची एकता पाहिली त्याची सेवा विश्व करते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Vyāhṛti-vicāra</div><div class="lang-en"><div class="trans-label">English</div><p>The series climbs: worlds, gods, Vedas, breaths — and crowns all with Brahman and food. Food, the grossest, magnifies the subtlest breaths: the teaching refuses to despise matter. Brahman is not reached by abandoning the gross but by seeing the gross held within the subtle.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मालिका चढते: लोक, देव, वेद, प्राण — आणि शिखरावर ब्रह्म आणि अन्न. स्थूलातले स्थूल अन्न सूक्ष्मातल्या सूक्ष्म प्राणांना महान करते: हा उपदेश जडाचा तिरस्कार करायला नकार देतो. स्थूलाचा त्याग करून ब्रह्म गाठता येत नाही, तर स्थूल सूक्ष्मात धारण केलेले पाहून गाठता येते.</p></div></div><div class="commentary"><div class="src">Upāsaka-bodhinī</div><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Tā yo veda, sa veda brahma&#x27; — knowing here is not information but identification. The knower does not collect facts about the vyāhṛtis; he becomes the one in whom the four fours cohere. Then the gods bring tribute — the powers of the cosmos serve a unified will.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;ता यो वेद, स वेद ब्रह्म&#x27; — येथे जाणणे म्हणजे माहिती नसून तादात्म्य आहे. ज्ञानी व्याहृतींविषयी तथ्ये गोळा करत नाही; ज्याच्यात चार चतुष्के एकवटतात तो तोच होतो. मग देव बली आणतात — विश्वाच्या शक्ती एकसंघ इच्छेची सेवा करतात.</p></div></div><div class="commentary"><div class="src">Sādhana-prakāśa</div><div class="lang-en"><div class="trans-label">English</div><p>Four fours: four vyāhṛtis, each fourfold — worlds, gods, Vedas, breaths. Sixteen aspects, one Brahman. The number is a meditation device: multiplicity is not denied but organized, until the mind that counted sixteen rests in the one it was counting toward.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चार चतुष्के: चार व्याहृती, प्रत्येकी चार प्रकारच्या — लोक, देव, वेद, प्राण. सोळा पैलू, एक ब्रह्म. संख्या हे ध्यानाचे साधन आहे: अनेकत्व नाकारले जात नाही तर व्यवस्थित केले जाते, जोपर्यंत सोळा मोजणारे मन ज्याच्याकडे मोजत होते त्या एकात विसावत नाही.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-11.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 1.5.2</div></a><a class="next" href="verse-13.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 1.6.1</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Taittirīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">तैत्तिरीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'taittiriya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

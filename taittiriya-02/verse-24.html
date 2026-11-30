@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Taittirīya 2.1.1 — Brahmānandavallī — The Bliss of Brahman: “ॐ सह नाववतु। सह नौ भुनक्तु। सह वीर्यं करवावहै। तेजस्वि नावधीतमस्तु। मा विद्विषावहै। ॐ…” — English and Marathi translation, word-by-word analysis and commentary. Taittirīya Upaniṣad Study.">
+<title>Taittirīya 2.1.1 — Brahmānandavallī — The Bliss of Brahman</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Taittirīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Taittirīya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Brahmānandavallī — The Bliss of Brahman</a><span>&rsaquo;</span>
+  <span class="here">Mantra 2.1.1</span>
+</div>
+<h1>Mantra 2.1.1</h1>
+<p class="meta">Vallī 2: Brahmānandavallī — The Bliss of Brahman &middot; ब्रह्मानन्दवल्ली &middot; Mantra 24 of 52</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 6 sentences (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">ॐ सह नाववतु। सह नौ भुनक्तु। सह वीर्यं करवावहै। तेजस्वि नावधीतमस्तु। मा विद्विषावहै। ॐ शान्तिः!शान्तिः!!शान्तिः!!!</div>
+  <div class="verse-iast">oṁ saha nāv avatu | saha nau bhunaktu | saha vīryaṁ karavāvahai | tejasvi nāv adhītam astu | mā vidviṣāvahai | oṁ śāntiḥ śāntiḥ śāntiḥ</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">ॐ सह नौ अवतु। सह नौ भुनक्तु। सह वीर्यम् करवावहै। तेजस्वि नौ अधीतम् अस्तु। मा विद्विषावहै। ॐ शान्तिः शान्तिः शान्तिः</div><div class="vig-iast">oṁ saha nau avatu | saha nau bhunaktu | saha vīryam karavāvahai | tejasvi nau adhītam astu | mā vidviṣāvahai | oṁ śāntiḥ śāntiḥ śāntiḥ</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">ॐ सह नौ अवतु । सह नौ भुनक्तु । सह वीर्यम् करवावहै । तेजस्वि नौ अधीतम् अस्तु । मा विद्विषावहै । ॐ शान्तिः शान्तिः शान्तिः ॥</div><div class="vig-iast">oṁ saha nau avatu | saha nau bhunaktu | saha vīryam karavāvahai | tejasvi nau adhītam astu | mā vidviṣāvahai | oṁ śāntiḥ śāntiḥ śāntiḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Om. May He protect us two together; may He nourish us two together; may we two together achieve vigour; may our study be brilliant; may we not hate each other. Om. Peace, peace, peace!</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ॐ. तो आम्हा दोघांचे एकत्र रक्षण करो; तो आम्हा दोघांचे एकत्र पोषण करो; आम्ही दोघे मिळून वीर्य (सामर्थ्य) सिद्ध करूया; आमचे अध्ययन तेजस्वी होवो; आम्ही एकमेकांचा द्वेष न करूया. ॐ. शांति, शांति, शांति!</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Śāṅkarabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>ब्राहृानन्दवल्ली प्रथम अनुवाक अतीतविद्याप्राप्त्युपसर्गप्रशमनार्था शान्तिः पठिता। इदानीं तु वक्ष्यमाणब्राहृविद्याप्राप्त्युपसर्गोपशमनार्था शान्तिः पठ[¬]ते[sic] -</p><p>सह नाववतु। नौ शिष्याचार्यौ सहैवावतु रक्षतु। सह नौ भुनक्तु भोजयतु। सह वीर्यं विद्यादिनिमित्तं सामर्थ्यं करवावहै निर्वर्तयावहै। तेजस्वि नावावयोस्तेजस्विनोरधीतं स्वधीतमस्तु। अर्थज्ञानयोग्यमस्त्वित्यर्थः। मा विद्विषावहै; विद्याग्रहणनिमित्तं शिष्यस्याचार्यस्य वा प्रमादकृतादन्यायाद्विद्वेषः प्राप्तस्तच्छमनाय इयमाशीर्मा विद्विषावहै इति। मैवेतरेतरं विद्वेषमापद्यावहै। शान्तिः शान्तिः शान्तिरिति त्रिर्वचनमुक्तार्थम्। वक्ष्यमाणविद्याविघ्नप्रशमनार्था चेयं शान्तिः। अविघ्नेनात्मविद्याप्राप्तिराशास्यते तन्मूलं हि परं श्रेय इति। संहितादिविषयाणि कर्मभिरविरुद्धान्युपासनान्युक्तानि। अनन्तरं चान्तःसोपाधिकात्मदर्शनमुक्तं व्याहृतिद्वारेण स्वाराज्यफलम्। न चैतावताशेषतः संसारबीजस्योपमर्दनमस्तीत्यतोऽशेषोपद्रवबीजस्याज्ञानस्य निवृत्त्यर्थं विधूतसर्वोपाधिविशेषात्मदर्शनार्थमिदमारभ्यते - ब्रह्मविदाप्नोति परमित्यादि। प्रयोजनं चास्या ब्रह्मविद्याया अविद्यानिवृत्तिस्तत आत्यन्तिकः संसाराभावः। वक्ष्यति च - विद्वान्न बिभेति कुतश्चन (तै.उ.2।9।1)इति। संसारनिमित्ते च सत्यभयं प्रतिष्ठां च विन्दत इत्यनुपपन्नम्, कृताकृते पुण्यपापे न तपत इति च। अतोऽवगम्यतेऽस्माद्विज्ञानात्सर्वात्मब्रह्मविषयादात्यन्तिकः संसाराभाव इति। स्वयमेव च प्रयोजनमाह ब्रह्मविदाप्नोति परमित्यादावेव सम्बन्धप्रयोजनज्ञापनार्थम्। निर्ज्ञातयोर्हि सम्बन्धप्रयोजनयोर्विद्याश्रवणग्रहणधारणाभ्यासार्थं प्रवर्तते। श्रवणादिपूर्वकं हि विद्याफलम् &quot;श्रोतव्यो मन्तव्यो निदिध्यासितव्यः&quot; (बृ.उ.2।4।5)इत्यादिश्रुत्यन्तरेभ्यः।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>In the Brahmānandavallī: in the first anuvāka the peace-chant for the quelling of obstacles to the attainment of the knowledge already taught has been recited. Now, however, the peace-chant for the quelling of obstacles to the attainment of the knowledge of Brahman that is about to be expounded is recited.</p><p>May He protect us two together (saha nau avatu). &#x27;Us two&#x27; means the pupil and the teacher; may He protect the two of them together — &#x27;protect&#x27; means guard. &#x27;May He nourish us two together&#x27; (saha nau bhunaktu): may He feed us, sustain us. &#x27;May we two together accomplish vigour&#x27; (saha vīryaṁ karavāvahai): may we bring about, accomplish, the strength that comes from knowledge and the like. &#x27;May our study, who are brilliant, be brilliant&#x27; (tejasvi nāv adhītam astu): may the study belonging to us two, who are brilliant, be fit for the knowledge of the meaning — this is the sense. &#x27;May we two not hate each other&#x27; (mā vidviṣāvahai): hatred may arise between pupil and teacher on account of some wrong committed through inadvertence in the course of receiving instruction; to allay it, this blessing is uttered — &#x27;may we not hate each other&#x27;. May we never fall into mutual hatred. &#x27;Peace, peace, peace&#x27; — the threefold utterance is for the purpose already stated [the quelling of the threefold affliction]. And this peace-chant is for the calming of the obstacles to the knowledge that is going to be taught. Freedom from obstruction in the attainment of Self-knowledge is prayed for, for that is the root of the highest good. Thus [the invocation ends]. Meditations whose objects are the saṁhitā and so on, not opposed to ritual acts, have been taught. Next, the vision of the Self as qualified by an inner adjunct was taught through the vyāhṛtis, with sovereignty as its fruit. But with that alone there is no complete grinding down of the seed of transmigration. Therefore, for the removal of nescience, the seed of every affliction, and for the vision of the Self stripped of every distinction of limiting adjuncts, this [new section] is begun — &#x27;the knower of Brahman attains the Supreme&#x27;, and so on. And the purpose of this knowledge of Brahman is the cessation of nescience, and thence the absolute cessation of transmigration. It will be said: &#x27;the knower does not fear from anything whatever&#x27; (Tai. Up. 2.9.1). And while the cause of transmigration persists, &#x27;he finds fearlessness and a firm footing&#x27; would be incongruous, and so would &#x27;things done and not done, good and evil, do not torment him&#x27;. Hence it is understood that from this knowledge, whose object is Brahman as the Self of all, there follows the absolute cessation of transmigration. And [the text] itself states the purpose at the very outset — &#x27;the knower of Brahman attains the Supreme&#x27; — in order to make known the connection and the purpose. For when the connection and the purpose are known, one sets out to hear, grasp, retain, and practise the teaching. For the fruit of knowledge follows upon hearing and the rest, according to other śruti texts such as &#x27;it is to be heard, to be thought over, to be meditated upon&#x27; (Bṛ. Up. 2.4.5).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ब्रह्मानंदवल्लीत : पहिल्या अनुवाकात आधी शिकविलेल्या विद्येच्या प्राप्तीतील अडथळ्यांच्या शमनासाठी शांती पठण केली गेली. आता मात्र पुढे सांगितल्या जाणाऱ्या ब्रह्मविद्येच्या प्राप्तीतील उपसर्गांच्या उपशमनासाठी शांती पठण केली जाते.</p><p>तो आम्हा दोघांचे एकत्र रक्षण करो (सह नाववतु). &#x27;आम्ही दोघे&#x27; म्हणजे शिष्य आणि आचार्य; त्या दोघांचे त्याने एकत्र रक्षण करावे — &#x27;रक्षण&#x27; म्हणजे सांभाळणे. &#x27;तो आम्हा दोघांचे एकत्र पोषण करो&#x27; (सह नौ भुनक्तु) — त्याने आम्हाला जेवू घालावे, आमचे पालन करावे. &#x27;आम्ही दोघे मिळून वीर्य (सामर्थ्य) सिद्ध करूया&#x27; (सह वीर्यं करवावहै) — ज्ञानादींपासून उत्पन्न होणारे सामर्थ्य आम्ही निर्माण करूया, सिद्ध करूया. &#x27;आमचे अध्ययन, जे आम्ही तेजस्वी आहोत, ते तेजस्वी होवो&#x27; (तेजस्वि नावधीतमस्तु) — तेजस्वी असलेल्या आम्हा दोघांचे अध्ययन, आमचा अभ्यास, अर्थज्ञानाला योग्य होवो — असा अर्थ. &#x27;आम्ही एकमेकांचा द्वेष न करूया&#x27; (मा विद्विषावहै) — विद्या ग्रहण करताना प्रमादाने घडलेल्या अन्यायामुळे शिष्य आणि आचार्य यांच्यात द्वेष उत्पन्न होऊ शकतो; त्याचे शमन करण्यासाठी हा आशीर्वाद उच्चारला आहे — &#x27;आम्ही एकमेकांचा द्वेष न करूया&#x27;. आम्ही कधीही परस्पर द्वेषाला बळी पडू नये. &#x27;शांति, शांति, शांति&#x27; — हे त्रिवार उच्चारण आधी सांगितलेल्या प्रयोजनासाठी आहे [त्रिविध तापांच्या शमनासाठी]. आणि हा शांतिपाठ सांगितल्या जाणाऱ्या विद्येच्या विघ्नांच्या प्रशमनासाठी आहे. आत्मविद्येच्या प्राप्तीत अडथळा न येण्याची प्रार्थना केली आहे, कारण तेच परम श्रेयाचे मूळ आहे. [अशा रीतीने आवाहन संपते.] संहिता इत्यादी विषय असलेल्या, कर्मांशी अविरुद्ध अशा उपासना सांगितल्या. त्यानंतर व्याहृतींच्या द्वारे अंतर-सोपाधिक आत्मदर्शन सांगितले, ज्याचे फळ स्वाराज्य आहे. पण तेवढ्याने संसारबीजाचे पूर्णपणे निर्दलन होत नाही. म्हणून सर्व उपद्रवांचे बीज असलेल्या अज्ञानाच्या निवृत्तीसाठी आणि सर्व उपाधिविशेष धुऊन टाकलेल्या आत्मदर्शनासाठी हे [नवीन प्रकरण] आरंभले आहे — &#x27;ब्रह्म जाणणारा परमपद प्राप्त करतो&#x27; इत्यादी. आणि या ब्रह्मविद्येचे प्रयोजन अज्ञाननिवृत्ती, आणि त्यामुळे संसाराचा आत्यंतिक अभाव हे आहे. पुढे म्हणेल — &#x27;ज्ञानी कशापासूनही भित नाही&#x27; (तै.उ. 2.9.1). आणि संसाराचे निमित्त असताना &#x27;तो अभय आणि प्रतिष्ठा प्राप्त करतो&#x27; हे अनुपपन्न ठरेल, तसेच &#x27;केलेले न केलेले पुण्यपाप त्याला ताप देत नाही&#x27; हेदेखील. म्हणून समजते की सर्वात्म-ब्रह्मविषयक या विज्ञानापासून संसाराचा आत्यंतिक अभाव होतो. आणि [ग्रंथ] स्वतःच अगदी आरंभी प्रयोजन सांगतो — &#x27;ब्रह्म जाणणारा परमपद प्राप्त करतो&#x27; — संबंध आणि प्रयोजन ज्ञात व्हावे म्हणून. कारण संबंध आणि प्रयोजन ज्ञात झाले की विद्येचे श्रवण, ग्रहण, धारण आणि अभ्यास यासाठी प्रवृत्ती होते. श्रवणादींपासूनच विद्याफळ मिळते, &#x27;श्रवण करावे, मनन करावे, निदिध्यासन करावे&#x27; (बृ.उ. 2.4.5) इत्यादी इतर श्रुतींवरून [हे सिद्ध होते].</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सह</span>
+    <span class="word-iast">saha</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">together, with</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बरोबर, सह</p>
+  <div class="word-usage">
+    <div class="deva">सह नाववतु स देवः।</div>
+    <div class="usage-iast">saha nau avatu sa devaḥ.</div>
+    <div class="usage-meaning lang-en">May that god protect us two together.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो देव आम्हा दोघांचे एकत्र रक्षण करो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नौ</span>
+    <span class="word-iast">nau</span>
+  </div>
+  <div><span class="word-grammar">dual pronoun (asmad, dative/genitive/accusative dual)</span></div>
+  
+  <p class="word-meaning lang-en">us two, of us two</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्हा दोघांना, आम्हा दोघांचे</p>
+  <div class="word-usage">
+    <div class="deva">नौ गुरुः पाठं पाठयति।</div>
+    <div class="usage-iast">nau guruḥ pāṭhaṁ pāṭhayati.</div>
+    <div class="usage-meaning lang-en">The teacher teaches us two the lesson.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरू आम्हा दोघांना धडा शिकवतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवतु</span>
+    <span class="word-iast">avatu</span>
+  </div>
+  <div><span class="word-grammar">verb, 3rd singular imperative active of av</span></div>
+  
+  <p class="word-meaning lang-en">may he protect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रक्षण करो</p>
+  <div class="word-usage">
+    <div class="deva">देवो भक्तमवतु।</div>
+    <div class="usage-iast">devo bhaktam avatu.</div>
+    <div class="usage-meaning lang-en">May god protect the devotee.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव भक्ताचे रक्षण करो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भुनक्तु</span>
+    <span class="word-iast">bhunaktu</span>
+  </div>
+  <div><span class="word-grammar">verb, 3rd singular imperative active of bhuj</span></div>
+  
+  <p class="word-meaning lang-en">may he nourish, cause to enjoy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पोषण करो</p>
+  <div class="word-usage">
+    <div class="deva">अन्नं प्रजा भुनक्तु।</div>
+    <div class="usage-iast">annaṁ prajā bhunaktu.</div>
+    <div class="usage-meaning lang-en">May food nourish the creatures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्न प्रजांचे पोषण करो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वीर्यम्</span>
+    <span class="word-iast">vīryam</span>
+  </div>
+  <div><span class="word-grammar">neuter noun</span></div>
+  
+  <p class="word-meaning lang-en">vigour, heroic energy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वीर्य, पराक्रम</p>
+  <div class="word-usage">
+    <div class="deva">वीर्येण शिष्यो विद्यामाप्नोति।</div>
+    <div class="usage-iast">vīryeṇa śiṣyo vidyām āpnoti.</div>
+    <div class="usage-meaning lang-en">Through vigour the pupil attains knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वीर्याने शिष्य विद्या प्राप्त करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तेजस्वि</span>
+    <span class="word-iast">tejasvi</span>
+  </div>
+  <div><span class="word-grammar">neuter adjective (stem tejasvin)</span></div>
+  
+  <p class="word-meaning lang-en">brilliant, luminous</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेजस्वी</p>
+  <div class="word-usage">
+    <div class="deva">तेजस्वि ज्ञानं तमो नाशयति।</div>
+    <div class="usage-iast">tejasvi jñānaṁ tamo nāśayati.</div>
+    <div class="usage-meaning lang-en">Brilliant knowledge destroys darkness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेजस्वी ज्ञान अंधार नष्ट करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधीतम्</span>
+    <span class="word-iast">adhītam</span>
+  </div>
+  <div><span class="word-grammar">neuter past participle of adhi-i</span></div>
+  
+  <p class="word-meaning lang-en">what has been studied</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभ्यासलेले</p>
+  <div class="word-usage">
+    <div class="deva">अधीतं वेदं सदा स्मरति।</div>
+    <div class="usage-iast">adhītaṁ vedaṁ sadā smarati.</div>
+    <div class="usage-meaning lang-en">He always remembers the Veda he has studied.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभ्यासलेला वेद तो नेहमी स्मरतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्विषावहै</span>
+    <span class="word-iast">vidviṣāvahai</span>
+  </div>
+  <div><span class="word-grammar">verb, 1st dual optative middle of dviṣ</span></div>
+  
+  <p class="word-meaning lang-en">may we two hate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही दोघे द्वेष करूया</p>
+  <div class="word-usage">
+    <div class="deva">मा विद्विषावहै मिथः।</div>
+    <div class="usage-iast">mā vidviṣāvahai mithaḥ.</div>
+    <div class="usage-meaning lang-en">May we two not hate each other.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही दोघे परस्पर द्वेष न करूया.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शान्तिः</span>
+    <span class="word-iast">śāntiḥ</span>
+  </div>
+  <div><span class="word-grammar">feminine noun</span></div>
+  
+  <p class="word-meaning lang-en">peace, tranquillity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांति</p>
+  <div class="word-usage">
+    <div class="deva">शान्तिः सर्वविघ्नान् शमयति।</div>
+    <div class="usage-iast">śāntiḥ sarvavighnān śamayati.</div>
+    <div class="usage-meaning lang-en">Peace allays all obstacles.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांति सर्व विघ्ने शमवते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आशीः</span>
+    <span class="word-iast">āśīḥ</span>
+  </div>
+  <div><span class="word-grammar">feminine noun</span></div>
+  
+  <p class="word-meaning lang-en">blessing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आशीर्वाद</p>
+  <div class="word-usage">
+    <div class="deva">गुरोराशीः शिष्यं रक्षति।</div>
+    <div class="usage-iast">guror āśīḥ śiṣyaṁ rakṣati.</div>
+    <div class="usage-meaning lang-en">The teacher&#x27;s blessing protects the pupil.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंचा आशीर्वाद शिष्याचे रक्षण करतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Every great inquiry begins with a prayer — not for success, but for relationship. Teacher and student ask together to be protected, nourished, and made vigorous together, and above all not to hate each other. Śaṅkara is frank: the intimacy of instruction breeds friction, and friction breeds hatred; the blessing names the danger in order to dissolve it. Only then does he give the reason for this fresh beginning: everything taught so far — rites, meditations, even the vision of the qualified Self crowned with sovereignty — still leaves the seed of transmigration intact. A new means is needed: the vision of the Self with every adjunct shaken off. The text announces its own purpose in its first line, &#x27;the knower of Brahman attains the Supreme,&#x27; because a student who knows why she studies will hear, retain, and practise — and only such hearing bears fruit.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रत्येक महान चौकशी प्रार्थनेने सुरू होते — यशासाठी नव्हे, तर नात्यासाठी. आचार्य आणि शिष्य एकत्र रक्षण, पोषण आणि वीर्य यासाठी प्रार्थना करतात, आणि सर्वांत महत्त्वाचे म्हणजे एकमेकांचा द्वेष न करण्यासाठी. शंकर स्पष्ट आहेत: शिकवणीची जवळीक घर्षण निर्माण करते, आणि घर्षण द्वेष निर्माण करते; आशीर्वाद धोक्याचे नाव घेऊन तो विरघळवतो. मगच ते या नव्या आरंभाचे कारण देतात: आतापर्यंत शिकवलेले सर्व — कर्मे, उपासना, अगदी स्वाराज्याने मुकुटमंडित सोपाधिक आत्मदर्शन — तरी संसारबीज अबाधित ठेवते. नवा उपाय हवा: सर्व उपाधी झटकून टाकलेल्या आत्म्याचे दर्शन. ग्रंथ पहिल्याच ओळीत स्वतःचे प्रयोजन जाहीर करतो — &#x27;ब्रह्म जाणणारा परमपद प्राप्त करतो&#x27; — कारण जिला अभ्यासाचे &#x27;का&#x27; माहीत आहे अशी विद्यार्थिनी ऐकेल, धारण करेल, अभ्यास करेल — आणि असेच श्रवण फळ देते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Śānti-vimarśa</div><div class="lang-en"><div class="trans-label">English</div><p>The mantra is in the dual throughout — nau, karavāvahai, vidviṣāvahai. Knowledge of liberation is not a solitary achievement here but a joint venture; even the prayer for vigour is conjugated for two. Śaṅkara&#x27;s gloss turns the blessing into psychology: prolonged instruction breeds inadvertent wrongs, wrongs breed resentment, and resentment silently closes the ear. The śānti therefore does not merely ward off demons or bad weather; it wards off the most ordinary obstacle of all — two people ceasing to be kind to each other.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मंत्र सर्वत्र द्विवचनात आहे — नौ, करवावहै, विद्विषावहै. मोक्षज्ञान ही येथे एकाकी सिद्धी नसून संयुक्त उपक्रम आहे; वीर्यासाठीची प्रार्थनाही दोघांसाठीच रूपांतरित आहे. शंकरांची टीका आशीर्वादाचे मानसशास्त्र करते: दीर्घ शिकवणीतून अनवधानाने अन्याय घडतात, अन्यायांतून असंतोष, आणि असंतोष कान हळुवारपणे बंद करतो. म्हणून शांति केवळ राक्षस किंवा वाईट हवामान टाळत नाही; सर्वांत सामान्य अडथळा टाळते — दोन माणसांनी एकमेकांशी दयाळू राहणे बंद करणे.</p></div></div><div class="commentary"><div class="src">Sambandha-dīpikā</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara pauses the commentary to do what modern scholars call framing the inquiry: he states the adhikāra, the viṣaya, the sambandha, and the prayojana. The striking claim is negative — what has been taught so far is declared insufficient. Upāsanā crowned with svārājya still leaves avidyā, the seed of all affliction, untouched. Only the knowledge whose object is the attributeless Self ends transmigration &#x27;absolutely&#x27; (ātyantika). The teacher thus inoculates the student against complacency: do not mistake a splendid lower attainment for the goal.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकर टीका थांबवून आधुनिक विद्वान &#x27;चौकशीची मांडणी&#x27; म्हणतात ते करतात: अधिकारी, विषय, संबंध आणि प्रयोजन सांगतात. धक्कादायक दावा नकारात्मक आहे — आतापर्यंत शिकवलेले अपुरे म्हणून जाहीर केले आहे. स्वाराज्याने मुकुटमंडित उपासनाही सर्व उपद्रवांचे बीज असलेली अविद्या अस्पर्शित ठेवते. केवळ निर्गुण आत्मविषयक ज्ञानच संसाराचा &#x27;आत्यंतिक&#x27; अंत करते. आचार्य अशा रीतीने विद्यार्थ्याला आत्मसंतुष्टतेविरुद्ध लस देतात: खालच्या तेजस्वी प्राप्तीला ध्येय समजू नका.</p></div></div><div class="commentary"><div class="src">Sādhaka-vicāra</div><div class="lang-en"><div class="trans-label">English</div><p>The closing citation — &#x27;to be heard, to be thought over, to be meditated upon&#x27; — quietly places the whole Brahmānandavallī inside a discipline, not a doctrine. Śaṅkara insists the fruit follows śravaṇa and the rest; the text is not information to be collected but a practice to be undergone. The student who merely reads about the kośas has not begun; the one who hears, retains, and dwells has. Knowledge here is a verb before it is a noun.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शेवटचे उद्धरण — &#x27;श्रवण करावे, मनन करावे, निदिध्यासन करावे&#x27; — संपूर्ण ब्रह्मानंदवल्लीला सिद्धांतात नव्हे, तर साधनेत ठेवते. शंकर आग्रह धरतात की फळ श्रवणादींनंतर येते; ग्रंथ ही गोळा करण्याची माहिती नसून अनुभवायची साधना आहे. कोशांविषयी केवळ वाचणाऱ्या विद्यार्थ्याने सुरुवातच केलेली नाही; ज्याने ऐकले, धारण केले आणि त्यात रमला त्यानेच केली आहे. येथे ज्ञान नाम होण्यापूर्वी क्रियापद आहे.</p></div></div>
+
+
+<div class="pagenav"><a href="../taittiriya-01/verse-23.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 1.12.1</div></a><a class="next" href="verse-25.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 2.1.2</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Taittirīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">तैत्तिरीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'taittiriya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

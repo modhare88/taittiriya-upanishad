@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Taittirīya 1.1.1 — Śikṣāvallī — The Chapter on Study: “ॐ शं नो मित्रः शं वरुणः। शं नो भवत्वर्यमा। शं न इन्द्रो बृहस्पतिः शं नो विष्णुरुरुक्रमः। नमो…” — English and Marathi translation, word-by-word analysis and commentary. Taittirīya Upaniṣad Study.">
+<title>Taittirīya 1.1.1 — Śikṣāvallī — The Chapter on Study</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Taittirīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Taittirīya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Śikṣāvallī — The Chapter on Study</a><span>&rsaquo;</span>
+  <span class="here">Mantra 1.1.1</span>
+</div>
+<h1>Mantra 1.1.1</h1>
+<p class="meta">Vallī 1: Śikṣāvallī — The Chapter on Study &middot; शिक्षावल्ली &middot; Mantra 1 of 52</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 13 sentences (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">ॐ शं नो मित्रः शं वरुणः। शं नो भवत्वर्यमा। शं न इन्द्रो बृहस्पतिः शं नो विष्णुरुरुक्रमः। नमो ब्रह्मणे। नमस्ते वायो। त्वमेव प्रत्यक्षं ब्रह्मासि। त्वामेव प्रत्यक्षं ब्रह्म वदिष्यामि। ऋतं वदिष्यामि। सत्यं वदिष्यामि। तन्मामवतु तद्वक्तारमवतु। अवतु माम्। अवतु वक्तारम्। ॐ शान्तिः शान्तिः शान्तिः ॥ १ ॥</div>
+  <div class="verse-iast">oṁ śaṁ no mitraḥ śaṁ varuṇaḥ | śaṁ no bhavatv aryamā | śaṁ na indro bṛhaspatiḥ śaṁ no viṣṇur urukramaḥ | namo brahmaṇe | namas te vāyo | tvam eva pratyakṣaṁ brahmāsi | tvām eva pratyakṣaṁ brahma vadiṣyāmi | ṛtaṁ vadiṣyāmi | satyaṁ vadiṣyāmi | tan mām avatu tad vaktāram avatu | avatu mām | avatu vaktāram | oṁ śāntiḥ śāntiḥ śāntiḥ || 1 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">ॐ शम् नः मित्रः शम् वरुणः। शम् नः भवतु अर्यमा। शम् नः इन्द्रः बृहस्पतिः शम् नः विष्णुः उरुक्रमः। नमः ब्रह्मणे। नमः ते वायो। त्वम् एव प्रत्यक्षम् ब्रह्म असि। त्वाम् एव प्रत्यक्षम् ब्रह्म वदिष्यामि। ऋतम् वदिष्यामि। सत्यम् वदिष्यामि। तत् माम् अवतु तत् वक्तारम् अवतु। अवतु माम्। अवतु वक्तारम्। ॐ शान्तिः शान्तिः शान्तिः ॥ १ ॥</div><div class="vig-iast">oṁ śam naḥ mitraḥ śam varuṇaḥ | śam naḥ bhavatu aryamā | śam naḥ indraḥ bṛhaspatiḥ śam naḥ viṣṇuḥ urukramaḥ | namaḥ brahmaṇe | namaḥ te vāyo | tvam eva pratyakṣam brahma asi | tvām eva pratyakṣam brahma vadiṣyāmi | ṛtam vadiṣyāmi | satyam vadiṣyāmi | tat mām avatu tat vaktāram avatu | avatu mām | avatu vaktāram | oṁ śāntiḥ śāntiḥ śāntiḥ || 1 ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">ॐ । मित्रः नः शम् (भवतु) । वरुणः (नः) शम् (भवतु) । अर्यमा नः शम् भवतु । इन्द्रः बृहस्पतिः नः शम् (भवतु) । उरुक्रमः विष्णुः नः शम् (भवतु) । ब्रह्मणे नमः । वायो, ते नमः । त्वम् एव प्रत्यक्षम् ब्रह्म असि । त्वाम् एव प्रत्यक्षम् ब्रह्म वदिष्यामि । ऋतम् वदिष्यामि । सत्यम् वदिष्यामि । तत् माम् अवतु । तत् वक्तारम् अवतु । (तत्) माम् अवतु । (तत्) वक्तारम् अवतु । ॐ शान्तिः शान्तिः शान्तिः ॥</div><div class="vig-iast">oṁ | mitraḥ naḥ śam (bhavatu) | varuṇaḥ (naḥ) śam (bhavatu) | aryamā naḥ śam bhavatu | indraḥ bṛhaspatiḥ naḥ śam (bhavatu) | urukramaḥ viṣṇuḥ naḥ śam (bhavatu) | brahmaṇe namaḥ | vāyo, te namaḥ | tvam eva pratyakṣam brahma asi | tvām eva pratyakṣam brahma vadiṣyāmi | ṛtam vadiṣyāmi | satyam vadiṣyāmi | tat mām avatu | tat vaktāram avatu | (tat) mām avatu | (tat) vaktāram avatu | oṁ śāntiḥ śāntiḥ śāntiḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Om! May Mitra grant us bliss; may Varuṇa grant us bliss. May Aryaman grant us bliss. May Indra and Bṛhaspati grant us bliss; may Viṣṇu of wide strides grant us bliss. Salutation to Brahman! Salutation to you, O Vāyu! You indeed are Brahman directly perceived. You alone, as Brahman directly perceived, I shall proclaim. I shall speak what is right; I shall speak what is true. May That protect me; may That protect the teacher. May it protect me; may it protect the teacher. Om! Peace, peace, peace!</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ॐ! मित्र आम्हांला सुख देवो; वरुण आम्हांला सुख देवो. अर्यमा आम्हांला सुख देवो. इंद्र आणि बृहस्पति आम्हांला सुख देवोत; विस्तीर्ण पावले टाकणारा विष्णू आम्हांला सुख देवो. ब्रह्माला नमस्कार! हे वायो, तुला नमस्कार! तूच प्रत्यक्ष जाणवणारे ब्रह्म आहेस. प्रत्यक्ष ब्रह्म म्हणून मी तुझेच वर्णन करीन. मी ऋत बोलेन; मी सत्य बोलेन. ते (ब्रह्म) माझे रक्षण करो; ते वक्त्याचे (आचार्यांचे) रक्षण करो. माझे रक्षण करो; वक्त्याचे रक्षण करो. ॐ! शांति, शांति, शांति!</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Śāṅkarabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>तैत्तिरीयोपनिषद् शीक्षावल्ली प्रथम अनुवाक</p><p>शं सुखं प्राणावृत्तेरह्नश्चाभिमानी देवतात्मा मित्रो नोऽस्माकं भवतु। तथैवापानवृत्ते रात्रेश्चाभिमानी देवतात्मा वरुणः। चक्षुष्यादित्ये चाभिमान्यर्यमा। बल इन्द्रः। वाचि बुद्धौ च बृहस्पतिः। विष्णुरुरुक्रमो विस्तीर्णक्रमः पादयोरभिमानी। एवमाद्याध्यात्मदेवताः शं नः। भवत्विति सर्वत्रानुषङ्गः। तासु हि सुखकृत्सु विद्याश्रवणधारणोपयोगा अप्रतिबन्धेन भविष्यन्तीति तत्सुखकर्तृत्वं प्रार्थ्यते शं नो भवत्विति। ब्रह्म विविदिषुणा नमस्कारवन्दनक्रिये वायुविषये ब्रह्मविद्योपसर्गशान्त्यर्थं क्रियेते। सर्वक्रियाफलानां तदधीनत्वाद् ब्रह्मवायुस्तस्मै ब्रह्मणे नमः। प्रह्वीभावं करोमीति वाक्यशेषः नमस्ते तुभ्यं हे वायो नमस्करोमीति। परोक्षप्रत्यक्षाभ्यां वायुरेवाभिधीयते। किं च त्वमेव चक्षुराद्यपेक्ष्य बाह्यं संनिकृष्टमव्यवहितं प्रत्यक्षं ब्रह्मासि यस्मात्तस्मात्त्वामेव प्रत्यक्षं ब्रह्म वदिष्यामि। ऋतं यथाशास्त्रं यथाकर्तव्यं बुद्धौ सुपरिनिश्चितमर्थं तदपि त्वदधीनत्वात्त्वामेव वदिष्यामि। सत्यमिति स एव वाक्कायाभ्यां संपाद्यमानः, सोऽपि त्वदधीन एव संपाद्य इति त्वामेव सत्यं वदिष्यामि। तत्सर्वात्मकं वाय्वाख्यं ब्रह्म मयैवं स्तुतं सन्मां विद्यार्थिनमवतु विद्यासंयोजनेन। तदेव ब्रह्म वक्तारमाचार्यं वक्तृत्वसामर्थ्यसंयोजनेनावतु। अवतु मामवतु वक्तारमिति पुनर्वचनमादरार्थम्। ॐ शान्तिः शान्तिः शान्तिरिति त्रिर्वचनमाध्यात्मिकाधिभौतिकाधिदैविकानां विद्याप्राप्त्युपसर्गाणां प्रशमार्थम्॥१॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The Taittirīya Upaniṣad. The Śikṣāvallī. First anuvāka.</p><p>&quot;Śam&quot; means happiness. Mitra — the deity-self presiding over the activity of prāṇa and over the day — may he bring happiness to us. Likewise Varuṇa — the deity-self presiding over the activity of apāna and over the night. Aryaman presides over the eye and the sun; Indra over strength; Bṛhaspati over speech and intellect; Viṣṇu Urukrama, &quot;of wide stride,&quot; over the feet. Thus may these and the other inner deities bring us happiness — the word &quot;may it be&quot; (bhavatu) is to be supplied in every clause. For when they are makers of happiness, the hearing, retention, and application of knowledge will proceed unobstructed; hence their happiness-making power is prayed for with &quot;may happiness be unto us.&quot; By one who desires to know Brahman, acts of salutation and reverence are performed toward Vāyu, for the quelling of obstacles to the knowledge of Brahman. Since the fruits of all actions depend on him — Brahman as Vāyu — &quot;salutation to that Brahman.&quot; The sentence is to be completed as &quot;I make prostration&quot;: &quot;salutation to you, O Vāyu — I salute you.&quot; By the indirect and the direct modes of address, Vāyu alone is spoken of. Moreover: you alone, with respect to the eye and the other senses, are Brahman directly perceived — outward, near at hand, unobstructed; therefore &quot;you alone, as Brahman directly perceived, I shall proclaim.&quot; &quot;Ṛta&quot; is what stands ascertained in the intellect as conforming to scripture and as what ought to be done; that too, since it depends on you, &quot;I shall proclaim you alone.&quot; &quot;Truth&quot; is that same ṛta accomplished through speech and body; since it too is to be accomplished only as dependent on you, &quot;I shall proclaim you alone as truth.&quot; May that Brahman called Vāyu, the self of all, thus praised by me, protect me the seeker of knowledge by uniting me with knowledge; may that same Brahman protect the teacher, the speaker, by uniting him with the power of speech. The repetition &quot;may it protect me, may it protect the teacher&quot; is for emphasis. &quot;Om, peace, peace, peace&quot; — the threefold utterance is for the quelling of the obstacles to the attainment of knowledge arising from oneself (ādhyātmika), from other beings (ādhibhautika), and from the gods (ādhidaivika).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तैत्तिरीय उपनिषद्. शिक्षावल्ली. पहिला अनुवाक.</p><p>&quot;शं&quot; म्हणजे सुख. मित्र — प्राणाच्या वृत्तीचा आणि दिवसाचा अभिमानी देवतात्मा — तो आम्हांला सुख देवो. त्याचप्रमाणे वरुण — अपानवृत्तीचा आणि रात्रीचा अभिमानी देवतात्मा. अर्यमा डोळ्यांचा आणि आदित्याचा अभिमानी; इंद्र बळाचा; बृहस्पति वाणीचा आणि बुद्धीचा; विस्तीर्णक्रम विष्णू उरुक्रम पायांचा अभिमानी. अशा प्रकारे या अध्यात्मदेवता आम्हांला सुख देवोत — &quot;भवतु&quot; हा शब्द प्रत्येक वाक्यात अध्याहृत (जोडून घ्यावा). कारण त्या सुखकारक झाल्या असता विद्येचे श्रवण, धारण आणि उपयोग अडथळ्याविना होतील; म्हणून &quot;आम्हांला सुख होवो&quot; असे म्हणून त्यांच्या सुखकारकत्वाची प्रार्थना केली जाते. ब्रह्म जाणण्याची इच्छा करणाऱ्याने ब्रह्मविद्येच्या विघ्नांच्या शांत्यर्थ वायूविषयी नमस्कार आणि वंदन या क्रिया कराव्या. सर्व क्रियांची फले त्याच्या अधीन असल्यामुळे — ब्रह्मच वायू आहे — &quot;त्या ब्रह्माला नमस्कार.&quot; &quot;मी नम्र होतो&quot; असा वाक्यशेष जोडावा; &quot;हे वायो, तुला नमस्कार — मी तुला नमस्कार करतो.&quot; परोक्ष आणि प्रत्यक्ष या दोन्ही रीतींनी वायूचेच कथन केले आहे. आणखी असे की — डोळे इत्यादींच्या अपेक्षेने तूच बाह्य, समीपस्थ, अव्यवहित प्रत्यक्ष ब्रह्म आहेस; म्हणून &quot;प्रत्यक्ष ब्रह्म म्हणून मी तुझेच वर्णन करीन.&quot; &quot;ऋत&quot; म्हणजे शास्त्रानुसार, कर्तव्याप्रमाणे बुद्धीत सुपरिनिश्चित अर्थ; तोही तुझ्या अधीन असल्यामुळे &quot;मी तुझेच वर्णन करीन.&quot; &quot;सत्य&quot; म्हणजे तेच (ऋत) वाणी आणि शरीर यांच्या द्वारे संपादिले जाणारे; तेही तुझ्याच अधीनतेने संपादावयाचे असल्यामुळे &quot;मी तुलाच सत्य म्हणून वर्णन करीन.&quot; सर्वात्मक, वायू नावाचे ते ब्रह्म, माझ्याकडून अशा प्रकारे स्तविले गेलेले, माझे — विद्यार्थ्याचे — विद्येशी संयोग घडवून रक्षण करो; तेच ब्रह्म वक्त्याचे — आचार्याचे — वक्तृत्वाच्या सामर्थ्याशी संयोग घडवून रक्षण करो. &quot;माझे रक्षण करो, वक्त्याचे रक्षण करो&quot; हा पुनरुच्चार आदरासाठी आहे. &quot;ॐ शांतिः शांतिः शांतिः&quot; — हा तिहेरी उच्चार विद्याप्राप्तीच्या आध्यात्मिक, आधिभौतिक आणि आधिदैविक विघ्नांच्या प्रशमनासाठी आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शम्</span>
+    <span class="word-iast">śam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">happiness, welfare, bliss</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख, कल्याण</p>
+  <div class="word-usage">
+    <div class="deva">सर्वेषां प्राणिनां शं भवतु इति वयमाशास्महे।</div>
+    <div class="usage-iast">sarveṣāṁ prāṇināṁ śaṁ bhavatu iti vayam āśāsmahe.</div>
+    <div class="usage-meaning lang-en">We pray: may there be happiness for all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही प्रार्थना करतो: सर्व प्राण्यांना सुख लाभो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मित्रः</span>
+    <span class="word-iast">mitraḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">Mitra, the deity presiding over prāṇa and the day</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राण आणि दिवस यांचा अधिष्ठाता मित्र देव</p>
+  <div class="word-usage">
+    <div class="deva">मित्रो नो रक्षतु प्राणवृत्तौ जाग्रताम्।</div>
+    <div class="usage-iast">mitro no rakṣatu prāṇavṛttau jāgratām.</div>
+    <div class="usage-meaning lang-en">May Mitra protect us who are awake in the activity of breath.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राणाच्या व्यापारात जागृत असलेल्या आमचे मित्र रक्षण करो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वरुणः</span>
+    <span class="word-iast">varuṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">Varuṇa, the deity presiding over apāna and the night</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपान आणि रात्र यांचा अधिष्ठाता वरुण देव</p>
+  <div class="word-usage">
+    <div class="deva">वरुणो रात्रौ अपानवृत्तिमनुगृह्णातु।</div>
+    <div class="usage-iast">varuṇo rātrau apānavṛttim anugṛhṇātu.</div>
+    <div class="usage-meaning lang-en">May Varuṇa favour the activity of apāna at night.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वरुण रात्री अपानवृत्तीवर कृपा करो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्यमा</span>
+    <span class="word-iast">aryamā</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">Aryaman, presiding over the eye and the sun</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोळे आणि सूर्य यांचा अधिष्ठाता अर्यमा</p>
+  <div class="word-usage">
+    <div class="deva">अर्यमा चक्षुषि सूर्ये चाभिमानी देवः।</div>
+    <div class="usage-iast">aryamā cakṣuṣi sūrye cābhimānī devaḥ.</div>
+    <div class="usage-meaning lang-en">Aryaman is the deity presiding over the eye and the sun.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्यमा हा डोळे आणि सूर्य यांचा अभिमानी देव आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बृहस्पतिः</span>
+    <span class="word-iast">bṛhaspatiḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">Bṛhaspati, lord of speech and intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणी आणि बुद्धी यांचा स्वामी बृहस्पति</p>
+  <div class="word-usage">
+    <div class="deva">बृहस्पतिर्वाचं बुद्धिं चानुगृह्णातु।</div>
+    <div class="usage-iast">bṛhaspatir vācaṁ buddhiṁ cānugṛhṇātu.</div>
+    <div class="usage-meaning lang-en">May Bṛhaspati grace our speech and intellect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बृहस्पति आमच्या वाणीवर आणि बुद्धीवर कृपा करो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उरुक्रमः</span>
+    <span class="word-iast">urukramaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine</span></div>
+  
+  <p class="word-meaning lang-en">of wide stride (epithet of Viṣṇu)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विस्तीर्ण पावले टाकणारा (विष्णूचे विशेषण)</p>
+  <div class="word-usage">
+    <div class="deva">उरुक्रमो विष्णुः पादयोर्विक्रमते त्रिधा।</div>
+    <div class="usage-iast">urukramo viṣṇuḥ pādayor vikramate tridhā.</div>
+    <div class="usage-meaning lang-en">Viṣṇu of wide stride strides threefold with his feet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विस्तीर्ण पावलांचा विष्णू आपल्या पायांनी तिन्ही लोकी पावले टाकतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वायुः</span>
+    <span class="word-iast">vāyuḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">wind, vital air; here Brahman as directly perceived</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वारा, प्राणवायू; येथे प्रत्यक्ष ब्रह्म म्हणून वायू</p>
+  <div class="word-usage">
+    <div class="deva">वायुरेव प्रत्यक्षं ब्रह्मेति भाष्यकार आह।</div>
+    <div class="usage-iast">vāyur eva pratyakṣaṁ brahmeti bhāṣyakāra āha.</div>
+    <div class="usage-meaning lang-en">The commentator says: Vāyu alone is Brahman directly perceived.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाष्यकार म्हणतात: वायूच प्रत्यक्ष ब्रह्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रत्यक्षम्</span>
+    <span class="word-iast">pratyakṣam</span>
+  </div>
+  <div><span class="word-grammar">neuter noun / adverb</span></div>
+  
+  <p class="word-meaning lang-en">what is directly perceived, before the eyes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रत्यक्ष जाणवणारे, डोळ्यांसमोरचे</p>
+  <div class="word-usage">
+    <div class="deva">प्रत्यक्षं यदुपलभ्यते तत्प्रमाणं भवति।</div>
+    <div class="usage-iast">pratyakṣaṁ yad upalabhyate tat pramāṇaṁ bhavati.</div>
+    <div class="usage-meaning lang-en">What is directly perceived counts as valid knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे प्रत्यक्ष जाणवते ते प्रमाण मानले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऋतम्</span>
+    <span class="word-iast">ṛtam</span>
+  </div>
+  <div><span class="word-grammar">neuter noun</span></div>
+  
+  <p class="word-meaning lang-en">cosmic order; what is right according to scripture</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऋत; शास्त्रानुसार जे योग्य ते</p>
+  <div class="word-usage">
+    <div class="deva">ऋतं वद सत्यं वद इति श्रुतिरनुशास्ति।</div>
+    <div class="usage-iast">ṛtaṁ vada satyaṁ vadeti śrutir anuśāsti.</div>
+    <div class="usage-meaning lang-en">The scripture enjoins: speak what is right, speak what is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती उपदेश करते: योग्य ते बोल, सत्य बोल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शान्तिः</span>
+    <span class="word-iast">śāntiḥ</span>
+  </div>
+  <div><span class="word-grammar">feminine noun</span></div>
+  
+  <p class="word-meaning lang-en">peace, quelling of obstacles</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांति, विघ्नांचे शमन</p>
+  <div class="word-usage">
+    <div class="deva">शान्तिः शान्तिः शान्तिरिति त्रिर्ब्रवीति शान्तिकामः।</div>
+    <div class="usage-iast">śāntiḥ śāntiḥ śāntir iti trir bravīti śāntikāmaḥ.</div>
+    <div class="usage-meaning lang-en">One desiring peace utters &quot;peace, peace, peace&quot; thrice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांतीची इच्छा करणारा &quot;शांतिः शांतिः शांतिः&quot; असे तीन वेळा म्हणतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Before a single word of teaching is spoken, the student bows — not to a distant God, but to the divinities of his own faculties: breath, sight, speech, strength. Śaṅkara&#x27;s insight is quietly radical: the obstacles to knowledge are not out there; they live in the very instruments of learning, so the prayer begins by befriending them. And then the boldest turn of all — Vāyu, the breath moving in one&#x27;s own chest this very moment, is declared to be Brahman directly perceived. The Absolute is not postponed to the end of the inquiry; it is placed at the threshold, as near as inhalation. The teacher too is prayed for, because knowledge is not a download but a transmission between two protected hearts.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>एकही शिकवणीचा शब्द उच्चारण्यापूर्वी विद्यार्थी नतमस्तक होतो — दूरच्या देवापुढे नव्हे, तर आपल्याच इंद्रियांच्या देवतांपुढे: श्वास, दृष्टी, वाणी, बळ. शंकरांचा विचार शांतपणे क्रांतिकारक आहे: ज्ञानाचे अडथळे बाहेर नसून शिकण्याच्याच साधनांत वसतात; म्हणून प्रार्थना त्यांच्याशी मैत्री करून सुरू होते. आणि मग सर्वांत धाडसी वळण — याच क्षणी आपल्या छातीत वाहणारा वायू, श्वास हेच प्रत्यक्ष ब्रह्म म्हणून घोषित केले आहे. परमतत्त्व चौकशीच्या शेवटी ढकललेले नाही; ते उंबरठ्यावरच ठेवले आहे — श्वासाइतके जवळ. आचार्यांसाठीही प्रार्थना आहे, कारण ज्ञान हे माहितीचे हस्तांतरण नसून दोन रक्षित हृदयांमधील संप्रेषण आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Upāsanā-dīpikā</div><div class="lang-en"><div class="trans-label">English</div><p>Notice the order of the prayer: first the gods of the senses are pleased, and only then is Brahman saluted. Śaṅkara shows that adhyātma — one&#x27;s own psycho-physical apparatus — is the first field of sādhanā. A restless eye cannot receive the teaching on the Self, nor can a scattered mind retain it. The śānti-pāṭha is therefore not decoration; it is the tuning of the instrument before the music of the Upaniṣad begins.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रार्थनेचा क्रम लक्षात घ्या: प्रथम इंद्रियांच्या देवता प्रसन्न केल्या जातात, आणि मगच ब्रह्माला नमस्कार. शंकर दाखवतात की अध्यात्म — आपले स्वतःचे मनोदैहिक यंत्र — हेच साधनेचे पहिले क्षेत्र आहे. अस्वस्थ डोळा आत्म्याची शिकवण ग्रहण करू शकत नाही, विखुरलेले मन ती धारण करू शकत नाही. म्हणून शांतिपाठ हा अलंकार नाही; उपनिषदाचे संगीत सुरू होण्यापूर्वी वाद्याचे सूर जुळवणे आहे.</p></div></div><div class="commentary"><div class="src">Adhyātma-bodhinī</div><div class="lang-en"><div class="trans-label">English</div><p>&quot;You alone are Brahman directly perceived&quot; — of all the Upaniṣadic declarations, this is among the most intimate. The student is not asked to believe in an unseen Brahman but to recognise the breath that never leaves him. Vāyu is chosen precisely because he is san-nikṛṣṭa, near at hand, and avyavahita, with nothing intervening. The path of Vedānta repeatedly returns to this method: begin with what is nearest, and let the near reveal the infinite.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&quot;तूच प्रत्यक्ष ब्रह्म आहेस&quot; — उपनिषदांतील घोषणांमध्ये ही सर्वांत आत्मीय आहे. विद्यार्थ्याला न दिसणाऱ्या ब्रह्मावर विश्वास ठेवायला सांगितलेले नाही, तर त्याला कधीही न सोडणारा श्वास ओळखायला सांगितले आहे. वायूची निवड याचसाठी केली आहे, कारण तो संनिकृष्ट — हाताशी — आणि अव्यवहित — मध्ये काहीही नसलेला — आहे. वेदान्ताचा मार्ग पुन्हा पुन्हा याच पद्धतीकडे परततो: जे सर्वांत जवळचे त्यापासून सुरुवात कर, आणि जवळच्याला अनंत प्रकट करू दे.</p></div></div><div class="commentary"><div class="src">Sādhaka-vicāra</div><div class="lang-en"><div class="trans-label">English</div><p>The mantra prays equally for the student (mām) and the teacher (vaktāram), and Śaṅkara stresses that the repetition is ādarārtha — out of reverence. Knowledge in this tradition is never solitary acquisition; it is a shared yajña in which the teacher&#x27;s power of speech and the student&#x27;s power of reception must both be guarded. To begin study by praying for one&#x27;s teacher is to acknowledge that understanding is received before it is achieved.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मंत्र विद्यार्थ्यासाठी (माम्) आणि आचार्यांसाठी (वक्तारम्) सारखीच प्रार्थना करतो, आणि शंकर भर देतात की पुनरुच्चार आदरार्थ आहे. या परंपरेत ज्ञान हे कधीही एकाकी संपादन नसते; ती एक सामायिक यज्ञ आहे ज्यात आचार्यांची वक्तृत्वशक्ती आणि विद्यार्थ्याची ग्रहणशक्ती दोन्हींचे रक्षण व्हायला हवे. आचार्यांसाठी प्रार्थना करून अध्ययन सुरू करणे म्हणजे हे मान्य करणे की समज ही साध्य होण्यापूर्वी प्राप्त होते.</p></div></div>
+
+
+<div class="pagenav"><a href="index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div>Taittirīya index</div></a><a class="next" href="verse-2.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 1.2.1</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Taittirīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">तैत्तिरीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'taittiriya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

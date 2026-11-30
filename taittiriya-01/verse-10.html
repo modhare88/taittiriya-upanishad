@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Taittirīya 1.5.1 — Śikṣāvallī — The Chapter on Study: “भूर्भुवः सुवरिति वा एतास्तिस्रो व्याहृतयः। तासामुह स्मैतां चतुर्थीं माहाचमस्यः प्रवेदयते। मह इति…” — English and Marathi translation, word-by-word analysis and commentary. Taittirīya Upaniṣad Study.">
+<title>Taittirīya 1.5.1 — Śikṣāvallī — The Chapter on Study</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Taittirīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Taittirīya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Śikṣāvallī — The Chapter on Study</a><span>&rsaquo;</span>
+  <span class="here">Mantra 1.5.1</span>
+</div>
+<h1>Mantra 1.5.1</h1>
+<p class="meta">Vallī 1: Śikṣāvallī — The Chapter on Study &middot; शिक्षावल्ली &middot; Mantra 10 of 52</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 9 sentences (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">भूर्भुवः सुवरिति वा एतास्तिस्रो व्याहृतयः। तासामुह स्मैतां चतुर्थीं माहाचमस्यः प्रवेदयते। मह इति। तद्ब्रह्म। स आत्मा। अङ्गान्यन्या देवताः। भूरिति वा अयं लोकः। भुव इत्यन्तरिक्षम्। सुवरित्यसौ लोकः।।1।।</div>
+  <div class="verse-iast">bhūr bhuvaḥ suvar iti vā etās tisro vyāhṛtayaḥ | tāsām u ha smaitāṁ caturthīṁ māhācamasyah pravedayate | maha iti | tad brahma | sa ātmā | aṅgāny anyā devatāḥ | bhūr iti vā ayaṁ lokaḥ | bhuva ity antarikṣam | suvar ity asau lokaḥ ||1||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">भूः-भुवः-सुवः-इति वा एताः तिस्रः व्याहृतयः। तासाम् उ ह स्म एताम् चतुर्थीम् माहाचमस्यः प्रवेदयते। महः इति। तत् ब्रह्म। सः आत्मा। अङ्गानि अन्याः देवताः। भूः इति वा अयम् लोकः। भुवः इति अन्तरिक्षम्। सुवः इति असौ लोकः॥१॥</div><div class="vig-iast">bhūḥ-bhuvaḥ-suvaḥ-iti vā etāḥ tisraḥ vyāhṛtayaḥ | tāsām u ha sma etām caturthīm māhācamasyah pravedayate | mahaḥ iti | tat brahma | saḥ ātmā | aṅgāni anyāḥ devatāḥ | bhūḥ iti vā ayam lokaḥ | bhuvaḥ iti antarikṣam | suvaḥ iti asau lokaḥ ||1||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">भूः भुवः सुवः इति वा एताः तिस्रः व्याहृतयः । तासाम् उ ह स्म माहाचमस्यः एताम् चतुर्थीम् प्रवेदयते । महः इति । तत् ब्रह्म । सः आत्मा । अन्याः देवताः अङ्गानि । भूः इति वा अयम् लोकः । भुवः इति अन्तरिक्षम् । सुवः इति असौ लोकः ॥</div><div class="vig-iast">bhūḥ bhuvaḥ suvaḥ iti vā etāḥ tisraḥ vyāhṛtayaḥ | tāsām u ha sma māhācamasyah etām caturthīm pravedayate | mahaḥ iti | tat brahma | saḥ ātmā | anyāḥ devatāḥ aṅgāni | bhūḥ iti vā ayam lokaḥ | bhuvaḥ iti antarikṣam | suvaḥ iti asau lokaḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Bhūr, bhuvaḥ, suvaḥ&#x27; — these are indeed the three sacred utterances (vyāhṛtis). Of them, Māhācamasya revealed this fourth one: &#x27;mahaḥ.&#x27; That is Brahman. It is the Self. The other deities are its limbs. &#x27;Bhūr&#x27; is this world; &#x27;bhuvaḥ&#x27; is the mid-region; &#x27;suvaḥ&#x27; is yonder world.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;भूः, भुवः, सुवः&#x27; — ह्या खरोखर तीन व्याहृती आहेत. त्यांपैकी माहाचमस्याने ही चौथी &#x27;महः&#x27; प्रकट केली. ते ब्रह्म होय. तो आत्मा आहे. इतर देवता ह्याची अंगे आहेत. &#x27;भूः&#x27; हा हा लोक; &#x27;भुवः&#x27; हे अंतरिक्ष; &#x27;सुवः&#x27; हा पलीकडचा लोक.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Śāṅkarabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>पञ्चम अनुवाक संहिताविषयमुपासनमुक्तं तदनु मेधाकामस्य श्रीकामस्य मन्त्रा अनुक्रान्ताः। ते च पारम्पर्येण विद्योपयोगार्था एव। अनन्तरं व्याह्मत्यात्मनो ब्राहृणोऽन्तरुपासनं स्वराज्यफलं प्रस्तूयते -</p><p>भूर्भुवः सुवरिति; इतीत्युक्तोपप्रदर्शनार्थः। एतास्तिस्र इति च प्रदर्शितानां परामर्शार्थः। परामृष्टाः स्मार्यन्ते वा इत्यनेन। तिस्र एताः प्रसिद्धा व्याहृतयः स्मार्यन्ते तावत्। तासामियं चतुर्थी व्याहृतिर्मह इति। तामेतां चतुर्थीं महाचमसस्यापत्यं माहाचमस्यः प्रवेदयते। उ ह स्म इत्येतेषां वृत्तानुकथनार्थत्वाद्विदितवान्ददर्शेत्यर्थः। माहाचमस्यग्रहणमार्षानुस्मरणार्थम्। ऋषिस्मरणमप्युपासनाङ्गमिति गम्यत इहोपदेशात्। येयं माहाचमस्येन दृष्टा व्याहृतिर्मह इति तद्ब्रह्म महद्धि ब्रह्म महश्च व्याहृतिः किं पुनस्तत्? स आत्मा आप्नोतेर्व्याप्तिकर्मणः आत्मा इतराश्च व्याहृतयो लोका देवा वेदाः प्राणश्च मह इत्यनेन व्याहृत्यात्मनादित्यचन्द्रब्रह्मान्नभूतेन व्याप्यन्ते यतः अतोऽङ्गान्यवयवा अन्या देवताः। देवताग्रहणमुपलक्षणार्थं लोकादीनाम्। मह इत्येतस्य व्याहृत्यात्मनो देवलोकादयः सर्वेऽवयवभूता यतोऽत आहादित्यादिभिर्लोकादयो महीयन्ते इति। आत्मनो ह्यङ्गानि महीयन्ते महनं वृद्धिरुपचयः। महीयन्ते, वर्धन्त इत्यर्थः। अयं लोकोऽग्निरृग्वेदः प्राण इति प्रथमा व्याहतिर्भूरिति। एवमुत्तरोत्तरैकैका चतुर्धा भवति। मह इति ब्रह्म। ब्रह्मेत्योङ्कारः, शब्दाधिकारोऽन्यस्यासंभवात्। उक्तार्थमन्यत्। ता वा एताश्चतस्राश्चतुर्धेति। ता वा एता भूर्भुवः सुवर्मह इति चतस्र एकैकशश्चतुर्धा चतुष्प्रकाराः। धाशब्दः प्रकारवचनः। चतस्रश्चतस्राः सत्यश्चतुर्धा भवन्तीत्यर्थः तासां यथावकॢप्तानां पुनरुपदेशस्तथैवोपासननियमार्थः। ता यथोक्तव्याहृतीर्यो वेद स वेद विजानाति। किम्? ब्रह्म। ननु &quot;तत् ब्रह्म स आत्मा&quot; इति ज्ञाते ब्रह्मणि न वक्तव्यमविज्ञातवत्स वेद ब्रह्मेति। न, तद्विशेषविवक्षुत्वाददोषः। सत्यं विज्ञातं चतुर्थव्याहृत्यात्मा ब्रह्मेति न तु तद्विशेषो हृदयान्तरुपलभ्यत्वं मनोमयत्वादिश्च। &#x27;शान्तिसमृद्धम्&#x27; इत्येवमन्तोविशेषणविशेष्यरूपो धर्मपूगो न विज्ञायत इति तद्विवक्षु हि शास्त्रमविज्ञातमिव ब्रह्म मत्वा स वेद ब्रह्मेत्याह। अतो न दोषः। यो हि वक्ष्यमाणेन धर्मपूगेन विशिष्टं ब्रह्म वेद स वेद ब्रह्मेत्यभिप्रायः। अतो वक्ष्यमाणानुवाकेनैकवाक्यतास्य उभयोर्ह्यनुवाकयोः एकमुपासनम्। लिङ्गाच्च, भूरित्यग्नौ प्रतितिष्ठतीत्यादिकं लिङ्गमुपासनैकत्वे। विधायकाभावाच्च। न हि &#x27;वेद&#x27; &#x27;उपासितव्यः&#x27; इति विधायकः कश्चिच्छब्दोऽस्ति। व्याहृत्यानुवाके &#x27;ता यो वेद&#x27; इति च वक्ष्यमाणार्थत्वान्नोपासनभेदकः। वक्ष्यमाणार्थत्वं च तद्विशेषविवक्षुत्वादित्यादिनोक्तम्। सर्वे देवा अस्मा एवं विदुषेऽङ्गभूता आवहन्त्यानयन्ति बलिं स्वाराज्यप्राप्तौ सत्यामित्यर्थः।।1-3।।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Fifth anuvāka. The meditation on saṁhitā has been taught; after it, the mantras for the desirer of intellect and the desirer of prosperity were enumerated — and they too serve knowledge through tradition. Next, the inner meditation on Brahman in the form of the vyāhṛtis, whose fruit is self-sovereignty (svārājya), is introduced.</p><p>&quot;Bhūr bhuvaḥ suvaḥ&quot; — the particle &#x27;iti&#x27; serves to present what has just been stated; &#x27;etās tisraḥ&#x27; serves to refer back to those already presented. By &#x27;vā iti&#x27; they are recalled as the ones pointed out. These three well-known vyāhṛtis are thus recalled. Of these, this fourth vyāhṛti is &#x27;mahaḥ.&#x27; This fourth one Māhācamasya, the son of Mahācamasa, makes known. The particles &#x27;u ha sma&#x27; indicate the narration of a past event, meaning &#x27;he knew, he saw.&#x27; The mention of Māhācamasya is for recalling the ṛṣi as authority; from this teaching it is understood that remembrance of the ṛṣi too is an aid to meditation. This vyāhṛti &#x27;mahaḥ&#x27; seen by Māhācamasya — that is Brahman, for Brahman is great (mahat), and &#x27;mahaḥ&#x27; is the vyāhṛti. What is it? &#x27;Sa ātmā&#x27; — the Ātman, from the root āp, the verb of pervasion. Since the other vyāhṛtis — the worlds, the gods, the Vedas, and prāṇa — are pervaded by &#x27;mahaḥ&#x27; in the form of the vyāhṛti-Ātman, therefore the other deities are its limbs, its parts. The mention of &#x27;gods&#x27; is illustrative, standing for the worlds and the rest. Because all, from the world of the gods onward, are parts of this vyāhṛti-Ātman &#x27;mahaḥ,&#x27; therefore it is said that the worlds and the rest are magnified by the sun and the rest. Indeed the limbs of the Ātman are magnified; magnification is growth, increase. &#x27;They are magnified&#x27; means &#x27;they grow.&#x27; &#x27;This world, fire, the Ṛgveda, prāṇa&#x27; — thus the first vyāhṛti is &#x27;bhūr.&#x27; In the same way each successive one is fourfold. &#x27;Mahaḥ&#x27; is Brahman. The word &#x27;brahma&#x27; here denotes the oṅkāra, for in a word-context nothing else is possible. The rest is as already explained. &#x27;Tā vā etāś catasraś caturdhā&#x27; — these four — &#x27;bhūr, bhuvaḥ, suvaḥ, mahaḥ&#x27; — are each fourfold, of four kinds. The suffix &#x27;dhā&#x27; denotes &#x27;kind.&#x27; &#x27;Being four fours, they become fourfold&#x27; — this is the meaning. The reiterated teaching of them, arranged as before, is for fixing the rule of meditation. &#x27;Tā yathokta-vyāhṛtīḥ yo veda, sa veda, vijānāti&#x27; — he who knows these vyāhṛtis as described knows, i.e., understands. What? Brahman. Objection: since Brahman is already known from &#x27;tad brahma, sa ātmā,&#x27; it should not be spoken of as if unknown — &#x27;he knows Brahman.&#x27; Reply: no fault, because a special feature is intended to be declared. True, it is known that Brahman is the Ātman of the fourth vyāhṛti; but its special feature — being apprehensible within the heart, being mind-made (manomaya), and the rest — and the cluster of attributes of the form &#x27;śānti-samṛddham,&#x27; qualifier and qualified, is not known. The scripture, intending to declare that, treats Brahman as if unknown and says &#x27;he knows Brahman.&#x27; Hence no fault. The sense is: he who knows Brahman as qualified by the cluster of attributes to be stated knows Brahman. Therefore this anuvāka forms one sentence with the following anuvāka; for both anuvākas there is a single meditation. Also from the indicative mark: &#x27;bhūr ity agnau pratitiṣṭhati&#x27; and the like is the mark of the unity of the meditation. And from the absence of an injunctive: there is no injunctive word such as &#x27;knows&#x27; or &#x27;should be meditated upon.&#x27; In the vyāhṛti anuvāka, &#x27;tā yo veda&#x27; does not split the meditation, since it refers to what is to be stated; and that it refers to what is to be stated was explained by &#x27;because a special feature is intended to be declared,&#x27; and so on. All the gods, becoming his limbs, bring — fetch — tribute to him who knows thus, when the attainment of self-rule is accomplished. This is the meaning. (1–3)</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पाचवा अनुवाक. संहितेविषयीची उपासना सांगितली; त्यानंतर मेधाकाम व श्रीकाम यांचे मंत्र अनुक्रमे सांगितले — तेही परंपरेने विद्येच्या उपयोगासाठीच. आता व्याहृती-स्वरूप ब्रह्माची अंतरंग उपासना — जिचे फल स्वाराज्य — प्रस्तावित केली जाते.</p><p>&#x27;भूर्भुवः सुवः&#x27; — &#x27;इति&#x27; हे अव्यय नुकतेच सांगितलेले दर्शविण्यासाठी आहे; &#x27;एताः तिस्रः&#x27; हे पूर्वी दाखविलेल्यांचा निर्देश करण्यासाठी आहे. &#x27;वा इति&#x27; ह्याने त्या निर्दिष्ट म्हणून स्मरण केल्या जातात. अशा ह्या तीन प्रसिद्ध व्याहृतींचे स्मरण केले जाते. त्यांपैकी ही चौथी व्याहृती &#x27;महः&#x27; होय. ह्या चौथीचा महाचमसाचा पुत्र माहाचमस्य उपदेश करतो. &#x27;उ ह स्म&#x27; ही अव्यये भूतकाळातील घटना कथन करण्यासाठी आहेत, अर्थ &#x27;त्याने जाणले, त्याने पाहिले&#x27;. माहाचमस्याचा उल्लेख ऋषीच्या प्रमाण म्हणून स्मरणासाठी आहे; ह्या उपदेशावरून समजते की ऋषीचे स्मरण हेदेखील उपासनेचे अंग आहे. माहाचमस्याने पाहिलेली ही &#x27;महः&#x27; व्याहृती — ते ब्रह्म होय, कारण ब्रह्म महान आहे आणि &#x27;महः&#x27; ही व्याहृती आहे. ते काय? &#x27;स आत्मा&#x27; — &#x27;आप्&#x27; धातूपासून, व्याप्ती ह्या अर्थाचा — आत्मा. &#x27;महः&#x27; ह्या व्याहृती-आत्म्याने इतर व्याहृती — लोक, देव, वेद आणि प्राण — व्यापिल्या गेल्या असल्यामुळे इतर देवता ह्याची अंगे, अवयव आहेत. &#x27;देवता&#x27; ह्या शब्दाचा उल्लेख उपलक्षणासाठी आहे, लोक इत्यादींसाठी. देवलोकापासून सर्व ह्या &#x27;महः&#x27; व्याहृती-आत्म्याचे अवयवभूत असल्यामुळे सूर्यादिकांद्वारे लोकादिकांची महती वाढते असे म्हटले आहे. आत्म्याची अंगे खरोखरच वाढतात; महन म्हणजे वाढ, उपचय. &#x27;महीयन्ते&#x27; म्हणजे &#x27;वाढतात&#x27;. &#x27;हा लोक, अग्नी, ऋग्वेद, प्राण&#x27; — अशी पहिली व्याहृती &#x27;भूः&#x27; होय. त्याचप्रमाणे प्रत्येक पुढची एकेक चार प्रकारची होते. &#x27;महः&#x27; म्हणजे ब्रह्म. येथे &#x27;ब्रह्म&#x27; हा शब्द ओंकारवाचक आहे, कारण शब्दाच्या संदर्भात दुसरे काही शक्य नाही. बाकी पूर्वी स्पष्ट केल्याप्रमाणे. &#x27;ता वा एताः चतस्रः चतुर्धा&#x27; — ह्या &#x27;भूः, भुवः, सुवः, महः&#x27; चार व्याहृती प्रत्येकी चार प्रकारच्या, चार जातींच्या आहेत. &#x27;धा&#x27; प्रत्यय &#x27;प्रकार&#x27; हा अर्थ सांगतो. &#x27;चार चतुष्के असल्यामुळे चार प्रकारच्या होतात&#x27; हा अर्थ. त्यांचेच पूर्वीप्रमाणे क्रमाने पुन्हा सांगणे उपासनेचा नियम दृढ करण्यासाठी आहे. &#x27;त्या सांगितल्याप्रमाणे व्याहृती जो जाणतो, तो जाणतो, समजतो&#x27;. काय? ब्रह्म. आक्षेप: &#x27;तत् ब्रह्म, स आत्मा&#x27; ह्यावरून ब्रह्म ज्ञात असल्यामुळे अज्ञातासारखे &#x27;तो ब्रह्म जाणतो&#x27; असे म्हणू नये. उत्तर: दोष नाही, कारण विशेष सांगायचा हेतू आहे. खरे आहे की चौथ्या व्याहृतीचा आत्मा ब्रह्म हे ज्ञात आहे; पण त्याचा विशेष — हृदयाच्या आत उपलब्ध होणे, मनोमयत्व इत्यादी — आणि &#x27;शान्तिसमृद्धम्&#x27; अशा विशेषण-विशेष्य रूपाचा धर्मसमूह ज्ञात नाही. ते सांगण्याच्या हेतूने शास्त्र ब्रह्माला अज्ञात मानून &#x27;तो ब्रह्म जाणतो&#x27; असे म्हणते. म्हणून दोष नाही. ह्याचा अर्थ: पुढे सांगितल्या जाणाऱ्या धर्मसमूहाने विशिष्ट असे ब्रह्म जो जाणतो तो ब्रह्म जाणतो. म्हणून पुढील अनुवाकाशी ह्याचे एकवाक्यत्व आहे; दोन्ही अनुवाकांची एकच उपासना आहे. लिंगावरूनही: &#x27;भूरित्यग्नौ प्रतितिष्ठति&#x27; इत्यादी उपासना एकच असल्याचे लिंग आहे. आणि विधायकाचा अभाव असल्यामुळेही: &#x27;वेद&#x27;, &#x27;उपासितव्यः&#x27; असा विधायक शब्द नाही. व्याहृतींच्या अनुवाकात &#x27;ता यो वेद&#x27; हे पुढे सांगायच्या अर्थासाठी असल्यामुळे उपासनेचा भेद करत नाही; आणि ते पुढील अर्थासाठी आहे हे &#x27;विशेष सांगायचा हेतू असल्यामुळे&#x27; इत्यादींनी स्पष्ट केले आहे. स्वराज्य प्राप्त झाल्यावर सर्व देव त्याचे अंगभूत होऊन अशा जाणणाऱ्याला बली — भेट — आणतात, आणून देतात. हा अर्थ. (1–3)</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्याहृतिः</span>
+    <span class="word-iast">vyāhṛtiḥ</span>
+  </div>
+  <div><span class="word-grammar">f. noun</span></div>
+  
+  <p class="word-meaning lang-en">sacred utterance, mystic exclamation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पवित्र उद्गार, मंत्रोच्चार</p>
+  <div class="word-usage">
+    <div class="deva">गायत्रीमन्त्रे भूर्भुवःसुवः इति तिस्रो व्याहृतयः पठ्यन्ते।</div>
+    <div class="usage-iast">gāyatrīmantre bhūr bhuvaḥ suvaḥ iti tisro vyāhṛtayaḥ paṭhyante।</div>
+    <div class="usage-meaning lang-en">In the Gāyatrī mantra the three vyāhṛtis &#x27;bhūr bhuvaḥ suvaḥ&#x27; are recited.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गायत्री मंत्रात &#x27;भूर्भुवःसुवः&#x27; ह्या तीन व्याहृती म्हटल्या जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तिस्रः</span>
+    <span class="word-iast">tisraḥ</span>
+  </div>
+  <div><span class="word-grammar">numeral adj., f. pl.</span></div>
+  
+  <p class="word-meaning lang-en">three</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन</p>
+  <div class="word-usage">
+    <div class="deva">तिस्रो व्याहृतयः त्रिषु लोकेषु प्रतिष्ठिताः।</div>
+    <div class="usage-iast">tisro vyāhṛtayas triṣu lokeṣu pratiṣṭhitāḥ।</div>
+    <div class="usage-meaning lang-en">The three vyāhṛtis are established in the three worlds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन व्याहृती तीन लोकांत प्रतिष्ठित आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माहाचमस्यः</span>
+    <span class="word-iast">māhācamasyah</span>
+  </div>
+  <div><span class="word-grammar">m. proper noun</span></div>
+  
+  <p class="word-meaning lang-en">son of Mahācamasa (a seer)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महाचमसाचा पुत्र (एक ऋषी)</p>
+  <div class="word-usage">
+    <div class="deva">माहाचमस्यो मह इति चतुर्थीं व्याहृतिं ददर्श।</div>
+    <div class="usage-iast">māhācamasyo maha iti caturthīṁ vyāhṛtiṁ dadarśa।</div>
+    <div class="usage-meaning lang-en">Māhācamasya saw the fourth vyāhṛti, &#x27;mahaḥ.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माहाचमस्याने &#x27;महः&#x27; ही चौथी व्याहृती पाहिली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रवेदयते</span>
+    <span class="word-iast">pravedayate</span>
+  </div>
+  <div><span class="word-grammar">verb, pr. 3rd sg. ātm.</span></div>
+  
+  <p class="word-meaning lang-en">reveals, makes known</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकट करतो, सांगतो</p>
+  <div class="word-usage">
+    <div class="deva">आचार्यः शिष्याय ब्रह्मविद्यां प्रवेदयते।</div>
+    <div class="usage-iast">ācāryaḥ śiṣyāya brahmavidyāṁ pravedayate।</div>
+    <div class="usage-meaning lang-en">The teacher reveals the knowledge of Brahman to the pupil.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आचार्य शिष्याला ब्रह्मविद्या प्रकट करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महः</span>
+    <span class="word-iast">mahaḥ</span>
+  </div>
+  <div><span class="word-grammar">n. noun</span></div>
+  
+  <p class="word-meaning lang-en">greatness; the fourth vyāhṛti</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महती; चौथी व्याहृती</p>
+  <div class="word-usage">
+    <div class="deva">मह इति व्याहृत्या ब्रह्मोपासना विधीयते।</div>
+    <div class="usage-iast">maha iti vyāhṛtyā brahmopāsanā vidhīyate।</div>
+    <div class="usage-meaning lang-en">Through the vyāhṛti &#x27;mahaḥ&#x27; meditation on Brahman is enjoined.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;महः&#x27; ह्या व्याहृतीद्वारे ब्रह्माची उपासना सांगितली आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अङ्गम्</span>
+    <span class="word-iast">aṅgam</span>
+  </div>
+  <div><span class="word-grammar">n. noun</span></div>
+  
+  <p class="word-meaning lang-en">limb, part, auxiliary</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंग, अवयव</p>
+  <div class="word-usage">
+    <div class="deva">देवा महात्मनो ब्रह्मणोऽङ्गानि भवन्ति।</div>
+    <div class="usage-iast">devā mahātmano brahmaṇo &#x27;ṅgāni bhavanti।</div>
+    <div class="usage-meaning lang-en">The gods become limbs of the great-souled Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव महात्म्या ब्रह्माची अंगे होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवता</span>
+    <span class="word-iast">devatā</span>
+  </div>
+  <div><span class="word-grammar">f. noun</span></div>
+  
+  <p class="word-meaning lang-en">deity, divinity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवता</p>
+  <div class="word-usage">
+    <div class="deva">अग्निर्वायुरादित्यश्च त्रयो देवताः प्रसिद्धाः।</div>
+    <div class="usage-iast">agnir vāyur ādityaś ca trayo devatāḥ prasiddhāḥ।</div>
+    <div class="usage-meaning lang-en">Fire, wind, and the sun are the three well-known deities.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी, वायू आणि आदित्य ह्या तीन प्रसिद्ध देवता आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तरिक्षम्</span>
+    <span class="word-iast">antarikṣam</span>
+  </div>
+  <div><span class="word-grammar">n. noun</span></div>
+  
+  <p class="word-meaning lang-en">the mid-region, interspace</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंतरिक्ष, मध्यलोक</p>
+  <div class="word-usage">
+    <div class="deva">पृथिवीदिवोरन्तरिक्षं मध्ये वर्तते।</div>
+    <div class="usage-iast">pṛthivīdivor antarikṣaṁ madhye vartate।</div>
+    <div class="usage-meaning lang-en">The interspace lies between earth and heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पृथ्वी आणि स्वर्ग ह्यांच्यामध्ये अंतरिक्ष आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकः</span>
+    <span class="word-iast">lokaḥ</span>
+  </div>
+  <div><span class="word-grammar">m. noun</span></div>
+  
+  <p class="word-meaning lang-en">world, realm</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोक, जग</p>
+  <div class="word-usage">
+    <div class="deva">भूर्भुवःसुवः इति त्रयो लोकाः स्मर्यन्ते।</div>
+    <div class="usage-iast">bhūr bhuvaḥ suvaḥ iti trayo lokāḥ smaryante।</div>
+    <div class="usage-meaning lang-en">Bhūr, bhuvaḥ, suvaḥ — the three worlds are recalled.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;भूर्भुवःसुवः&#x27; — तीन लोकांचे स्मरण केले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मा</span>
+    <span class="word-iast">ātmā</span>
+  </div>
+  <div><span class="word-grammar">m. noun</span></div>
+  
+  <p class="word-meaning lang-en">the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">स आत्मा सर्वेषां भूतानामन्तरः।</div>
+    <div class="usage-iast">sa ātmā sarveṣāṁ bhūtānām antaraḥ।</div>
+    <div class="usage-meaning lang-en">That Self is the innermost of all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आत्मा सर्व भूतांचा अंतर्यामी आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The three familiar vyāhṛtis cover the known cosmos; the fourth, mahaḥ, reveals its hidden ground — Brahman, the Self whose limbs are all gods and worlds. To meditate on mahaḥ is to see every divine power as an organ of one body, and oneself as that body. This is the doorway to svārājya, self-rule.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तीन परिचित व्याहृती ज्ञात विश्व व्यापतात; चौथी &#x27;महः&#x27; त्याचा गुप्त आधार प्रकट करते — ब्रह्म, तो आत्मा ज्याची सर्व देव आणि लोक अंगे आहेत. &#x27;महः&#x27;चे ध्यान म्हणजे प्रत्येक दैवी शक्तीला एकाच शरीराचे अंग म्हणून पाहणे आणि स्वतःला तेच शरीर म्हणून जाणणे. हेच स्वराज्याचे दार आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Vyāhṛti-vicāra</div><div class="lang-en"><div class="trans-label">English</div><p>Why a fourth vyāhṛti at all? The three cover earth, mid-region, and heaven — the whole manifest world. Mahaḥ is added to point beyond manifestation to the measurer of all measure, Brahman. The ṛṣi&#x27;s name is preserved because a vision needs a witness: truth seen by none is doctrine; truth seen by Māhācamasya is lineage.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चौथी व्याहृती तरी कशाला? तीन पृथ्वी, अंतरिक्ष आणि स्वर्ग व्यापतात — संपूर्ण प्रकट विश्व. &#x27;महः&#x27; ही त्यापलीकडे — सर्व मापांचा मापक, ब्रह्म — दर्शविण्यासाठी जोडली आहे. ऋषीचे नाव जपले आहे कारण दर्शनाला साक्षीदार हवा: कोणीही न पाहिलेले सत्य हे मत असते; माहाचमस्याने पाहिलेले सत्य ही परंपरा असते.</p></div></div><div class="commentary"><div class="src">Upāsaka-bodhinī</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara derives &#x27;ātmā&#x27; from āp, &#x27;to pervade&#x27;: the Self is not a thing among things but the pervading fact in all things. Hence the other deities are aṅgas, limbs. A limb has no separate life; worshipping any god as separate is like feeding a hand while starving the body.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकर &#x27;आत्मा&#x27; हा शब्द &#x27;आप्&#x27; (व्यापणे) ह्या धातूपासून साधतात: आत्मा हा वस्तूंमधली एक वस्तू नसून सर्व वस्तूंत व्यापणारे सत्य आहे. म्हणून इतर देवता अंगे आहेत. अंगाला स्वतंत्र जीवन नसते; कोणत्याही देवाची स्वतंत्र म्हणून पूजा करणे म्हणजे शरीराला उपाशी ठेवून हाताला जेवू घालण्यासारखे आहे.</p></div></div><div class="commentary"><div class="src">Sādhana-prakāśa</div><div class="lang-en"><div class="trans-label">English</div><p>The bhāṣya insists the two anuvākas are one meditation, arguing from the absence of a fresh injunction. This is a standing lesson in method: do not multiply meditations where the text gives one. Unity of practice follows unity of vision.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भाष्य आग्रहाने सांगते की दोन्ही अनुवाक एकच उपासना आहेत, नवीन विधीचा अभाव हे कारण देऊन. हा पद्धतीचा शाश्वत धडा आहे: जेथे ग्रंथ एक देतो तेथे उपासना अनेक करू नका. दर्शनाची एकता म्हणजे साधनेची एकता.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-9.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 1.4.3</div></a><a class="next" href="verse-11.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 1.5.2</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Taittirīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">तैत्तिरीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'taittiriya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

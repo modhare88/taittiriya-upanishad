@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Taittirīya 2.8.1 — Brahmānandavallī — The Bliss of Brahman: “भीषास्माद्वातः पवते। भीषोदेति सूर्यः। भीषास्मादग्निश्चेन्द्रश्च। मृत्युर्धावति पञ्चम इति…” — English and Marathi translation, word-by-word analysis and commentary. Taittirīya Upaniṣad Study.">
+<title>Taittirīya 2.8.1 — Brahmānandavallī — The Bliss of Brahman</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Taittirīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Taittirīya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Brahmānandavallī — The Bliss of Brahman</a><span>&rsaquo;</span>
+  <span class="here">Mantra 2.8.1</span>
+</div>
+<h1>Mantra 2.8.1</h1>
+<p class="meta">Vallī 2: Brahmānandavallī — The Bliss of Brahman &middot; ब्रह्मानन्दवल्ली &middot; Mantra 32 of 52</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 8 sentences (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">भीषास्माद्वातः पवते। भीषोदेति सूर्यः। भीषास्मादग्निश्चेन्द्रश्च। मृत्युर्धावति पञ्चम इति। सैषानन्दस्य मीमांसा भवति। युवा स्यात्साधुयुवाध्यायक आशिषो दृढिष्ठो बलिष्ठस्तस्येयं पृथिवी सर्वा वित्तस्य पूर्णा स्यात्। स एको मानुष आनन्दः। ते ये शतं मानुषा आनन्दः।।1।।</div>
+  <div class="verse-iast">bhīṣāsmādvātaḥ pavate | bhīṣodeti sūryaḥ | bhīṣāsmādagniścendraśca | mṛtyurdhāvati pañcama iti | saiṣānandasya mīmāṁsā bhavati | yuvā syātsādhuyuvādhyāyaka āśiṣo dṛḍhiṣṭho baliṣṭhastasyeyaṁ pṛthivī sarvā vittasya pūrṇā syāt | sa eko mānuṣa ānandaḥ | te ye śataṁ mānuṣā ānandaḥ ||1||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">भीषा-अस्मात्-वातः पवते। भीषा-उदेति सूर्यः। भीषा-अस्मात्-अग्निः-च-इन्द्रः-च। मृत्युः-धावति पञ्चमः इति। सा-एषा-आनन्दस्य मीमांसा भवति। युवा स्यात्-साधुयुवा-अध्यायकः आशिषः दृढिष्ठः बलिष्ठः-तस्य-इयम् पृथिवी सर्वा वित्तस्य पूर्णा स्यात्। सः एकः मानुषः आनन्दः। ते ये शतम् मानुषाः आनन्दः।।1।।</div><div class="vig-iast">bhīṣā-asmāt-vātaḥ pavate | bhīṣā-udeti sūryaḥ | bhīṣā-asmāt-agniḥ-ca-indraḥ-ca | mṛtyuḥ-dhāvati pañcamaḥ iti | sā-eṣā-ānandasya mīmāṁsā bhavati | yuvā syāt-sādhuyuvā-adhyāyakaḥ āśiṣaḥ dṛḍhiṣṭhaḥ baliṣṭhaḥ-tasya-iyam pṛthivī sarvā vittasya pūrṇā syāt | saḥ ekaḥ mānuṣaḥ ānandaḥ | te ye śatam mānuṣāḥ ānandaḥ ||1||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अस्मात् भीषा वातः पवते । भीषा सूर्यः उदेति । अस्मात् भीषा अग्निः च इन्द्रः च । मृत्युः पञ्चमः धावति इति । सा एषा आनन्दस्य मीमांसा भवति । युवा साधुयुवाध्यायकः आशिषः दृढिष्ठः बलिष्ठः स्यात् । तस्य इयम् सर्वा पृथिवी वित्तस्य पूर्णा स्यात् । सः एकः मानुषः आनन्दः । ते ये शतम् मानुषाः आनन्दः ॥</div><div class="vig-iast">asmāt bhīṣā vātaḥ pavate | bhīṣā sūryaḥ udeti | asmāt bhīṣā agniḥ ca indraḥ ca | mṛtyuḥ pañcamaḥ dhāvati iti | sā eṣā ānandasya mīmāṁsā bhavati | yuvā sādhuyuvādhyāyakaḥ āśiṣaḥ dṛḍhiṣṭhaḥ baliṣṭhaḥ syāt | tasya iyam sarvā pṛthivī vittasya pūrṇā syāt | saḥ ekaḥ mānuṣaḥ ānandaḥ | te ye śatam mānuṣāḥ ānandaḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>From fear of Him the wind blows; from fear the sun rises; from fear of Him fire and Indra (do their work), and Death runs as the fifth. This is the inquiry into bliss. Let there be a youth, a good youth, a student of the Veda, most ardent in aspiration, firmest, strongest; let the whole earth, full of wealth, be his. That is one human bliss. A hundred human blisses (make one bliss of the men-gandharvas).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्याच्या भयानें वारा वाहतो; भयानें सूर्य उगवतो; त्याच्या भयानें अग्नि आणि इंद्र (आपलें कार्य करतात), आणि पांचवा मृत्यु धांवतो. ही आनंदाची मीमांसा (चौकशी) होय. तरुण असावा, चांगला तरुण, वेदाध्यायी, आशेनें अत्यंत युक्त, अत्यंत दृढ, अत्यंत बलवान्; धनानें पूर्ण असलेली ही सर्व पृथ्वी त्याची असावी. तो एक मानुष आनंद होय. शंभर मानुष आनंद (मिळून मनुष्यगंधर्वांचा एक आनंद होतो).</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Śāṅkarabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>भीषा भयेनास्माद्वातः पवते। भीषोदेति सूर्यः भीषास्मादग्निश्चेन्द्रश्च मृत्युर्धावति पञ्चम इति। वातादयो हि महार्हाः स्वयमीश्वराः सन्तः पवनादिकार्येष्वायासबहुलेषु नियताः प्रवर्तन्ते। तद्युक्तं प्रशास्तरि सति यस्मान्नियमेन तेषां प्रवर्तनम्। तस्मादस्ति भयकारणं तेषां प्रशास्तृ ब्रह्म। यतस्ते भृत्या इव राज्ञोऽस्माद्ब्रह्मणो भयेन प्रवर्तन्ते। तच्च भयकारणमानन्दं ब्रह्म। तस्यास्य ब्रह्मण आनन्दस्यैषा मीमांसा विचारणा भवति। किमानन्दस्य मीमांस्यमित्युच्यते। किमानन्दो विषयविषयिसंबन्धजनितो लौकिकानन्दवदाहोस्वित् स्वाभाविक इत्येवमेषानन्दस्य मीमांसा। तत्र लौकिक आनन्दो बाह्याद्ध्यात्मिकसाधनसंपत्तिनिमित्त उत्कृष्टः। स य एष निर्दिश्यते ब्रह्मानन्दानुगमार्थम्। अनेन हि प्रसिद्धेनानन्देन व्यावृत्तविषबुद्धिगम्य आनन्दोऽनुगन्तुं शक्यते। लौकिकोऽप्यानन्दो ब्रह्मानन्दस्यैव मात्रा अविद्यया तिरस्क्रियमाणे विज्ञान उत्कृष्यमाणायां चाविद्यायां ब्रह्मादिभिः कर्मवशाद्यथाविज्ञानं विषयादिसाधनसंबन्धवशाच्च विभाव्यमानश्च लोकेऽनवस्थितो लौकिकः संपद्यते। स एवाविद्याकामकर्मापकर्षेण मनुष्यगन्धर्वाद्युत्तरोत्तरभूमिष्वकामहतविद्वच्छ्रोत्रियप्रत्यक्षो विभाव्यते शतगुणोत्तरोत्तरोत्कर्षेण यावद्धिरण्यगर्भस्य ब्रह्मण आनन्द इति। निरस्ते त्वविद्याकृते विषयविषयिविभागे विद्यया स्वाभाविकः परिपूर्ण एक आनन्दोऽद्वैतो भवतीत्येतमर्थं विभावयिष्यन्नाह। युवा प्रथमवयाः। साधुयुवेति साधुश्चासौ युवा चेति यूनो विशेषणम्। युवाप्यसाधुर्भवति साधुरप्ययुवातो विशेषणं युवा स्यात्साधुयुवेति। अध्यायकोऽधीतवेदः। आशिष्ठ आशास्तृतमः। दृढिष्ठो दृढतमः। बलिष्ठो बलवत्तमः। एवमाध्यात्मिकसाधनसंपन्नः। तस्येयं पृथिव्युर्वी सर्वा वित्तस्य वित्तेनोपभोगसाधनेन दृष्टार्थेनादृष्टार्थेन च कर्मसाधनेन संपन्ना पूर्णा राजा पृथिवीपतिरित्यर्थः। तस्य च य आनन्दः स एको मानुषो मनुष्याणां प्रकृष्ट एक आनन्दः। ते ये शतं मानुषा आनन्दाः स एको मनुष्यगन्धर्वाणामानन्दः। मानुषानन्दाच्छतगुणेनोत्कृष्टो मनुष्यगन्धर्वाणामानन्दो भवति। मनुष्याः सन्तः कर्मविद्याविशेषाद्गन्धर्वत्वं प्राप्ता मनुष्यगन्धर्वाः। ते ह्यन्तर्धानादिशक्तिसंपन्नाः सूक्ष्मकार्यकरणाः। तस्मात्प्रतिघाताल्पत्वं तेषां द्वन्द्वप्रतिघातशक्तिसाधनसंपत्तिश्च। ततोऽप्रतिहन्यमानस्य प्रतीकारवतो मनुष्यगन्धर्वस्य स्याच्चित्तप्रसादः। तत्प्रसादविशेषात्सुखविशेषाभिव्यक्तिः। एवं पूर्वस्याः पूर्वस्या भूमेरुत्तरस्यामुत्तरस्यां भूमौ प्रसादविशेषतः शतगुणेनानन्दोत्कर्ष उपपद्यते। प्रथमं त्वकामहताग्रहणं मनुष्यविषयभोगकामानभिहतस्य श्रोत्रियस्य मनुष्यानन्दाच्छतगुणेनानन्दोत्कर्षौ मनुष्यगन्धर्वेण तुल्यो वक्तव्य इत्येवमर्थम्। साधुयुवाध्यायक इति श्रोत्रियत्वावृजिनत्वे गृह्रेते। ते ह्यविशिष्टे सर्वत्र। अकामहतत्वं तु विषयोत्कर्षाकर्षतः सुखोत्कर्षापकर्षाय विशेष्यते। अतोऽकामहतग्रहणम्, तद्विशेषतः शतगुणसुखोत्कर्षोपलब्धेरकामहतत्वस्य परमानन्दप्राप्तिसाधनत्वविधानार्थम्। व्याख्यातमन्यत्। देवगन्धर्वा जातित एव। चिरलोकलोकानामिति पितॄणां विशेषणम्। चिरकालस्थायी लोको येषां पितॄणां ते चिरलोकलोका इति। आजान इति देवलोकस्तस्मिन्नाजाने जाता आजानजा देवाः स्मार्तकर्मविशेषतो देवस्थानेषु जाताः। कर्मदेवा ये वैदिकेन कर्मणाग्निहोत्रादिना केवलेन देवानपियन्ति। देवा इति त्रयस्त्रिंशद्धविर्भुजः। इन्द्रस्तेषां स्वामी तस्याचार्यो बृहस्पतिः। प्रजापतिर्विराट्। त्रैलोक्यशरीरो ब्रह्मा समष्टिव्यष्टिरूपः संसारमण्डलव्यापी। यत्रैत आनन्दभेदा एकतां गच्छन्ति धर्मश्च तन्निमित्तो ज्ञानं च तद्विषयमकामहतत्वं च निरतिशयं यत्र स एष हिरण्यगर्भो ब्रह्मा, तस्यैष आनन्दः श्रोत्रियेणावृजिनेनाकामहतेन च सर्वतः प्रत्यक्षमुपलभ्यते। तस्मादेतानि त्रीणि साधनानीत्यवगम्यते। तत्र श्रोत्रियत्वावृजिनत्वे नियते अकामहतत्वं तूत्कृष्यत इति प्रकृष्टसाधनतावगम्यते। तस्याकामहतत्वप्रकर्षतश्चोपलभ्यमानः श्रोत्रियप्रत्यक्षो ब्रह्मण आनन्दो यस्य परमानन्दस्य मात्रैकदेशः। एतस्यैवानन्दस्यान्यानि भूतानि मात्रामुपजीवन्ति (बृ. उ. 4।3।32) इति श्रुत्यन्तरात्। स एष आनन्दो यस्य मात्राः समुद्राम्भस इव विप्रुषः प्रविभक्तो यत्रैकतां गताः स एष परमानन्दः स्वभाविकोऽद्वैतत्वादानन्दानन्दिनोश्चाविभागोऽत्र।।1-4।। तदेतन्मीमांसाफलमुपसंह्रियते -</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;From fear of Him the wind blows; from fear the sun rises; from fear of Him fire and Indra (do their work), and Death runs as the fifth.&#x27; For wind and the rest, though highly honoured and lords in their own right, engage in a regulated way in their toilsome tasks of blowing and the like. That regulated activity of theirs is intelligible only if there is a ruler. Hence there exists Brahman, their ruler, the cause of their fear — since, like servants of a king, they act out of fear of this Brahman. And that cause of fear is blissful Brahman. Of this Brahman, of its bliss, this is the inquiry, the investigation. What is to be inquired about bliss, you ask? Whether bliss is produced by the contact of object and subject, like worldly pleasure, or is natural to the Self — such is this inquiry into bliss. Now, worldly pleasure is heightened by the abundance of external and internal means. That (worldly pleasure) is pointed out here for the sake of tracing Brahman-bliss. For by means of this familiar pleasure, the bliss that is accessible to a mind turned away from objects can be traced. Even worldly pleasure is but a particle of Brahman-bliss. When knowledge is obscured by nescience and nescience is heightened, it is experienced in the world — unsteady — by Brahmā and the rest, according to their deeds, in proportion to their knowledge, and through contact with objects and other means. That same (bliss), as nescience, desire and action diminish, is experienced — directly perceived by the desireless learned Vedic scholar — in the successively higher planes of men-gandharvas and the rest, increasing a hundredfold at each step, up to the bliss of Hiraṇyagarbha Brahman. But when the nescience-born division of object and subject is removed by knowledge, bliss becomes natural, full, one and non-dual. Intending to bring home this meaning, (the Śruti) says: &#x27;A youth&#x27; means one in his first age. &#x27;Sādhu-yuvā&#x27; is an epithet of the youth, meaning &#x27;good and young&#x27;; for a youth may be not good, and a good man may be not young — hence the epithet &#x27;let him be a good youth&#x27;. &#x27;Adhyāyaka&#x27; means one who has studied the Veda. &#x27;Āśiṣṭha&#x27; means most full of aspiration; &#x27;dṛḍhiṣṭha&#x27;, firmest; &#x27;baliṣṭha&#x27;, strongest. Thus endowed with inner means. &#x27;Of him the whole wide earth, full of wealth&#x27; — i.e. a king, lord of the earth, possessed of wealth consisting in means of enjoyment, both seen (present) and unseen (future), and means of ritual action. And the bliss that is his — that is one human bliss, the highest bliss among men. &#x27;A hundred human blisses make one bliss of the men-gandharvas.&#x27; The bliss of the men-gandharvas is a hundredfold higher than human bliss. Men-gandharvas are those who, being men, have attained gandharva-hood through special deeds and knowledge. They are endowed with powers like invisibility and have subtle bodies and senses. Hence they meet with little obstruction, and possess the means to counteract the pairs of opposites. Therefore the men-gandharva, unobstructed and resourceful, attains serenity of mind; and from that special serenity comes the manifestation of special happiness. Thus, from each lower plane to the next higher plane, a hundredfold increase of bliss is intelligible through special serenity. The mention of &#x27;the desireless&#x27; (akāmahata) at the very start is for this purpose: it must be stated that the bliss of the Vedic scholar unstricken by desire for human objects of enjoyment is a hundredfold higher than human bliss — equal to that of the men-gandharvas. By &#x27;good youth, student (of the Veda)&#x27; are implied scholarship (śrotriyatva) and sinlessness (avṛjinatva); for these two are the same everywhere. But desirelessness is specified because the heightening or lessening of happiness follows the heightening or lessening of objects; hence the mention of &#x27;the desireless&#x27; — in order to enjoin desirelessness as the means to the attainment of supreme bliss, since through that distinction a hundredfold heightening of happiness is attained. The rest is already explained. &#x27;Deva-gandharvas&#x27; are so by birth. &#x27;Of long-enduring worlds&#x27; (ciralokalokānām) is an epithet of the fathers: those fathers whose world endures for a long time are &#x27;of long-enduring worlds&#x27;. &#x27;Ājāna&#x27; is the world of the gods; born in that ājāna are the ājānaja gods — born in divine stations through special Smārta rites. &#x27;Karma-devas&#x27; are those who reach the gods through Vedic rites alone, such as the agnihotra. &#x27;Devas&#x27; means the thirty-three eaters of oblations. Indra is their lord; Bṛhaspati is his preceptor. Prajāpati is Virāṭ; Brahmā, whose body is the three worlds, is the cosmic and individual form in one, pervading the whole sphere of transmigration. Where all these varieties of bliss merge into unity — where merit, its cause, knowledge directed to it, and unsurpassed desirelessness are one — that is this Hiraṇyagarbha Brahmā; and his bliss is directly perceived on all sides by the sinless, desireless Vedic scholar. Hence these three are understood to be the means. Of these, scholarship and sinlessness are fixed, while desirelessness is progressively heightened — hence it is understood to be the superior means. And the bliss of Brahman (Hiraṇyagarbha), directly perceived by the scholar and experienced in proportion to the heightening of his desirelessness, is a particle, a portion, of that supreme bliss — according to the other Śruti, &#x27;It is on a particle of this very bliss that other beings live&#x27; (Bṛ. U. 4.3.32). That is this bliss: the bliss whose particles, like drops of ocean water, are divided, and in which, merged into unity, they rest — that is this supreme bliss, natural (to the Self); for here, owing to non-duality, there is no division between bliss and the possessor of bliss. (Thus ends the exposition of 2.8.1–4.) The fruit of this inquiry is now summed up —</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;त्याच्या भयानें वारा वाहतो; भयानें सूर्य उगवतो; त्याच्या भयानें अग्नि आणि इंद्र (आपलें कार्य करतात), आणि पांचवा मृत्यु धांवतो.&#x27; कारण वारा इत्यादि जरी अत्यंत मान्य आणि स्वतः ईश्वर असले, तरी श्रमबहुल अशा वातादि कार्यांत नियमानें प्रवृत्त होतात. त्यांची ती नियमानें होणारी प्रवृत्ति प्रशास्ता (नियंता) असल्याशिवाय युक्त होत नाही. म्हणून त्यांचें भयाचें कारण, त्यांचा प्रशास्ता असलेलें ब्रह्म आहे — कारण राजाच्या भृत्यांप्रमाणें ते या ब्रह्माच्या भयानें प्रवृत्त होतात. आणि तें भयाचें कारण आनंदमय ब्रह्म होय. या ब्रह्माच्या, त्याच्या आनंदाची ही मीमांसा, विचारणा होय. आनंदाविषयीं काय मीमांस्य आहे, असें विचाराल? लौकिक आनंदाप्रमाणें आनंद विषयविषयिसंबंधजनित आहे की स्वाभाविक आहे — अशी ही आनंदाची मीमांसा. आतां लौकिक आनंद बाह्य आणि आध्यात्मिक साधनसंपत्तीच्या निमित्तानें उत्कृष्ट होतो. ब्रह्मानंदाच्या अनुगमनासाठीं तो हा निर्देशिला जातो. कारण या प्रसिद्ध आनंदानें विषयांपासून परावृत्त झालेल्या बुद्धीला गम्य असलेला आनंद अनुगमन करतां येतो. लौकिक आनंदही ब्रह्मानंदाचाच मात्रा (कण) होय. अविद्येनें विज्ञान तिरस्कृत होत असतांना आणि अविद्या उत्कर्ष पावत असतांना ब्रह्मादिकांकडून कर्मवशात्, यथाविज्ञान, विषयादि साधनसंबंधवशात् लोकांत अनुभविला जाणारा तो अनवस्थित लौकिक (आनंद) होतो. तोच अविद्या-काम-कर्म यांचा अपकर्ष होत असतांना मनुष्यगंधर्वादि उत्तरोत्तर भूमिकांत अकामहत विद्वान् श्रोत्रियाला प्रत्यक्ष दिसणारा, शतगुणोत्तरोत्तर उत्कर्षानें हिरण्यगर्भ ब्रह्माच्या आनंदापर्यंत अनुभविला जातो. पण अविद्याकृत विषयविषयिविभाग विद्येनें निरस्त झाला असतां स्वाभाविक, परिपूर्ण, एक, अद्वैत आनंद होतो — हा अर्थ पटवून देण्यासाठीं (श्रुति) म्हणते. &#x27;युवा&#x27; म्हणजे प्रथम वयांतील. &#x27;साधुयुवा&#x27; हें युवाचें विशेषण — &#x27;साधु आणि युवा&#x27;; कारण युवा असाधुही असूं शकतो आणि साधु अयुवाही असूं शकतो — म्हणून &#x27;साधुयुवा असावा&#x27; हें विशेषण. &#x27;अध्यायक&#x27; म्हणजे वेदाध्ययन केलेला. &#x27;आशिष्ठ&#x27; म्हणजे आशेनें अत्यंत युक्त; &#x27;दृढिष्ठ&#x27; म्हणजे दृढतम; &#x27;बलिष्ठ&#x27; म्हणजे बलवत्तम. अशा प्रकारें आध्यात्मिक साधनांनीं संपन्न. &#x27;त्याची ही सर्व विस्तीर्ण पृथ्वी वित्तानें&#x27; — उपभोगसाधनरूपी, दृष्ट आणि अदृष्ट अशा कर्मसाधनरूपी वित्तानें संपन्न, पूर्ण — म्हणजे राजा, पृथ्वीपति, असा अर्थ. आणि त्याचा जो आनंद तो एक मानुष आनंद — मनुष्यांमधील प्रकृष्ट एक आनंद होय. &#x27;शंभर मानुष आनंद मिळून मनुष्यगंधर्वांचा एक आनंद होतो.&#x27; मानुष आनंदापेक्षां शतगुणानें उत्कृष्ट मनुष्यगंधर्वांचा आनंद होतो. मनुष्य असून कर्मविद्याविशेषानें गंधर्वत्व पावलेले ते मनुष्यगंधर्व. ते अंतर्धानादि शक्तींनीं संपन्न, सूक्ष्म कार्यकारण (शरीरेंद्रिय) असलेले. म्हणून त्यांना प्रतिघात अल्प आणि द्वंद्वप्रतिघाताची शक्ति व साधनसंपत्ति असते. त्यामुळें अप्रतिहत, प्रतीकारवान् अशा मनुष्यगंधर्वाला चित्तप्रसाद होतो; त्या प्रसादविशेषामुळें सुखविशेषाची अभिव्यक्ति होते. अशा रीतीनें पूर्वपूर्व भूमिकेपासून उत्तरोत्तर भूमिकेंत प्रसादविशेषामुळें शतगुण आनंदोत्कर्ष संभवतो. प्रारंभीं &#x27;अकामहत&#x27; हें ग्रहण यासाठीं — मनुष्यविषयभोगाच्या कामानें अभिहत नसलेल्या श्रोत्रियाचा आनंद मानुष आनंदापेक्षां शतगुणानें उत्कृष्ट — मनुष्यगंधर्वाशीं तुल्य — असें सांगावयाचें, हाच हेतु. &#x27;साधुयुवा अध्यायक&#x27; यानें श्रोत्रियत्व आणि अवृजिनत्व गृहीत होतें; कारण तीं दोन्ही सर्वत्र अविशिष्ट आहेत. पण अकामहतत्व विशेषण दिलें आहे, कारण विषयाच्या उत्कर्षापकर्षानुसार सुखाचा उत्कर्षापकर्ष होतो; म्हणून &#x27;अकामहत&#x27; हें ग्रहण — त्या विशेषामुळें शतगुण सुखोत्कर्षाची उपलब्धि होत असल्यामुळें परमानंदप्राप्तीचें साधन म्हणून अकामहतत्वाचें विधान करण्यासाठीं. बाकीचें व्याख्यात झालें आहे. &#x27;देवगंधर्व&#x27; जातींनेंच (गंधर्व) आहेत. &#x27;चिरलोकलोकानाम्&#x27; हें पितरांचें विशेषण — ज्यांचा लोक चिरकाल स्थायी आहे ते पितर &#x27;चिरलोकलोक&#x27; होत. &#x27;आजान&#x27; म्हणजे देवलोक; त्या आजानांत जन्मलेले ते आजानज देव — स्मार्त कर्मविशेषानें देवस्थानांत जन्मलेले. &#x27;कर्मदेव&#x27; म्हणजे वैदिक कर्मानेंच — अग्निहोत्रादिकानें — देवांना पोहोंचणारे. &#x27;देव&#x27; म्हणजे तेहतीस हविर्भुज (हवि भक्षण करणारे). इंद्र त्यांचा स्वामी; बृहस्पति त्याचा आचार्य. प्रजापति विराट् होय; त्रैलोक्य हेंच शरीर असलेला ब्रह्मा समष्टिव्यष्टिरूप, संसारमंडलव्यापी होय. जेथें हे आनंदभेद एकतेला पोहोंचतात — आणि धर्म, त्याचें निमित्त, त्याविषयींचें ज्ञान आणि निरतिशय अकामहतत्व जेथें (एक होतें) तो हा हिरण्यगर्भ ब्रह्मा; त्याचा हा आनंद अवृजिन, अकामहत श्रोत्रियाला सर्वतः प्रत्यक्ष उपलब्ध होतो. म्हणून हीं तीन साधनें आहेत, असें समजतें. त्यांत श्रोत्रियत्व आणि अवृजिनत्व नियत आहेत, पण अकामहतत्व उत्कर्ष पावतें — म्हणून तें प्रकृष्ट साधन आहे, असें समजतें. आणि त्या अकामहतत्वाच्या प्रकर्षानुसार उपलब्ध होणारा, श्रोत्रियाला प्रत्यक्ष असलेला ब्रह्माचा आनंद ज्या परमानंदाचा मात्रा, एकदेश आहे — &#x27;एतस्यैवानन्दस्यान्यानि भूतानि मात्रामुपजीवन्ति&#x27; (बृ. उ. 4।3।32) या अन्य श्रुतीनुसार. तो हा आनंद — ज्याचे मात्रा समुद्रजलाच्या थेंबांप्रमाणें विभक्त झालेले, आणि जेथें एकतेला पोहोंचून (विसावलेले) तो हा परमानंद — स्वाभाविक; कारण अद्वैतत्वामुळें येथें आनंद आणि आनंदी यांचा विभाग नाही. (अशी 2.8.1–4 ची व्याख्या संपली.) आतां या मीमांसेचें फल उपसंहारानें सांगितलें जातें —</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भीषा</span>
+    <span class="word-iast">bhīṣā</span>
+  </div>
+  <div><span class="word-grammar">अव्यय (भी + सा)</span></div>
+  
+  <p class="word-meaning lang-en">from fear</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयानें</p>
+  <div class="word-usage">
+    <div class="deva">भीषा वातः पवते नित्यम्।</div>
+    <div class="usage-iast">bhīṣā vātaḥ pavate nityam |</div>
+    <div class="usage-meaning lang-en">From fear of Him the wind ever blows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याच्या भयानें वारा नित्य वाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रशास्तृ</span>
+    <span class="word-iast">praśāstṛ</span>
+  </div>
+  <div><span class="word-grammar">पुं. (प्र + शास् + तृच्)</span></div>
+  
+  <p class="word-meaning lang-en">ruler; governor</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रशास्ता; नियंता</p>
+  <div class="word-usage">
+    <div class="deva">प्रशास्तरि सति नियमो भवति।</div>
+    <div class="usage-iast">praśāstari sati niyamo bhavati |</div>
+    <div class="usage-meaning lang-en">When a ruler exists, there is order.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियंता असतां नियम असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मीमांसा</span>
+    <span class="word-iast">mīmāṁsā</span>
+  </div>
+  <div><span class="word-grammar">स्त्री. (मन् + सन्)</span></div>
+  
+  <p class="word-meaning lang-en">inquiry; investigation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मीमांसा; चौकशी</p>
+  <div class="word-usage">
+    <div class="deva">आनन्दस्य मीमांसा श्रुतौ कृता।</div>
+    <div class="usage-iast">ānandasya mīmāṁsā śrutau kṛtā |</div>
+    <div class="usage-meaning lang-en">The inquiry into bliss is made in the Śruti.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुतींत आनंदाची मीमांसा केली आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">साधुयुवा</span>
+    <span class="word-iast">sādhuyuvā</span>
+  </div>
+  <div><span class="word-grammar">वि. (साधु + युवन्)</span></div>
+  
+  <p class="word-meaning lang-en">a good youth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चांगला तरुण</p>
+  <div class="word-usage">
+    <div class="deva">साधुयुवा अध्यायकः सुखी भवति।</div>
+    <div class="usage-iast">sādhuyuvā adhyāyakaḥ sukhī bhavati |</div>
+    <div class="usage-meaning lang-en">The good youthful student is happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चांगला तरुण विद्यार्थी सुखी होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अध्यायकः</span>
+    <span class="word-iast">adhyāyakaḥ</span>
+  </div>
+  <div><span class="word-grammar">पुं. (अधि + इ + ण्वुल्)</span></div>
+  
+  <p class="word-meaning lang-en">student of the Veda</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्ययन करणारा; विद्यार्थी</p>
+  <div class="word-usage">
+    <div class="deva">अध्यायकः वेदमधीते नित्यम्।</div>
+    <div class="usage-iast">adhyāyakaḥ vedam adhīte nityam |</div>
+    <div class="usage-meaning lang-en">The student ever studies the Veda.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्यार्थी नित्य वेदाध्ययन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आशिष्ठः</span>
+    <span class="word-iast">āśiṣṭhaḥ</span>
+  </div>
+  <div><span class="word-grammar">वि. अतिशयार्थ</span></div>
+  
+  <p class="word-meaning lang-en">most full of aspiration</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आशेनें अत्यंत युक्त</p>
+  <div class="word-usage">
+    <div class="deva">आशिष्ठो नरः कार्यं साधयति।</div>
+    <div class="usage-iast">āśiṣṭho naraḥ kāryaṁ sādhayati |</div>
+    <div class="usage-meaning lang-en">The most aspirant man accomplishes his task.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत आशावान् मनुष्य कार्य सिद्ध करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृढिष्ठः</span>
+    <span class="word-iast">dṛḍhiṣṭhaḥ</span>
+  </div>
+  <div><span class="word-grammar">वि. अतिशयार्थ</span></div>
+  
+  <p class="word-meaning lang-en">firmest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत दृढ</p>
+  <div class="word-usage">
+    <div class="deva">दृढिष्ठा बुद्धिः न विचलति।</div>
+    <div class="usage-iast">dṛḍhiṣṭhā buddhiḥ na vicalati |</div>
+    <div class="usage-meaning lang-en">The firmest mind does not waver.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत दृढ बुद्धि डळमळत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बलिष्ठः</span>
+    <span class="word-iast">baliṣṭhaḥ</span>
+  </div>
+  <div><span class="word-grammar">वि. अतिशयार्थ</span></div>
+  
+  <p class="word-meaning lang-en">strongest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत बलवान्</p>
+  <div class="word-usage">
+    <div class="deva">बलिष्ठो राजा पृथिवीं पाति।</div>
+    <div class="usage-iast">baliṣṭho rājā pṛthivīṁ pāti |</div>
+    <div class="usage-meaning lang-en">The strongest king protects the earth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत बलवान् राजा पृथ्वीचें रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मानुषः</span>
+    <span class="word-iast">mānuṣaḥ</span>
+  </div>
+  <div><span class="word-grammar">वि. (मनु + अण्)</span></div>
+  
+  <p class="word-meaning lang-en">human</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानुष; मानवी</p>
+  <div class="word-usage">
+    <div class="deva">मानुष आनन्दः परिमितो भवति।</div>
+    <div class="usage-iast">mānuṣa ānandaḥ parimito bhavati |</div>
+    <div class="usage-meaning lang-en">Human bliss is limited.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानवी आनंद मर्यादित असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शतम्</span>
+    <span class="word-iast">śatam</span>
+  </div>
+  <div><span class="word-grammar">नपुं.</span></div>
+  
+  <p class="word-meaning lang-en">a hundred</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंभर</p>
+  <div class="word-usage">
+    <div class="deva">शतं मानुषा आनन्दाः एकं भवति।</div>
+    <div class="usage-iast">śataṁ mānuṣā ānandāḥ ekaṁ bhavati |</div>
+    <div class="usage-meaning lang-en">A hundred human blisses become one (higher bliss).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंभर मानुष आनंद मिळून एक (उच्च आनंद) होतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Upaniṣad does something audacious here: it takes the most familiar thing in the world — ordinary human happiness — and turns it into a measuring rod for the infinite. A young, healthy, learned, powerful king ruling the whole earth: that is the ceiling of human joy. Then multiply by a hundred, step after step, through subtler and subtler orders of being, until the arithmetic breaks down and all the separate blisses merge into one. Śaṅkara&#x27;s key move is to show that the multiplier is not power or wealth but desirelessness — akāmahatatva. Each hundredfold leap is really a subtraction: less nescience, less craving, less obstruction, more serenity. The ladder of bliss is a ladder of letting go.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>उपनिषद् येथें धाडसी गोष्ट करतें: जगांतील सर्वांत परिचित गोष्ट — सामान्य मानवी सुख — घेऊन तिलाच अनंताचें मापदंड बनवतें. तरुण, निरोगी, विद्वान्, बलवान्, सर्व पृथ्वीवर राज्य करणारा राजा: हें मानवी आनंदाचें शिखर. मग शतगुणानें, पायरीपायरीनें, अधिकाधिक सूक्ष्म अशा सत्ताक्रमांतून गुणाकार करा, जोपर्यंत गणितच मोडत नाही आणि सर्व वेगवेगळे आनंद एकांत विलीन होत नाहींत. शंकराचार्यांची मुख्य युक्ति ही की गुणक सत्ता किंवा धन नसून अकामहतत्व — निरिच्छता — आहे. प्रत्येक शतगुण झेप ही खरें तर वजाबाकी आहे: कमी अविद्या, कमी तृष्णा, कमी अडथळा, अधिक प्रसन्नता. आनंदाची शिडी ही सोडून देण्याची शिडी आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Grammatical note</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara treats &#x27;bhīṣā&#x27; as an instrumental of cause: the cosmic powers do not merely happen to be orderly — their very regularity (niyama) demands a ruler, just as servants&#x27; disciplined work demands a king. The verse is thus not poetry about fear but a cosmological proof: observable cosmic order implies a conscious governor, and that governor is ānanda itself — the frightening ruler turns out to be bliss.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य &#x27;भीषा&#x27; ला हेत्वर्थी तृतीया मानतात: वैश्विक शक्ति केवळ योगायोगानें नियमित नाहींत — त्यांचा नियमच नियंता मागतों, जसा सेवकांचें शिस्तबद्ध काम राजा मागतें. हा श्लोक म्हणजे भयाचें काव्य नसून वैश्विक पुरावा आहे: दिसणारी वैश्विक व्यवस्था चेतन नियंता सूचित करते, आणि तो नियंता आनंदच आहे — भयप्रद वाटणारा शासक प्रत्यक्षांत आनंद निघतो.</p></div></div><div class="commentary"><div class="src">Teacher&#x27;s note</div><div class="lang-en"><div class="trans-label">English</div><p>Notice the care with which Śaṅkara defines the unit of bliss: not a miserable man, not an old scholar, but the maximum — youth, health, learning, power, world-kingship all at once. The Upaniṣad refuses to cheat by starting low. And then the quiet revolution: beside this peak stands the śrotriya akāmahata — the desireless Vedic scholar — whose bliss already equals the next hundredfold plane. Outer fortune can be outdone by inner freedom, starting now.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदाचें एकक शंकराचार्य किती काळजीनें ठरवतात तें पहा: दुःखी मनुष्य नव्हे, वृद्ध पंडित नव्हे, तर कमाल — तारुण्य, आरोग्य, विद्या, सत्ता, विश्वसाम्राज्य एकदम. उपनिषद् खालून सुरुवात करून फसवणूक करीत नाही. आणि मग शांत क्रांति: या शिखराजवळ उभा आहे श्रोत्रिय अकामहत — निरिच्छ वेदज्ञ — ज्याचा आनंद आधींच पुढच्या शतगुण भूमिकेएवढा आहे. बाह्य भाग्याला आंतरिक मुक्ति आतांच मागें टाकूं शकते.</p></div></div><div class="commentary"><div class="src">Contemplative note</div><div class="lang-en"><div class="trans-label">English</div><p>Count the rungs as subtractions, not additions. Men-gandharvas are not happier because they have more, but because invisibility and subtle bodies mean less obstruction (pratighāta) — fewer collisions with the world, hence more cittaprasāda, serenity. Every being&#x27;s bliss is the same ocean showing through a thinner veil. Ask yourself: what is my thinnest veil right now, and what would one degree less of craving reveal?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पायऱ्या बेरजा म्हणून नव्हे, वजाबाकी म्हणून मोजा. मनुष्यगंधर्व अधिक असल्यामुळें नव्हे, तर अंतर्धान आणि सूक्ष्म शरीरामुळें कमी अडथळा (प्रतिघात) असल्यामुळें अधिक सुखी आहेत — जगाशीं कमी टक्कर, म्हणून अधिक चित्तप्रसाद. प्रत्येक जीवाचा आनंद हाच एक समुद्र पातळ पडद्यांतून दिसणारा आहे. स्वतःला विचारा: आत्तां माझा सर्वांत पातळ पडदा कोणता, आणि एक अंश कमी तृष्णा काय उघड करील?</p></div></div>
+
+
+<div class="pagenav"><a href="verse-31.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 2.7.1</div></a><a class="next" href="verse-33.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 2.8.2</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Taittirīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">तैत्तिरीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'taittiriya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Taittirīya 1.3.1 — Śikṣāvallī — The Chapter on Study: “सह नौ यशः। सह नौ ब्रह्मवर्चसम्। अथातः संहिताया उपनिषदं व्याख्यास्यामः। पञ्चस्वधिकरणेषु…” — English and Marathi translation, word-by-word analysis and commentary. Taittirīya Upaniṣad Study.">
+<title>Taittirīya 1.3.1 — Śikṣāvallī — The Chapter on Study</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Taittirīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Taittirīya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Śikṣāvallī — The Chapter on Study</a><span>&rsaquo;</span>
+  <span class="here">Mantra 1.3.1</span>
+</div>
+<h1>Mantra 1.3.1</h1>
+<p class="meta">Vallī 1: Śikṣāvallī — The Chapter on Study &middot; शिक्षावल्ली &middot; Mantra 3 of 52</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 10 sentences (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">सह नौ यशः। सह नौ ब्रह्मवर्चसम्। अथातः संहिताया उपनिषदं व्याख्यास्यामः। पञ्चस्वधिकरणेषु। अधिलोकमधिज्योतिषमधिविद्यमधिप्रजमध्यात्मम्। ता महासंहिता इत्याचक्षते। अथाधिलोकम्। पृथिवी पूर्वरूपम्। द्यौरुत्तररूपम्। आकाशः संधिः।।1।।</div>
+  <div class="verse-iast">saha nau yaśaḥ. saha nau brahmavarcasam. athātaḥ saṃhitāyā upaniṣadaṃ vyākhyāsyāmaḥ. pañcasvadhikaraṇeṣu. adhilokamadhijyautiṣamadhividyamadhiprajamadhyātmam. tā mahāsaṃhitā ityācakṣate. athādhilokam. pṛthivī pūrvarūpam. dyauruttararūpam. ākāśaḥ saṃdhiḥ. ||1||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सह नौ यशः। सह नौ ब्रह्म-वर्चसम्। अथ अतः संहितायाः उपनिषदम् व्याख्यास्यामः। पञ्चसु अधिकरणेषु। अधि-लोकम् अधि-ज्योतिषम् अधि-विद्यम् अधि-प्रजम् अधि-आत्मम्। ताः महा-संहिताः इति आचक्षते। अथ अधि-लोकम्। पृथिवी पूर्व-रूपम्। द्यौः उत्तर-रूपम्। आकाशः संधिः॥१॥</div><div class="vig-iast">saha nau yaśaḥ. saha nau brahma-varcasam. atha ataḥ saṃhitāyāḥ upaniṣadam vyākhyāsyāmaḥ. pañcasu adhikaraṇeṣu. adhi-lokam adhi-jyautiṣam adhi-vidyam adhi-prajam adhi-ātmam. tāḥ mahā-saṃhitāḥ iti ācakṣate. atha adhi-lokam. pṛthivī pūrva-rūpam. dyauḥ uttara-rūpam. ākāśaḥ saṃdhiḥ. ||1||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यशः नौ सह (भवतु) । ब्रह्मवर्चसम् नौ सह (भवतु) । अथ अतः संहितायाः उपनिषदम् पञ्चसु अधिकरणेषु व्याख्यास्यामः । अधिलोकम् अधिज्योतिषम् अधिविद्यम् अधिप्रजम् अध्यात्मम् । ताः महासंहिताः इति आचक्षते । अथ अधिलोकम् । पृथिवी पूर्वरूपम् । द्यौः उत्तररूपम् । आकाशः संधिः ॥</div><div class="vig-iast">yaśaḥ nau saha (bhavatu) | brahmavarcasam nau saha (bhavatu) | atha ataḥ saṃhitāyāḥ upaniṣadam pañcasu adhikaraṇeṣu vyākhyāsyāmaḥ | adhilokam adhijyautiṣam adhividyam adhiprajam adhyātmam | tāḥ mahāsaṃhitāḥ iti ācakṣate | atha adhilokam | pṛthivī pūrvarūpam | dyauḥ uttararūpam | ākāśaḥ saṃdhiḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>May glory be ours together; may the radiance of Brahman be ours together. Now, therefore, we shall expound the secret teaching (upaniṣad) of the saṃhitā, in five spheres of reference: with reference to the worlds, to the luminaries, to knowledge, to progeny, and to the self. These the knowers call the great saṃhitās. Now, with reference to the worlds: the earth is the prior form, heaven the latter form, and the mid-region (ākāśa) the juncture.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कीर्ती आमची दोघांची एकत्र असो; ब्रह्मवर्चसही आमचे दोघांचे एकत्र असो. आता संहितेची उपनिषद आम्ही पाच अधिकरणांत सांगणार आहोत: अधिलोक, अधिज्योतिष, अधिविद्य, अधिप्रज आणि अध्यात्म. यांना ज्ञाते &#x27;महासंहिता&#x27; असे म्हणतात. आता अधिलोकाबद्दल: पृथ्वी हे पूर्वरूप, द्यौ (स्वर्गलोक) हे उत्तररूप, आणि आकाश (अंतरिक्ष) हा संधि.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Śāṅkarabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>तृतीय अनुवाक अधुना संहितोपनिषदुच्यते -</p><p>तत्र संहिताद्युपनिषत्परिज्ञाननिमित्तं यद्यशः प्रार्थ्यते तन्नावावयोः, शिष्याचार्ययोः सहैवास्तु। तन्निमित्तं च यद्ब्रह्मवर्चसं तेजस्तच्च सहैवास्त्विति शिष्यवचनमाशीः। शिष्यस्य ह्यकृतार्थत्वात्प्रार्थनोपपद्यते नाचार्यस्य। कृतार्थत्वात्। कृतार्थो ह्याचार्यो नाम भवति। अथानन्तरमध्ययनलक्षणविधानस्य, अतो यतोऽत्यर्थं ग्रन्थभाविता बुद्धिर्न शक्यते सहसार्थज्ञानविषयेऽवतारयितुमित्यतः संहिताया उपनिषदं संहिताविषयं दर्शनमित्येतद्ग्रन्थसंनिकृष्टामेव व्याख्यास्यामः, पञ्चस्वधिकरणेष्वाश्रयेषु ज्ञानविषयेष्वित्यर्थः। कानि तानीत्याह अधिलोकं लोकेष्वधि यद्दर्शनं तदधिलोकम्। तथाधिज्यौतिषमधिविद्यमधिप्रजमध्यात्ममिति। ताः एताः पञ्चविषया उपनिषदो लोकादिमहावस्तुविषयत्वात्संहिताविषयत्वाच्च महत्यश्च ताः संहिताश्च महासंहिता इत्याचक्षते कथयन्ति वेदविदः। अथ तासां यथोपन्यस्तानामधिलोकं दर्शनमुच्यते। दर्शनक्रमविवक्षार्थोऽथशब्दः सर्वत्र। पृथिवी पूर्वरूपं पूर्वो वर्णः पूर्वरूपम्। संहितायाः पूर्वे वर्णे पृथिवीदृष्टिः कर्तव्येत्युक्तं भवति। तथा द्यौः उत्तररूपमाकाशोऽन्तरिक्षलोकः संधिर्मध्यं पूर्वोत्तररूपयोः संधीयेते अस्मिन्पूर्वोत्तररूपे इति। वायुः संधानम्। संधीयतेऽनेनेति संधानम्। इत्यधिलोकं दर्शनमुक्तम्। अथाधिज्यौतिषमित्यादि समानम्। इतीमा इत्युक्ता उप प्रदर्श्यन्ते। यः कश्चिदेवमेता महासंहिता व्याख्याता वेदोपास्ते। वेदेत्युपासनं स्याद्विज्ञानाधिकारात् &quot;इति प्राचीनयोग्योपास्स्व&quot; इति च वचनात्। उपासनं च यथासास्त्रं तुल्यप्रत्ययसन्ततिरसंकीर्णा चातत्प्रत्ययैः शास्त्रोक्तालम्बनविषया इति। प्रसिद्धश्चोपासनशब्दार्थो लोके गुरुमुपास्ते राजानमुपास्त इति। यो हि गुर्वादीन्सन्ततमुपचरति स उपास्त इत्युच्यते। स च फलमाप्नोत्युपासनस्य। अतोऽत्रापि च य एवं वेद संधीयते प्रजादिभिः स्वर्गान्तैः। प्रजादिफलान्याप्नोतीत्यर्थः।।1-4।।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Third anuvāka. Now the secret teaching concerning saṁhitā (euphonic combination) is taught.</p><p>Here, the glory that is prayed for as the fruit of knowing the Upaniṣad of the saṃhitā and the rest — let that be ours together, of us two, the teacher and the pupil together. And the radiance of Brahman, the brilliance whose cause is that same knowledge — let that too be ours together: this benediction is the pupil&#x27;s utterance. For prayer is fitting for the pupil, since he has not yet attained his end; it is not fitting for the teacher, since he has attained his end — for a teacher is, by definition, one who has attained his end. Next — after the injunction whose distinguishing mark is study — since a mind steeped in the text cannot be plunged all at once into the sphere of knowing the meaning, therefore we shall expound, keeping it close to the text itself, the Upaniṣad of the saṃhitā — that is, the vision whose object is the saṃhitā — in the five spheres of reference, the substrates, the fields of knowledge. Which are they? He says: &quot;with reference to the worlds&quot; — the vision directed upon the worlds is the one &quot;with reference to the worlds&quot;; likewise &quot;with reference to the luminaries, to knowledge, to progeny, to the self.&quot; These Upaniṣads of fivefold object the knowers of the Veda call &quot;the great saṃhitās&quot; — because their objects are the great entities beginning with the worlds, because their object is the saṃhitā, and because they are great saṃhitās. Now, of these in the order in which they were stated, the vision with reference to the worlds is taught. The word &quot;now&quot; (atha) serves everywhere to mark the intended order of the visions. &quot;The earth is the prior form&quot;: the prior letter is the prior form — on the prior letter of the saṃhitā the vision of the earth is to be made; this is what is said. Likewise &quot;heaven is the latter form&quot;; the ākāśa, the mid-region, is the juncture — the middle of the prior and latter forms, in which the prior and latter forms are joined. &quot;The wind is the joining&quot;: that by which the two are joined is the joining. Thus the vision with reference to the worlds has been stated. &quot;Now with reference to the luminaries&quot; and the rest is similar. Thus these are set forth as stated. Whoever thus knows — meditates upon — these great saṃhitās as expounded: &quot;knows&quot; here means &quot;meditates,&quot; since the context is knowledge, and because of the statement &quot;thus the ancient worthy one should meditate&quot; (iti prācīnayogyopāssva). And meditation (upāsana), according to the scripture, is an unbroken stream of uniform cognitions, unmixed with cognitions of other things, directed upon the support taught by the scripture. The meaning of the word &quot;upāsana&quot; is well known in the world: &quot;he attends upon the teacher,&quot; &quot;he attends upon the king&quot; — for whoever constantly serves teachers and the like is said to &quot;attend upon&quot; them, and he obtains the fruit of that attendance. So here too, whoever thus knows is joined with progeny and the rest, ending with heaven — he obtains the fruits beginning with progeny; this is the meaning.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तिसरा अनुवाक. आता संहितेविषयीचे उपनिषद् सांगितले जाते.</p><p>येथे संहितादींच्या उपनिषदेच्या ज्ञानामुळे मिळणारे जे यश मागितले जाते, ते आमच्या दोघांचे — शिष्य आणि आचार्य यांचे — एकत्र असो. आणि त्याच ज्ञानामुळे मिळणारे जे ब्रह्मवर्चस — तेज — तेही आमचे एकत्र असो: हा आशीर्वाद शिष्याचे वचन आहे. कारण प्रार्थना शिष्याला शोभते, कारण त्याचे कार्य अद्याप सिद्ध झालेले नाही; आचार्याला नाही, कारण त्याचे कार्य सिद्ध झालेले आहे — आचार्य म्हणजेच कृतार्थ असलेला. आता — अध्ययन हेच लक्षण असलेल्या विधानानंतर — ग्रंथातच बुडालेली बुद्धी एकाएकी अर्थज्ञानाच्या विषयात उतरवता येत नसल्यामुळे, आम्ही ग्रंथालाच धरून संहितेची उपनिषद सांगणार आहोत — म्हणजे संहिताच विषय असलेले दर्शन — पाच अधिकरणांत, जे आश्रय आहेत, ज्ञानाचे विषय आहेत. ती कोणती? तो म्हणतो: &quot;अधिलोक&quot; — लोकांवर अधिष्ठित जे दर्शन ते अधिलोक; तसेच अधिज्योतिष, अधिविद्य, अधिप्रज, अध्यात्म. या पाच विषयांच्या उपनिषदांना वेदज्ञ &quot;महासंहिता&quot; असे म्हणतात — कारण त्यांचे विषय लोकादी महान वस्तू आहेत, कारण त्यांचा विषय संहिता आहे, आणि त्या महान संहिता आहेत. आता त्यांच्यापैकी सांगितलेल्या क्रमाने अधिलोकाचे दर्शन सांगितले जाते. &quot;अथ&quot; हा शब्द सर्वत्र दर्शनांच्या क्रमाचा बोध करण्यासाठी आहे. &quot;पृथ्वी हे पूर्वरूप&quot; — पूर्व वर्ण हेच पूर्वरूप: संहितेच्या पूर्व वर्णावर पृथ्वीची दृष्टी करावी, असे सांगितले आहे. तसेच &quot;द्यौ हे उत्तररूप&quot;; आकाश, म्हणजे अंतरिक्षलोक, हा संधि — पूर्व आणि उत्तर रूपांचे मध्य, ज्यात पूर्व आणि उत्तर रूपे जोडली जातात. &quot;वायू हे संधान&quot;: ज्याने ती जोडली जातात ते संधान. असे अधिलोकाचे दर्शन सांगितले. &quot;आता अधिज्योतिष&quot; इत्यादी सारखेच आहे. अशा या सांगितल्याप्रमाणे दाखविल्या जातात. जो कोणी अशा सांगितलेल्या या महासंहिता जाणतो — उपासना करतो: &quot;जाणतो&quot; म्हणजे &quot;उपासना करतो&quot;, कारण संदर्भ ज्ञानाचा आहे, आणि &quot;असे प्राचीन योग्याने उपासना करावी&quot; (इति प्राचीनयोग्योपास्स्व) या वचनामुळे. आणि शास्त्रानुसार उपासना म्हणजे एकसारख्या ज्ञानांची अखंड धारा, इतर ज्ञानांत मिसळलेली नसलेली, शास्त्रोक्त आलंबनावर आधारलेली. लोकात &quot;उपासना&quot; या शब्दाचा अर्थ प्रसिद्ध आहे: &quot;गुरूची उपासना करतो&quot;, &quot;राजाची उपासना करतो&quot; — जो गुरू आदिंची सतत सेवा करतो तो &quot;उपासना करतो&quot; असे म्हटले जाते; आणि त्याला त्या उपासनेचे फळ मिळते. म्हणून येथेही जो अशा प्रकारे जाणतो तो प्रजादींनी — स्वर्गापर्यंत — युक्त होतो: प्रजादींची फळे मिळवतो, असा अर्थ.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यशस्</span>
+    <span class="word-iast">yaśas</span>
+  </div>
+  <div><span class="word-grammar">neuter noun (stem yaśas)</span></div>
+  
+  <p class="word-meaning lang-en">glory, fame</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कीर्ती, यश</p>
+  <div class="word-usage">
+    <div class="deva">यशो लभते विद्वान्।</div>
+    <div class="usage-iast">yaśo labhate vidvān.</div>
+    <div class="usage-meaning lang-en">The learned man obtains glory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्वान् यश मिळवतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मवर्चसम्</span>
+    <span class="word-iast">brahmavarcasam</span>
+  </div>
+  <div><span class="word-grammar">accusative singular neuter (brahma-varcas, &#x27;Brahman-lustre&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">the radiance of Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मवर्चस</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मवर्चसं तेजो द्विजस्य।</div>
+    <div class="usage-iast">brahmavarcasaṃ tejo dvijasya.</div>
+    <div class="usage-meaning lang-en">The radiance of Brahman is the brilliance of the twice-born.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मवर्चस हे द्विजाचे तेज आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संहिता</span>
+    <span class="word-iast">saṃhitā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun</span></div>
+  
+  <p class="word-meaning lang-en">the joined, continuous text; the saṃhitā-text of the Veda</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संहिता</p>
+  <div class="word-usage">
+    <div class="deva">संहितां पठति शिष्यः।</div>
+    <div class="usage-iast">saṃhitāṃ paṭhati śiṣyaḥ.</div>
+    <div class="usage-meaning lang-en">The pupil recites the saṃhitā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्य संहिता म्हणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपनिषद्</span>
+    <span class="word-iast">upaniṣad</span>
+  </div>
+  <div><span class="word-grammar">feminine noun</span></div>
+  
+  <p class="word-meaning lang-en">secret teaching; an Upaniṣad</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपनिषद्</p>
+  <div class="word-usage">
+    <div class="deva">उपनिषदं व्याख्यास्यामः।</div>
+    <div class="usage-iast">upaniṣadaṃ vyākhyāsyāmaḥ.</div>
+    <div class="usage-meaning lang-en">We shall expound the Upaniṣad.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही उपनिषद सांगणार आहोत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधिकरण</span>
+    <span class="word-iast">adhikaraṇa</span>
+  </div>
+  <div><span class="word-grammar">neuter noun</span></div>
+  
+  <p class="word-meaning lang-en">sphere of reference, substrate, locus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधिकरण</p>
+  <div class="word-usage">
+    <div class="deva">पञ्चस्वधिकरणेषु दर्शनम्।</div>
+    <div class="usage-iast">pañcasvadhikaraṇeṣu darśanam.</div>
+    <div class="usage-meaning lang-en">The vision is taught in the five spheres of reference.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाच अधिकरणांत दर्शन सांगितले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूर्वरूप</span>
+    <span class="word-iast">pūrvarūpa</span>
+  </div>
+  <div><span class="word-grammar">neuter noun</span></div>
+  
+  <p class="word-meaning lang-en">the prior form; the prior letter of a sandhi</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्वरूप</p>
+  <div class="word-usage">
+    <div class="deva">पृथिवी पूर्वरूपम्।</div>
+    <div class="usage-iast">pṛthivī pūrvarūpam.</div>
+    <div class="usage-meaning lang-en">The earth is the prior form.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पृथ्वी हे पूर्वरूप आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उत्तररूप</span>
+    <span class="word-iast">uttararūpa</span>
+  </div>
+  <div><span class="word-grammar">neuter noun</span></div>
+  
+  <p class="word-meaning lang-en">the latter form; the latter letter of a sandhi</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्तररूप</p>
+  <div class="word-usage">
+    <div class="deva">द्यौरुत्तररूपम्।</div>
+    <div class="usage-iast">dyauruttararūpam.</div>
+    <div class="usage-meaning lang-en">Heaven is the latter form.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्यौ हे उत्तररूप आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संधि</span>
+    <span class="word-iast">saṃdhi</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">juncture, joining; euphonic combination</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संधि</p>
+  <div class="word-usage">
+    <div class="deva">आकाशः संधिः।</div>
+    <div class="usage-iast">ākāśaḥ saṃdhiḥ.</div>
+    <div class="usage-meaning lang-en">The mid-region is the juncture.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश हा संधि आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्याख्यास्यामः</span>
+    <span class="word-iast">vyākhyāsyāmaḥ</span>
+  </div>
+  <div><span class="word-grammar">1st person plural future of vi-ā-khyā</span></div>
+  
+  <p class="word-meaning lang-en">we shall expound</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही सांगणार आहोत</p>
+  <div class="word-usage">
+    <div class="deva">आचार्याः शिष्येभ्यो व्याख्यास्यन्ति।</div>
+    <div class="usage-iast">ācāryāḥ śiṣyebhyo vyākhyāsyanti.</div>
+    <div class="usage-meaning lang-en">The teachers will expound to the pupils.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आचार्य शिष्यांना सांगतील.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आचक्षते</span>
+    <span class="word-iast">ācakṣate</span>
+  </div>
+  <div><span class="word-grammar">3rd person plural present middle of ā-cakṣ</span></div>
+  
+  <p class="word-meaning lang-en">they call, they declare</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते म्हणतात</p>
+  <div class="word-usage">
+    <div class="deva">वेदविद आचक्षते।</div>
+    <div class="usage-iast">vedavida ācakṣate.</div>
+    <div class="usage-meaning lang-en">The knowers of the Veda declare.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदज्ञ सांगतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The anuvāka opens not with doctrine but with a prayer said together — teacher and pupil asking that glory and the radiance of Brahman be theirs jointly. Śaṅkara notices whose voice this is: the pupil&#x27;s, for only the one who has not yet arrived needs to pray. Then comes the method: the mind, soaked in the text of the saṃhitā, is led gently from sound to meaning — the letters of euphonic combination become a ladder of five visions, from the worlds outside to the self within. The Upaniṣad&#x27;s secret is not far from its sound.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा अनुवाक सिद्धान्ताने नव्हे, तर एकत्र म्हटलेल्या प्रार्थनेने सुरू होतो — आचार्य आणि शिष्य दोघेही कीर्ती आणि ब्रह्मवर्चस एकत्र मागतात. शंकराचार्यांच्या लक्षात येते की हे कोणाचे वचन आहे: शिष्याचे, कारण ज्याचे कार्य अद्याप सिद्ध झालेले नाही त्यालाच प्रार्थना करावी लागते. मग पद्धत येते: संहितेच्या पाठात भिजलेली बुद्धी हळूहळू ध्वनीकडून अर्थाकडे नेली जाते — संधीचे वर्ण पाच दर्शनांची शिडी बनतात, बाहेरील लोकांपासून आतील आत्म्यापर्यंत. उपनिषदेचे रहस्य तिच्या ध्वनीपासून दूर नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Teacher&#x27;s note</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara reads the opening prayer as the pupil&#x27;s words, not the teacher&#x27;s — a small but telling point of spiritual psychology: the one who has arrived does not pray for arrival. The joint &#x27;together&#x27; (saha) matters too: in this tradition knowledge is not taken alone but received in a relationship, and the fruit is wished for both.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य सुरुवातीची प्रार्थना आचार्यांची नव्हे, तर शिष्याची वचने म्हणून वाचतात — अध्यात्मिक मानसशास्त्रातील एक लहान पण सूचक मुद्दा: जो पोहोचला आहे तो पोहोचण्यासाठी प्रार्थना करत नाही. &#x27;एकत्र&#x27; (सह) हेही महत्त्वाचे आहे: या परंपरेत ज्ञान एकट्याने घेतले जात नाही, तर नात्यातून प्राप्त होते, आणि फळ दोघांनाही इच्छिले जाते.</p></div></div><div class="commentary"><div class="src">Meditation note</div><div class="lang-en"><div class="trans-label">English</div><p>The definition of upāsana given here — an unbroken stream of uniform cognition fixed on the scriptural support — becomes the standard Advaita account of meditation. Śaṅkara even appeals to ordinary usage: attending upon a teacher or a king is upāsana, and the fruit follows attendance. Meditation is sustained, exclusive attention, not a momentary thought.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे दिलेली उपासनेची व्याख्या — शास्त्रोक्त आलंबनावर स्थिर असलेली एकसारख्या ज्ञानांची अखंड धारा — ही अद्वैताची ध्यानाविषयीची प्रमाणभूत मांडणी बनते. शंकराचार्य लोकव्यवहाराचाही आधार घेतात: गुरूची किंवा राजाची सेवा करणे हीच उपासना, आणि सेवेनंतर फळ मिळते. ध्यान म्हणजे टिकलेले, अनन्य लक्ष, क्षणिक विचार नव्हे.</p></div></div><div class="commentary"><div class="src">Grammar note</div><div class="lang-en"><div class="trans-label">English</div><p>Pūrvarūpa and uttararūpa are the &#x27;prior letter&#x27; and &#x27;latter letter&#x27; of a sandhi junction — the very sounds the Śikṣāvallī began by teaching how to join. Śaṅkara turns phonetics into cosmology: on the first sound meditate the earth, on the second heaven, on the junction the mid-region. The science of pronunciation becomes a science of seeing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पूर्वरूप आणि उत्तररूप ही संधीच्या &#x27;पूर्व वर्ण&#x27; आणि &#x27;उत्तर वर्ण&#x27; आहेत — हेच ते ध्वनी जे शिक्षावल्लीने सुरुवातीला जोडायला शिकवले. शंकराचार्य ध्वनिशास्त्राचे ब्रह्मांडशास्त्र करतात: पहिल्या ध्वनीवर पृथ्वीचे ध्यान करा, दुसऱ्यावर स्वर्गाचे, संधीवर अंतरिक्षाचे. उच्चारशास्त्र हे दर्शनशास्त्र बनते.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-2.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 1.2.1</div></a><a class="next" href="verse-4.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 1.3.2</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Taittirīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">तैत्तिरीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'taittiriya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

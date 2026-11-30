@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Taittirīya 1.2.1 — Śikṣāvallī — The Chapter on Study: “शीक्षां व्याख्यास्यामः। वर्णः स्वरः। मात्रा बलम्। साम सन्तानः। इत्युक्तः शीक्षाध्यायः ॥ १ ॥” — English and Marathi translation, word-by-word analysis and commentary. Taittirīya Upaniṣad Study.">
+<title>Taittirīya 1.2.1 — Śikṣāvallī — The Chapter on Study</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Taittirīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Taittirīya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Śikṣāvallī — The Chapter on Study</a><span>&rsaquo;</span>
+  <span class="here">Mantra 1.2.1</span>
+</div>
+<h1>Mantra 1.2.1</h1>
+<p class="meta">Vallī 1: Śikṣāvallī — The Chapter on Study &middot; शिक्षावल्ली &middot; Mantra 2 of 52</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 5 sentences (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">शीक्षां व्याख्यास्यामः। वर्णः स्वरः। मात्रा बलम्। साम सन्तानः। इत्युक्तः शीक्षाध्यायः ॥ १ ॥</div>
+  <div class="verse-iast">śīkṣāṁ vyākhyāsyāmaḥ | varṇaḥ svaraḥ | mātrā balam | sāma santānaḥ | ity uktaḥ śīkṣādhyāyaḥ || 1 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">शीक्षाम् वि-आ-ख्यास्यामः। वर्णः स्वरः। मात्रा बलम्। साम सन्तानः। इति उक्तः शीक्षा-अध्यायः ॥ १ ॥</div><div class="vig-iast">śīkṣām vi-ā-khyāsyāmaḥ | varṇaḥ svaraḥ | mātrā balam | sāma santānaḥ | iti uktaḥ śīkṣā-adhyāyaḥ || 1 ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">शीक्षाम् व्याख्यास्यामः । वर्णः स्वरः । मात्रा बलम् । साम सन्तानः । इति शीक्षाध्यायः उक्तः ॥</div><div class="vig-iast">śīkṣām vyākhyāsyāmaḥ | varṇaḥ svaraḥ | mātrā balam | sāma santānaḥ | iti śīkṣādhyāyaḥ uktaḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>We shall expound śīkṣā, the science of pronunciation: the phoneme, the accent, the mora, the force of articulation, the evenness of tone, the continuity of utterance. Thus has the chapter on śīkṣā been declared.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आम्ही शीक्षेचे — उच्चारणशास्त्राचे — व्याख्यान करू: वर्ण, स्वर, मात्रा, बल, साम, संतान. अशा प्रकारे शीक्षाध्याय सांगितला गेला.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Śāṅkarabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>द्वितीय अनुवाक अर्थज्ञानप्रधानत्वादुपनिषदो ग्रन्धपाठे यत्नोपरमो मा भूदिति शिक्षाध्याय आरभ्यते -</p><p>शिक्षा शिक्ष्यतेऽनयेति वर्णाद्युच्चारणलक्षणम्। शिक्ष्यन्त इति वा शिक्षा वर्णादयः। शिक्षैव शीक्षा। दैर्घ्यं छान्दसम्। तां शीक्षां व्याख्यास्यामो विस्पष्टमा समन्तात्कथयिष्यामः। चक्षिङः वा ख्याञादिष्टस्य व्याङ्पूर्वस्य व्यक्तवाक्कर्मण एतद्रूपम्। तत्र वर्णोऽकारादिः, स्वर उदात्तादिः, मात्रा ह्रस्वाद्याः, बलं प्रयत्नविशेषः, साम वर्णानां मध्यमवृत्त्योच्चारणं समता, सन्तानः सन्ततिः संहितेत्यर्थः। एष हि शिक्षितव्योऽर्थः। शिक्षा यस्मिन्नध्याये सोऽयं शीक्षाध्याय इत्येवमुक्त उदितः। उक्त इत्युपसंहारार्थः॥१॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Second anuvāka. Since the Upaniṣad gives primacy to the knowledge of meaning, lest effort in the recitation of the text slacken, the chapter on pronunciation (śikṣā) is begun.</p><p>Śikṣā is that by which (correct utterance) is learned — the teaching whose defining mark is the pronunciation of phonemes and the rest. Or śikṣā are the things to be learned: the phonemes and the rest. Śikṣā itself is śīkṣā; the lengthening of the vowel is Vedic license. That śīkṣā &quot;we shall expound&quot; — we shall declare it clearly, fully, on all sides. Or, this is the form of khyāñ — which is enjoined as the substitute for (the root) cakṣiṅ — preceded by the prefixes vi and ā, having clear utterance as its object. Among these: varṇa is a and the rest; svara is udātta and the rest; mātrā is the short vowel and the rest; bala is a particular kind of articulatory effort; sāma is evenness — the uttering of phonemes in a middle pitch; santāna is continuity, that is, saṁhitā, euphonic combination. For this is the subject-matter to be learned. &quot;The chapter in which there is śikṣā is the śīkṣādhyāya&quot; — thus it has been stated, declared. &quot;Stated&quot; (ukta) is for the sake of conclusion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरा अनुवाक. उपनिषदात अर्थज्ञानाला प्राधान्य असल्याने, ग्रंथपाठातील यत्न शिथिल होऊ नये म्हणून शिक्षा-अध्याय आरंभला जातो.</p><p>शिक्षा म्हणजे जिच्याद्वारे (योग्य उच्चारण) शिकले जाते — वर्णादींच्या उच्चारणलक्षण असलेली शिकवण. अथवा शिक्षा म्हणजे शिकावयाच्या गोष्टी: वर्णादी. शिक्षाच शीक्षा; स्वराची दीर्घता हे छांदस (वैदिक) स्वातंत्र्य आहे. त्या शीक्षेचे &quot;आम्ही व्याख्यान करू&quot; — आम्ही तिचे स्पष्टपणे, पूर्णपणे, सर्व बाजूंनी कथन करू. अथवा, (चक्षिङ् धातूच्या जागी) विहित असलेल्या ख्याञ् धातूचे, वि आणि आ या उपसर्गांनी युक्त, स्पष्ट वाणी हे कर्म असलेले हे रूप आहे. त्यांपैकी: वर्ण म्हणजे अ इत्यादी; स्वर म्हणजे उदात्त इत्यादी; मात्रा म्हणजे ह्रस्व इत्यादी; बल म्हणजे उच्चारणाच्या प्रयत्नाचा एक विशेष प्रकार; साम म्हणजे समता — वर्णांचे मध्यम वृत्तीने उच्चारण; संतान म्हणजे सातत्य, अर्थात संहिता. कारण हाच शिकावयाचा विषय आहे. &quot;ज्या अध्यायात शिक्षा आहे तो हा शीक्षाध्याय&quot; — अशा प्रकारे सांगितले, उदित केले गेले. &quot;उक्त&quot; (सांगितले) हे उपसंहारासाठी आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शीक्षा</span>
+    <span class="word-iast">śīkṣā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun</span></div>
+  
+  <p class="word-meaning lang-en">the science of correct pronunciation (a Vedāṅga)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्य उच्चारणाचे शास्त्र (एक वेदांग)</p>
+  <div class="word-usage">
+    <div class="deva">शीक्षया विना वेदपाठो न शुद्धो भवति।</div>
+    <div class="usage-iast">śīkṣayā vinā vedapāṭho na śuddho bhavati.</div>
+    <div class="usage-meaning lang-en">Without śīkṣā, the recitation of the Veda is not pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शीक्षेविना वेदपाठ शुद्ध होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्याख्यास्यामः</span>
+    <span class="word-iast">vyākhyāsyāmaḥ</span>
+  </div>
+  <div><span class="word-grammar">verb, 1st person plural, future (vi + ā + khyā)</span></div>
+  
+  <p class="word-meaning lang-en">we shall expound, explain fully</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही सविस्तर व्याख्यान करू</p>
+  <div class="word-usage">
+    <div class="deva">आचार्यः शिष्येभ्यः सूत्रार्थं व्याख्यास्यति।</div>
+    <div class="usage-iast">ācāryaḥ śiṣyebhyaḥ sūtrārthaṁ vyākhyāsyati.</div>
+    <div class="usage-meaning lang-en">The teacher will expound the meaning of the aphorism to the students.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आचार्य शिष्यांना सूत्रार्थाचे व्याख्यान करतील.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वर्णः</span>
+    <span class="word-iast">varṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">phoneme, letter, sound-unit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्ण, अक्षर, ध्वनी</p>
+  <div class="word-usage">
+    <div class="deva">वर्णानां सम्यगुच्चारणं शीक्षाया विषयः।</div>
+    <div class="usage-iast">varṇānāṁ samyag uccāraṇaṁ śīkṣāyā viṣayaḥ.</div>
+    <div class="usage-meaning lang-en">The correct utterance of phonemes is the subject of śīkṣā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्णांचे योग्य उच्चारण हा शीक्षेचा विषय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वरः</span>
+    <span class="word-iast">svaraḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">accent, tone (udātta, anudātta, svarita)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वर, आघात (उदात्त, अनुदात्त, स्वरित)</p>
+  <div class="word-usage">
+    <div class="deva">स्वरभेदेन मन्त्रार्थोऽपि भिद्यते।</div>
+    <div class="usage-iast">svarabhedena mantrārtho &#x27;pi bhidyate.</div>
+    <div class="usage-meaning lang-en">By a difference of accent even the meaning of a mantra changes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वराच्या भेदाने मंत्रार्थही बदलतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मात्रा</span>
+    <span class="word-iast">mātrā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun</span></div>
+  
+  <p class="word-meaning lang-en">mora, the measure of vowel length</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मात्रा, स्वराच्या लांबीचे माप</p>
+  <div class="word-usage">
+    <div class="deva">ह्रस्वदीर्घप्लुतभेदान्मात्रा त्रिविधा स्मृता।</div>
+    <div class="usage-iast">hrasvadīrghaplutabhedān mātrā trividhā smṛtā.</div>
+    <div class="usage-meaning lang-en">Mātrā is held to be threefold by the distinction of short, long, and protracted.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ह्रस्व, दीर्घ आणि प्लुत या भेदाने मात्रा त्रिविध मानली आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बलम्</span>
+    <span class="word-iast">balam</span>
+  </div>
+  <div><span class="word-grammar">neuter noun</span></div>
+  
+  <p class="word-meaning lang-en">force, the particular effort in articulation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बल, उच्चारणातील प्रयत्नविशेष</p>
+  <div class="word-usage">
+    <div class="deva">बलेन विना वर्णो न स्फुटं श्रूयते।</div>
+    <div class="usage-iast">balena vinā varṇo na sphuṭaṁ śrūyate.</div>
+    <div class="usage-meaning lang-en">Without force, the phoneme is not heard distinctly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बळाविना वर्ण स्पष्ट ऐकू येत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">साम</span>
+    <span class="word-iast">sāma</span>
+  </div>
+  <div><span class="word-grammar">neuter noun</span></div>
+  
+  <p class="word-meaning lang-en">evenness, uttering phonemes in a middle pitch</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समता, मध्यम स्वरात वर्णोच्चारण</p>
+  <div class="word-usage">
+    <div class="deva">साम्ना पठन् ऋषिर्मन्त्रं सममुच्चारयति।</div>
+    <div class="usage-iast">sāmnā paṭhan ṛṣir mantraṁ samam uccārayati.</div>
+    <div class="usage-meaning lang-en">Reciting with evenness, the seer utters the mantra evenly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समतेने पाठ करणारा ऋषी मंत्र समत्वाने उच्चारतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सन्तानः</span>
+    <span class="word-iast">santānaḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">continuity, unbroken flow; euphonic combination (saṁhitā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सातत्य, अखंड प्रवाह; संहिता</p>
+  <div class="word-usage">
+    <div class="deva">सन्तानेन पठितः पाठः संहितापाठ उच्यते।</div>
+    <div class="usage-iast">santānena paṭhitaḥ pāṭhaḥ saṁhitāpāṭha ucyate.</div>
+    <div class="usage-meaning lang-en">A recitation read with continuity is called saṁhitā-pāṭha.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सातत्याने केलेला पाठ संहितापाठ म्हणवतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संहिता</span>
+    <span class="word-iast">saṁhitā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun</span></div>
+  
+  <p class="word-meaning lang-en">continuous text; euphonic junction of words</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संहिता; शब्दांचा संधीयोग</p>
+  <div class="word-usage">
+    <div class="deva">संहितायां पदानि परस्परं संश्लिष्यन्ते।</div>
+    <div class="usage-iast">saṁhitāyāṁ padāni parasparaṁ saṁśliṣyante.</div>
+    <div class="usage-meaning lang-en">In saṁhitā, words join closely with one another.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संहितेत शब्द परस्परांशी घट्ट जुळतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अध्यायः</span>
+    <span class="word-iast">adhyāyaḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun</span></div>
+  
+  <p class="word-meaning lang-en">chapter, lesson, section of study</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्याय, धडा</p>
+  <div class="word-usage">
+    <div class="deva">शीक्षाध्याये षडङ्गानि वर्णादीनि निरूप्यन्ते।</div>
+    <div class="usage-iast">śīkṣādhyāye ṣaḍ aṅgāni varṇādīni nirūpyante.</div>
+    <div class="usage-meaning lang-en">In the śīkṣā-chapter the six limbs beginning with the phoneme are set forth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शीक्षाध्यायात वर्णादी सहा अंगे निरूपिली आहेत.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Upaniṣad does not begin with metaphysics but with the alphabet — with how to shape a sound in the mouth. Śaṅkara lingers lovingly over the grammar of vyākhyāsyāmaḥ itself, as if to say: precision is the first devotion. There is a profound humility here: before the mind dares to speak of Brahman, the tongue must be trained to speak at all. The sixfold analysis — phoneme, accent, measure, force, evenness, continuity — treats speech as a sacred craft, and reminds the student that the vessel of truth must be as carefully made as the truth is carefully sought.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>उपनिषद तत्त्वज्ञानाने सुरुवात करत नाही, तर वर्णमालेने — तोंडात ध्वनी कसा घडवायचा याने. शंकर स्वतः &#x27;व्याख्यास्यामः&#x27; या शब्दाच्या व्याकरणावर प्रेमाने रेंगाळतात, जणू सांगत आहेत: अचूकता हीच पहिली भक्ती. यात एक गंभीर नम्रता आहे: ब्रह्माविषयी बोलण्याचे धाडस मन करण्यापूर्वी जिभेला मुळात बोलायचे प्रशिक्षण हवे. षडंग विश्लेषण — वर्ण, स्वर, मात्रा, बल, साम, संतान — वाणीला पवित्र कला मानते आणि विद्यार्थ्याला आठवण करून देते की सत्याचे पात्र तितक्याच काळजीने घडवायला हवे जितक्या काळजीने सत्य शोधायचे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Śikṣā-bodhinī</div><div class="lang-en"><div class="trans-label">English</div><p>Why does a treatise on the Self open with phonetics? Because the Veda is śabda — revelation carried in sound — and a corrupted carrier corrupts the message. Śaṅkara&#x27;s derivation of śikṣā in two ways (the instrument of learning, and the things learned) shows that discipline and content are one: to learn pronunciation just is to be shaped by it. The student who masters varṇa and svara has already begun the inner training of attention.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आत्म्यावरील ग्रंथ ध्वनिशास्त्राने का सुरू होतो? कारण वेद हा शब्द आहे — ध्वनीतून वाहणारी श्रुती — आणि दूषित वाहक संदेश दूषित करतो. शिक्षेची शंकरांनी दोन प्रकारे केलेली व्युत्पत्ती (शिकण्याचे साधन आणि शिकावयाच्या गोष्टी) दाखवते की शिस्त आणि विषय एकच आहेत: उच्चारण शिकणे म्हणजेच त्याने घडणे. वर्ण आणि स्वर ज्याने साध्य केले त्याचे आंतरिक लक्ष-साधन आधीच सुरू झाले आहे.</p></div></div><div class="commentary"><div class="src">Pāṭha-dīpikā</div><div class="lang-en"><div class="trans-label">English</div><p>The six items — varṇa, svara, mātrā, bala, sāma, santāna — form a complete phenomenology of speech, from the smallest unit to the flowing sentence. Note bala, &quot;a particular effort&quot;: the tradition knew that the same phoneme uttered with different muscular engagement is a different event. Modern phonetics would call this articulatory force; the ṛṣis called it a limb of sacred study. Nothing about the human voice was too small for their reverence.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सहा अंगे — वर्ण, स्वर, मात्रा, बल, साम, संतान — ही वाणीची पूर्ण घटनाविज्ञान रचना आहे, सूक्ष्मतम एककापासून वाहत्या वाक्यापर्यंत. &#x27;बल&#x27; — &#x27;प्रयत्नविशेष&#x27; — लक्षात घ्या: एकच वर्ण वेगळ्या स्नायुशक्तीने उच्चारला तर ती वेगळी घटना असते, हे परंपरेला माहीत होते. आधुनिक ध्वनिशास्त्र याला उच्चारणबल म्हणेल; ऋषींनी याला पवित्र अध्ययनाचे अंग म्हटले. मानवी वाणीविषयीचे काहीही त्यांच्या आदरासाठी खूप लहान नव्हते.</p></div></div><div class="commentary"><div class="src">Sādhaka-vicāra</div><div class="lang-en"><div class="trans-label">English</div><p>&quot;We shall expound&quot; — the plural is the voice of the teaching lineage, not of one man. And Śaṅkara pauses to derive the very verb of expounding, tracing vyākhyāsyāmaḥ to its roots. The lesson for the student: before you explain anything, understand the instrument of explanation. Intellectual honesty begins with grammar — with saying exactly what you mean, no more and no less.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&quot;आम्ही व्याख्यान करू&quot; — हे बहुवचन एका व्यक्तीचे नसून शिकवणी-परंपरेचे आहे. आणि शंकर व्याख्यान करणाऱ्या क्रियापदाचीच व्युत्पत्ती काढायला थांबतात, &#x27;व्याख्यास्यामः&#x27; चा मागोवा त्याच्या धातूपर्यंत घेतात. विद्यार्थ्यासाठी धडा: काहीही स्पष्ट करण्यापूर्वी स्पष्टीकरणाचे साधन समजून घे. बौद्धिक प्रामाणिकपणा व्याकरणापासून सुरू होतो — नेमके म्हणायचे तेच म्हणणे, कमी नाही, जास्त नाही.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-1.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 1.1.1</div></a><a class="next" href="verse-3.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 1.3.1</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Taittirīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">तैत्तिरीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'taittiriya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

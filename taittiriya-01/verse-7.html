@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Taittirīya 1.4.1 — Śikṣāvallī — The Chapter on Study: “यश्छन्दसामृषभो विश्वरूपः। छन्दोभ्योऽध्यमृतात्संबभूव। स मेन्द्रो मेधया स्पृणोतु। अमृतस्य देव धारणो…” — English and Marathi translation, word-by-word analysis and commentary. Taittirīya Upaniṣad Study.">
+<title>Taittirīya 1.4.1 — Śikṣāvallī — The Chapter on Study</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Taittirīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Taittirīya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Śikṣāvallī — The Chapter on Study</a><span>&rsaquo;</span>
+  <span class="here">Mantra 1.4.1</span>
+</div>
+<h1>Mantra 1.4.1</h1>
+<p class="meta">Vallī 1: Śikṣāvallī — The Chapter on Study &middot; शिक्षावल्ली &middot; Mantra 7 of 52</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 9 sentences (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">यश्छन्दसामृषभो विश्वरूपः। छन्दोभ्योऽध्यमृतात्संबभूव। स मेन्द्रो मेधया स्पृणोतु। अमृतस्य देव धारणो भूयासम्। शरीरं मे विचर्षणम्। जिह्वा मे मधुमत्तमा। कर्णाभ्यां भूरि विश्रुवम्। ब्रह्मणः कोशोऽसि मेधया पिहितः श्रुतं मे गोपाय। आवहन्ती वितन्वाना।।1।।</div>
+  <div class="verse-iast">yaś chandasām ṛṣabho viśvarūpaḥ | chandobhyo &#x27;dhy amṛtāt saṃbabhūva | sa mendro medhayā spṛṇotu | amṛtasya deva dhāraṇo bhūyāsam | śarīraṃ me vicarṣaṇam | jihvā me madhumattamā | karṇābhyāṃ bhūri viśruvam | brahmaṇaḥ kośo &#x27;si medhayā pihitaḥ śrutaṃ me gopāya | āvahantī vitanvānā ||1||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यः छन्दसाम् ऋषभः विश्वरूपः। छन्दोभ्यः अधि अमृतात् संबभूव। सः मे इन्द्रः मेधया स्पृणोतु। अमृतस्य देव धारणः भूयासम्। शरीरम् मे वि-चर्षणम्। जिह्वा मे मधु-मत्तमा। कर्णाभ्याम् भूरि वि-श्रुवम्। ब्रह्मणः कोशः असि मेधया पिहितः श्रुतम् मे गोपाय। आ-वहन्ती वि-तन्वाना।।1।।</div><div class="vig-iast">yaḥ chandasām ṛṣabhaḥ viśvarūpaḥ | chandobhyaḥ adhi amṛtāt saṃbabhūva | saḥ me indraḥ medhayā spṛṇotu | amṛtasya deva dhāraṇaḥ bhūyāsam | śarīram me vi-carṣaṇam | jihvā me madhu-mattamā | karṇābhyām bhūri vi-śruvam | brahmaṇaḥ kośaḥ asi medhayā pihitaḥ śrutam me gopāya | ā-vahantī vi-tanvānā ||1||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यः छन्दसाम् ऋषभः विश्वरूपः अमृतात् अधि छन्दोभ्यः संबभूव । सः इन्द्रः मे मेधया स्पृणोतु । देव, अमृतस्य धारणः भूयासम् । मे शरीरम् विचर्षणम् (भवतु) । मे जिह्वा मधुमत्तमा (भवतु) । कर्णाभ्याम् भूरि विश्रुवम् । (त्वम्) मेधया पिहितः ब्रह्मणः कोशः असि । मे श्रुतम् गोपाय । आवहन्ती वितन्वाना ॥</div><div class="vig-iast">yaḥ chandasām ṛṣabhaḥ viśvarūpaḥ amṛtāt adhi chandobhyaḥ saṃbabhūva | saḥ indraḥ me medhayā spṛṇotu | deva, amṛtasya dhāraṇaḥ bhūyāsam | me śarīram vicarṣaṇam (bhavatu) | me jihvā madhumattamā (bhavatu) | karṇābhyām bhūri viśruvam | (tvam) medhayā pihitaḥ brahmaṇaḥ kośaḥ asi | me śrutam gopāya | āvahantī vitanvānā ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>He who is the bull among the metres, of all forms — from the metres, from the immortal above, he came into being. May that Indra gladden me with wisdom. O god, may I become a bearer of immortality. May my body be keen and fit. May my tongue be sweetest with honey. May I hear much with my ears. Thou art the sheath of Brahman, covered over by (ordinary) wisdom — guard what I have heard. She who brings hither, she who spreads abroad…</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो छंदांमध्ये वृषभ आहे, विश्वरूप आहे — छंदांपासून, अमृतापासून वर तो उत्पन्न झाला. तो इंद्र मला मेधेने (प्रज्ञेने) संतुष्ट करो. हे देवा, मी अमृताचा धारण करणारा होवो. माझे शरीर विचक्षण, योग्य होवो. माझी जिव्हा अत्यंत मधुर होवो. कानांनी मी पुष्कळ ऐको. तू ब्रह्माचा कोश आहेस, (लौकिक) मेधेने झाकलेला — मी जे श्रवण केले त्याचे रक्षण कर. जी आणणारी, जी विस्तार करणारी…</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Śāṅkarabhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>चतुर्थ अनुवाक यश्छन्दसामिति मेधाकामस्य श्रीकामस्य च तत्प्राप्तिसाधनं जपहोमावुच्येते। &quot;स मेन्द्रो मेधया स्पृणोतु&quot; &quot;ततो मे श्रियामावह&quot;इति च लिङ्गदर्शनात्।</p><p>यश्छन्दसां वेदानामृषभ इवर्षभः प्राधान्यात् विश्वरूपः सर्वरूपः सर्ववाग्व्याप्तेः। &quot;तद्यथा शङ्कुना&quot; (छा.उ.2/23/3) इत्यादि श्रुत्यन्तरात्। अत एवर्षभत्वमोङ्कारस्य। ओङ्कारो ह्यत्रोपास्य इति ऋषभादिशब्दैः स्तुतिर्न्याय्यैवोङ्कारस्य। छन्दोभ्यो वेदेभ्यो वेदा ह्यमृतं तस्मादमृतादधिसंबभूव। लोकदेववेदव्याहृतिभ्यः सारिष्ठं जिघृक्षोः प्रजापतेस्तपस्यत ओङ्कारः सारिष्ठत्वेन प्रत्यभादित्यर्थः। न हि नित्यस्योङ्कारस्याञ्जसैवोत्पत्तिः कल्प्यते। स एवंभूत ओङ्कार इन्द्रः सर्वकामेशः परमेश्वरो मा मां मेधया प्रज्ञया स्पृणोतु प्रीणयतु बलयतु वा प्रज्ञाबलं हि प्रार्थ्यते। अमृतस्य अमृतत्वहेतुभूतस्य ब्रह्मज्ञानस्य तदधिकारात्, हे देव धारणो धारयिता भूयासं भवेयम्। किं च शरीरं मे मम विचर्षणं विचक्षणं योग्यमित्येतत्। भूयादिति प्रथमपुरुषविपरिणामः। जिह्वा मे मधुमत्तमा मधुमत्यतिशयेन मधुरभाषिणीत्यर्थः। कर्णाभ्यां श्रोत्राभ्यां भूरि बहु विश्रुवं व्यश्रवं श्रोता भूयासमित्यर्थः। आत्मज्ञानयोग्यः कार्यकरणसंघातोऽस्त्वित्येतद्वाक्यार्थः। मेधा च तदर्थमेव हि प्रार्थ्यते। ब्रह्मणः परमात्मनः कोशोऽसि। असेरिवोपलब्ध्यधिष्ठानत्वात्। त्वं हि ब्रह्मणः प्रतीकः, त्वयि ब्रह्मोपलभ्यते। मेधया लौकिकप्रज्ञया पिहित आच्छादितः स त्वं सामान्यप्रज्ञैरविदिततत्त्व इत्यर्थः। श्रुतं श्रवणपूर्वकमात्मज्ञानादिकं मे गोपाय रक्ष। तत्प्राप्त्यविस्मरणादि कुर्वित्यर्थः। जपार्था एते मन्त्रा मेधाकामस्य। होमार्थास्त्वधुना श्रीकामस्य मन्त्रा उच्यन्ते आवहन्ती आनयन्ती। वितन्वाना विस्तारयन्ती। तनोतेस्तत्कर्मत्वात्। कुर्वाणा निर्वर्तयन्ती, अचीरम् अचिरं क्षिप्रमेव, छान्दसो दीर्घः, चिरं वा कुर्वाणा आत्मनो मम, किमित्याह - वासांसि वस्त्राणि मम गावश्च गाश्चेति यावत्, अन्नपाने च सर्वदा एवमादीनि कुर्वाणा श्रीर्या तां ततो मेधानिर्वर्तनात्परम् आवह आनय। अमेधसो हि श्रीरनर्थायैवेति। किंविशिष्टाम्। लोमशाम् अजाव्यादियुक्ताम् अन्यैश्च पशुभिः संयुक्ताम् आवहेत्यधिकारादोङ्कार एवाभिसंबध्यते। स्वाहा स्वाहाकारो होमार्थमन्त्रान्तज्ञापनार्थः। आयन्तु मामिति व्यवहितेन संबन्धः। ब्रह्मचारिणो विमायन्तु प्रमायन्तु दमायन्तु शमायन्त्वित्यादि।।1-2।।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Fourth anuvāka. &#x27;Yaś chandasām&#x27; — for one who desires intellect and one who desires prosperity, japa and homa are taught as the means to their attainment, as is seen from the indicative marks &#x27;may Indra endow me with intellect&#x27; and &#x27;thence bring me prosperity.&#x27;</p><p>&quot;He who is the bull among the metres&quot; — among the Vedas — is like a bull, a bull by pre-eminence; &quot;of all forms&quot; — of every form, because all speech is pervaded by him. This rests on another śruti text, &quot;as by a peg…&quot; (Chā. U. 2.23.3) and so on. Hence indeed the Oṅkāra possesses bull-hood. Since the Oṅkāra is here the object of meditation, praise of the Oṅkāra by such words as &quot;bull&quot; is indeed fitting. &quot;From the metres&quot; — from the Vedas — for the Vedas are the immortal — &quot;from the immortal above he came into being.&quot; The sense is: to Prajāpati, who was practising austerity desiring to take the most essential part from the worlds, the gods, the Vedas and the vyāhṛtis, the Oṅkāra revealed itself as the most essential. For origination in the direct sense is not conceivable of the eternal Oṅkāra. May that Oṅkāra, such as described — who is Indra, the lord of all desires, the supreme lord — gladden me (mā = mām) with wisdom, with understanding; may he gratify me, or may he strengthen me — for it is strength of wisdom that is prayed for. &quot;Of immortality&quot; — of the knowledge of Brahman, which is the cause of deathlessness, that being the topic here — &quot;O god, may I become the bearer,&quot; the upholder. And &quot;may my body be vicarṣaṇa&quot; — discerning, fit; this is the meaning. &quot;May it be&quot; (bhūyāt) is a change to the third person. &quot;May my tongue be exceedingly honeyed&quot; — i.e., sweet-spoken to the highest degree. &quot;With the ears may I hear much&quot; (viśruvam [vy-aśravam as printed]) — i.e., may I become a hearer who has heard much. The sense of the sentence is: may the aggregate of body and organs be fit for Self-knowledge. And wisdom is prayed for for that very purpose. &quot;Thou art the sheath of Brahman, of the supreme Self&quot; — because, like a sword&#x27;s sheath, thou art the locus of its apprehension. For thou art the symbol of Brahman; in thee Brahman is apprehended. &quot;Covered by wisdom&quot; — covered by ordinary understanding; i.e., thy true nature is unknown to people of common intellect — this is the meaning. &quot;Guard what I have heard&quot; — guard for me the Self-knowledge and the rest that is preceded by hearing; i.e., bring about its attainment, its non-forgetting, and so on. These mantras are for the repetition (japa) of one who desires wisdom. Now are stated the mantras, meant for oblation, of one who desires prosperity (śrī): &quot;she who brings&quot; — she who causes to come; &quot;she who spreads&quot; — she who extends, because the verb tanoti has that as its object. &quot;Accomplishing&quot; — bringing about; &quot;quickly&quot; — acīram means aciram, swiftly indeed, the lengthening being Vedic; or else &quot;taking her time&quot; — accomplishing for myself. What, it is said? Garments — clothes; and cows — i.e., cows; food and drink, and always — accomplishing all such things; that prosperity (śrī) — after the accomplishment of wisdom — bring hither, fetch. For prosperity in one without wisdom is only for harm. Of what description? &quot;The hairy one&quot; — furnished with goats, sheep and the like, and joined with other cattle. By the authority of &quot;bring&quot; (āvaha), it is the Oṅkāra itself that is connected (as the deity addressed). &quot;Svāhā&quot; — the utterance &quot;svāhā&quot; serves to indicate the end of a mantra meant for oblation. &quot;May they come to me&quot; — the connection is with what stands separated (mām being separated from āyantu). &quot;May the brahmacārins come to me, come forth to me, advance to me, come tamed, come calmed,&quot; and so on.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चौथा अनुवाक. &#x27;यश्छन्दसाम्&#x27; — मेधेची इच्छा करणाऱ्यासाठी व श्रियेची इच्छा करणाऱ्यासाठी त्यांच्या प्राप्तीचे साधन म्हणून जप व होम सांगितले जातात; &#x27;स मेन्द्रो मेधया स्पृणोतु&#x27;, &#x27;ततो मे श्रियामावह&#x27; या लिंगदर्शनावरून.</p><p>&quot;जो छंदांचा&quot; — म्हणजे वेदांचा — &quot;वृषभ&quot; — वृषभाप्रमाणे, प्रधानतेमुळे वृषभ; &quot;विश्वरूप&quot; — सर्वरूप, कारण सर्व वाणीने तो व्यापलेला आहे. याला दुसऱ्या श्रुतीचा आधार आहे — &quot;जसे खुंटीने…&quot; (छां. उ. 2.23.3) इत्यादी. म्हणूनच ओंकाराला वृषभत्व आहे. येथे ओंकार हाच उपास्य असल्यामुळे &#x27;वृषभ&#x27; इत्यादी शब्दांनी ओंकाराची स्तुती करणे योग्यच आहे. &quot;छंदांपासून&quot; — वेदांपासून — कारण वेद हेच अमृत — &quot;त्या अमृतापासून वर तो उत्पन्न झाला.&quot; अर्थ असा: लोक, देव, वेद आणि व्याहृती यांच्यापासून सारभूत अंश घेऊ इच्छिणाऱ्या, तप करणाऱ्या प्रजापतीला ओंकार सारभूत म्हणून प्रकट झाला. कारण नित्य असलेल्या ओंकाराची प्रत्यक्ष अर्थाने उत्पत्ती कल्पिता येत नाही. असा वर्णन केलेला तो ओंकार — जो इंद्र, सर्व कामांचा ईश, परमेश्वर — मला (मा = माम्) मेधेने, प्रज्ञेने संतुष्ट करो; मला प्रसन्न करो किंवा बळकट करो — कारण प्रज्ञाबळाचीच प्रार्थना केली जाते. &quot;अमृताचे&quot; — येथे तोच अधिकार असल्यामुळे अमृतत्वाला कारणीभूत असलेल्या ब्रह्मज्ञानाचे — &quot;हे देवा, मी धारण करणारा&quot; — धारणा करणारा &quot;होवो.&quot; आणि &quot;माझे शरीर विचर्षण (होवो)&quot; — विचक्षण, योग्य, असा अर्थ. &#x27;होवो&#x27; (भूयात्) हे प्रथमपुरुषातील रूपांतर आहे. &quot;माझी जिव्हा अत्यंत मधुमती (होवो)&quot; — म्हणजे अत्यंत मधुर बोलणारी, असा अर्थ. &quot;कानांनी पुष्कळ ऐकलेला (असो)&quot; (विश्रुवम् [मूळात व्यश्रवम् असे]) — म्हणजे मी पुष्कळ ऐकणारा श्रोता होवो, असा अर्थ. वाक्याचा अर्थ असा: आत्मज्ञानाला योग्य असा शरीर-इंद्रियांचा समुदाय असो. आणि मेधेची प्रार्थना त्याचसाठी केली जाते. &quot;तू ब्रह्माचा, परमात्म्याचा कोश आहेस&quot; — कारण तलवारीच्या म्यानाप्रमाणे (तू ब्रह्माच्या) उपलब्धीचे अधिष्ठान आहेस. कारण तू ब्रह्माचे प्रतीक आहेस; तुझ्यामध्ये ब्रह्म उपलब्ध होते. &quot;मेधेने झाकलेला&quot; — लौकिक प्रज्ञेने आच्छादलेला; म्हणजे सामान्य बुद्धीच्या लोकांना त्याचे तत्त्व अज्ञात आहे, असा अर्थ. &quot;मी जे ऐकले त्याचे रक्षण कर&quot; — श्रवणपूर्वक आत्मज्ञानादींचे माझे रक्षण कर; म्हणजे त्याची प्राप्ती, त्याचे विस्मरण न होणे इत्यादी घडव, असा अर्थ. हे मंत्र मेधेची इच्छा करणाऱ्याच्या जपासाठी आहेत. आता श्रीची (समृद्धीची) इच्छा करणाऱ्याचे होमासाठीचे मंत्र सांगितले जातात: &quot;आणणारी&quot; — आणून देणारी; &quot;विस्तार करणारी&quot; — विस्तार करणारी, कारण &#x27;तनोति&#x27; या क्रियापदाचे तेच कर्म आहे. &quot;करणारी&quot; — सिद्ध करणारी; &quot;अचीरम्&quot; म्हणजे &quot;अचिरम्&quot;, लवकरच; दीर्घ हा छांदस आहे; किंवा &quot;वेळ घेणारी&quot; — माझ्यासाठी सिद्ध करणारी. काय, असे म्हटले तर — वस्त्रे — कपडे; आणि गायी — म्हणजे गायी; अन्नपान, आणि नेहमी — अशी सर्व कामे करणारी जी श्री, तिला मेधेच्या सिद्धीनंतर आण, घेऊन ये. कारण मेधा नसलेल्याची श्री केवळ अनर्थासाठीच असते. कशी ती? &quot;लोमश&quot; — शेळ्या-मेंढ्या इत्यादींनी युक्त, आणि इतर पशूंनी संयुक्त. &#x27;आण&#x27; (आवह) या अधिकारामुळे ओंकाराचाच (देवता म्हणून) संबंध जोडला जातो. &quot;स्वाहा&quot; — स्वाहाकार हा होमासाठीच्या मंत्राच्या शेवटाची सूचना करण्यासाठी आहे. &quot;माझ्याकडे येवोत&quot; — वेगळे असलेल्याशी संबंध आहे (माम् हे आयन्तु पासून वेगळे असूनही त्याचेच आहे). &quot;ब्रह्मचारी माझ्याकडे येवोत, माझ्याकडे प्रकट होवोत, माझ्याकडे अग्रेसर होवोत, दमन पावून येवोत, शमन पावून येवोत,&quot; इत्यादी.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">छन्दसाम्</span>
+    <span class="word-iast">chandasām</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, genitive plural</span></div>
+  
+  <p class="word-meaning lang-en">of the metres, of the Vedas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>छंदांचा, वेदांचा</p>
+  <div class="word-usage">
+    <div class="deva">छन्दांसि वेदाः उच्यन्ते।</div>
+    <div class="usage-iast">chandāṃsi vedāḥ ucyante।</div>
+    <div class="usage-meaning lang-en">The Vedas are called &#x27;metres&#x27;.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदांना &#x27;छंद&#x27; म्हणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऋषभः</span>
+    <span class="word-iast">ṛṣabhaḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the bull; the best, foremost</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वृषभ; श्रेष्ठ</p>
+  <div class="word-usage">
+    <div class="deva">ऋषभः गवां श्रेष्ठः।</div>
+    <div class="usage-iast">ṛṣabhaḥ gavāṃ śreṣṭhaḥ।</div>
+    <div class="usage-meaning lang-en">The bull is the foremost among cattle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वृषभ हा गुरांमध्ये श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विश्वरूपः</span>
+    <span class="word-iast">viśvarūpaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, nominative singular masculine</span></div>
+  
+  <p class="word-meaning lang-en">of all forms</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विश्वरूप, सर्वरूप</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा विश्वरूपः कथ्यते।</div>
+    <div class="usage-iast">ātmā viśvarūpaḥ kathyate।</div>
+    <div class="usage-meaning lang-en">The Self is described as of all forms.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा विश्वरूप म्हटला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मेधया</span>
+    <span class="word-iast">medhayā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun, instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">with wisdom, with understanding</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मेधेने, प्रज्ञेने</p>
+  <div class="word-usage">
+    <div class="deva">मेधया वेदार्थं जानाति।</div>
+    <div class="usage-iast">medhayā vedārthaṃ jānāti।</div>
+    <div class="usage-meaning lang-en">He knows the meaning of the Veda through wisdom.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मेधेने वेदार्थ जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्पृणोतु</span>
+    <span class="word-iast">spṛṇotu</span>
+  </div>
+  <div><span class="word-grammar">verb, imperative 3rd person singular (√स्पृ)</span></div>
+  
+  <p class="word-meaning lang-en">may he gladden, may he favour</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संतुष्ट करो, प्रसन्न करो</p>
+  <div class="word-usage">
+    <div class="deva">देवः मां स्पृणोतु।</div>
+    <div class="usage-iast">devaḥ māṃ spṛṇotu।</div>
+    <div class="usage-meaning lang-en">May the god gladden me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव मला संतुष्ट करो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धारणः</span>
+    <span class="word-iast">dhāraṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">bearer, upholder</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धारण करणारा</p>
+  <div class="word-usage">
+    <div class="deva">सः कुलस्य धारणः।</div>
+    <div class="usage-iast">saḥ kulasya dhāraṇaḥ।</div>
+    <div class="usage-meaning lang-en">He is the upholder of the family.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कुळाचा धारणकर्ता आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विचर्षणम्</span>
+    <span class="word-iast">vicarṣaṇam</span>
+  </div>
+  <div><span class="word-grammar">adjective, nominative singular neuter</span></div>
+  
+  <p class="word-meaning lang-en">keen, discerning, fit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचक्षण, कार्यक्षम</p>
+  <div class="word-usage">
+    <div class="deva">मनः विचर्षणं भवतु।</div>
+    <div class="usage-iast">manaḥ vicarṣaṇaṃ bhavatu।</div>
+    <div class="usage-meaning lang-en">May the mind be keen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन विचक्षण होवो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मधुमत्तमा</span>
+    <span class="word-iast">madhumattamā</span>
+  </div>
+  <div><span class="word-grammar">adjective, nominative singular feminine (superlative)</span></div>
+  
+  <p class="word-meaning lang-en">sweetest with honey</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत मधुर</p>
+  <div class="word-usage">
+    <div class="deva">वाणी मधुमत्तमा अस्तु।</div>
+    <div class="usage-iast">vāṇī madhumattamā astu।</div>
+    <div class="usage-meaning lang-en">May speech be sweetest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणी अत्यंत मधुर असो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विश्रुवम्</span>
+    <span class="word-iast">viśruvam</span>
+  </div>
+  <div><span class="word-grammar">participle, nominative singular neuter</span></div>
+  
+  <p class="word-meaning lang-en">having heard much</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुष्कळ ऐकलेला</p>
+  <div class="word-usage">
+    <div class="deva">शिष्यः विश्रुवं भवतु।</div>
+    <div class="usage-iast">śiṣyaḥ viśruvaṃ bhavatu।</div>
+    <div class="usage-meaning lang-en">May the pupil be one who has heard much.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्य पुष्कळ ऐकलेला होवो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कोशः</span>
+    <span class="word-iast">kośaḥ</span>
+  </div>
+  <div><span class="word-grammar">masculine noun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">sheath; treasure-chest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोश, म्यान</p>
+  <div class="word-usage">
+    <div class="deva">असिः कोशे तिष्ठति।</div>
+    <div class="usage-iast">asiḥ kośe tiṣṭhati।</div>
+    <div class="usage-meaning lang-en">The sword rests in its sheath.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तलवार म्यानात राहते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रुतम्</span>
+    <span class="word-iast">śrutam</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">what has been heard; sacred learning</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकलेले; श्रुती</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतं रक्षितव्यम्।</div>
+    <div class="usage-iast">śrutaṃ rakṣitavyam।</div>
+    <div class="usage-meaning lang-en">What has been heard must be guarded.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकलेले रक्षिले पाहिजे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This anuvāka joins two desires that belong together: wisdom and the material conditions of a life of learning. Śaṅkara first establishes Oṅkāra as the &#x27;bull of the metres&#x27; — the concentrated essence of all Veda, revealed to Prajāpati as the quintessence drawn from worlds, gods, Vedas and vyāhṛtis. The prayer for a keen body, a sweet tongue and hearing ears is not vanity but instrumentation: the seeker asks that his entire psycho-physical apparatus become fit for Self-knowledge, and then that wisdom itself be guarded against forgetting. Only after wisdom is secured does the mantra dare to pray for prosperity — &#x27;for prosperity in one without wisdom is only for harm&#x27; (amedhaso hi śrīr anarthāyaiva). The sequence is the teaching: first the vessel, then the filling; first medhā, then śrī.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा अनुवाक दोन इच्छा एकत्र जोडतो: ज्ञान आणि अध्ययनाच्या जीवनाच्या भौतिक अटी. शंकर प्रथम ओंकाराला &#x27;छंदांचा वृषभ&#x27; म्हणून स्थापित करतात — सर्व वेदांचे संक्षिप्त सार, लोक, देव, वेद आणि व्याहृती यांतून काढलेला सारभूत अंश म्हणून प्रजापतीला प्रकट झालेला. तीव्र शरीर, मधुर जिव्हा आणि श्रवणक्षम कान यांची प्रार्थना अहंकार नसून साधनसज्जता आहे: साधक आपले संपूर्ण शारीरिक-मानसिक यंत्र आत्मज्ञानाला योग्य व्हावे अशी प्रार्थना करतो, आणि मग त्या ज्ञानाचे विस्मरणापासून रक्षण व्हावे अशी. ज्ञान सुरक्षित झाल्यावरच मंत्र श्रीसाठी प्रार्थना करण्याचे धाडस करतो — &#x27;कारण मेधा नसलेल्याची श्री केवळ अनर्थासाठीच असते.&#x27; क्रम हाच उपदेश आहे: आधी पात्र, मग भरण; आधी मेधा, मग श्री.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Grammatical note</div><div class="lang-en"><div class="trans-label">English</div><p>ऋषभ is used by secondary signification (lakṣaṇā): a bull is the foremost among cattle, so &#x27;the bull of the metres&#x27; means the foremost among the Vedas. Note the sandhi chains in the mantra — यः + छन्दसाम् → यश्छन्दसाम्, and सः + मे + इन्द्रः → स मेन्द्रः — and the chāndasa lengthening in अचीरम् for अचिरम्, which Śaṅkara explicitly flags as Vedic licence.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ऋषभ हा लक्षणेने वापरला आहे: वृषभ हा गुरांमध्ये श्रेष्ठ, म्हणून &#x27;छंदांचा वृषभ&#x27; म्हणजे वेदांमध्ये श्रेष्ठ. मंत्रातील संधीशृंखला लक्षात घ्या — यः + छन्दसाम् → यश्छन्दसाम्, आणि सः + मे + इन्द्रः → स मेन्द्रः — आणि अचिरम् साठी अचीरम् मधील छांदस दीर्घ, ज्याकडे शंकर स्पष्टपणे लक्ष वेधतात.</p></div></div><div class="commentary"><div class="src">Teacher&#x27;s note</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara&#x27;s proof that the Oṅkāra is &#x27;born from the immortal&#x27; without compromising its eternity is a model of Advaitic exegesis: what appears as origination is manifestation (pratyabhāna) — the Oṅkāra &#x27;revealed itself&#x27; (pratyabhāt) to Prajāpati&#x27;s tapas as the quintessence of all essences. Eternity and manifestation are not contraries here; the eternal makes itself available to the seeker&#x27;s effort.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ओंकार &#x27;अमृतापासून उत्पन्न&#x27; झाला तरी त्याचे नित्यत्व बाधित होत नाही, हे शंकरांचे प्रतिपादन अद्वैत व्याख्येचे आदर्श उदाहरण आहे: जी उत्पत्ती वाटते ती अभिव्यक्ती (प्रत्यभान) आहे — सर्व सारांचा सार म्हणून ओंकार प्रजापतीच्या तपाला &#x27;प्रकट झाला&#x27; (प्रत्यभात्). येथे नित्यत्व आणि अभिव्यक्ती परस्परविरोधी नाहीत; नित्य तत्त्व साधकाच्या प्रयत्नाला उपलब्ध होते.</p></div></div><div class="commentary"><div class="src">Contemplative note</div><div class="lang-en"><div class="trans-label">English</div><p>Recite this mantra as a morning inventory: body (fit for the day&#x27;s work), tongue (sweet in speech), ears (open to what deserves hearing). Then add Śaṅkara&#x27;s guard-clause — श्रुतं मे गोपाय, &#x27;guard what I have heard&#x27; — resolving not merely to learn but to retain. The prayer moves from instrument, to retention, to — only at the end — provision.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा मंत्र सकाळची यादी म्हणून म्हणा: शरीर (दिवसाच्या कामाला योग्य), जिव्हा (बोलण्यात मधुर), कान (ऐकण्यायोग्य ते ऐकण्यास खुले). मग शंकरांचा रक्षण-मंत्र जोडा — श्रुतं मे गोपाय, &#x27;मी जे ऐकले त्याचे रक्षण कर&#x27; — फक्त शिकण्याचा नव्हे, तर टिकवण्याचा संकल्प करा. प्रार्थना साधनाकडून धारणेकडे आणि शेवटीच तरतुदीकडे जाते.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-6.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 1.3.4</div></a><a class="next" href="verse-8.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 1.4.2</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Taittirīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">तैत्तिरीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'taittiriya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

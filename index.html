@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taittirīya Upaniṣad — Mantra by Mantra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+.ovibar{height:6px;border-radius:3px;background:var(--accent-soft);margin:.5rem 0 .2rem;overflow:hidden}.ovibar i{display:block;height:100%;background:var(--accent);opacity:.75}/*BAR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> Taittirīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+
+<h1>तैत्तिरीयोपनिषत्</h1>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Taittirīya Upaniṣad — Mantra by Mantra</span><span class="bl-mr lang-mr">तैत्तिरीय उपनिषद — मंत्रानुसार</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Upaniṣad of the three vallīs — 52 study units of the Kṛṣṇa Yajurveda (Taittirīya Āraṇyaka, chapters 7–9): the Śikṣāvallī, on how sacred study is done — sound, junction, Om, conduct, and the teacher&#x27;s convocation address; the Brahmānandavallī, which defines Brahman as truth, knowledge and infinity and climbs to it through the five kośas; and the Bhṛguvallī, where Bhṛgu finds that same Brahman by tapas, asking his father Varuṇa again and again. A slow, unit-by-unit deep dive: Devanagari and IAST, sandhi-vigraha, anvaya, Śaṅkara&#x27;s bhāṣya in full, word-by-word grammar with usage examples, English and Marathi translations, spiritual meaning, and commentaries. The three vallīs are the text&#x27;s own divisions; units are cited by vallī, anuvāka and part (e.g. 2.1.2) throughout, in files numbered 1–52 in sequence.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तीन वल्लींचे उपनिषद — कृष्णयजुर्वेदाचे (तैत्तिरीय आरण्यक, अध्याय 7–9) 52 अभ्यास-एकक: शिक्षावल्ली — पवित्र अभ्यास कसा करावा यावर — ध्वनी, संधी, ओंकार, आचरण, आणि गुरूंचे समावर्तन-भाषण; ब्रह्मानन्दवल्ली — जी ब्रह्माला सत्य, ज्ञान आणि अनन्त म्हणून परिभाषित करते आणि पाच कोशांतून त्यापर्यंत चढते; आणि भृगुवल्ली — जिथे भृगु आपला पिता वरुण याला पुन्हा पुन्हा विचारून तपसाने तेच ब्रह्म शोधतो. संथ, एककागणिक सखोल अभ्यास: देवनागरी आणि IAST, संधी-विग्रह, अन्वय, शंकराचार्यांचे संपूर्ण भाष्य, वापराच्या उदाहरणांसह प्रत्येक शब्दाचे व्याकरण, इंग्रजी आणि मराठी भाषांतरे, आध्यात्मिक अर्थ आणि टीका. तीन वल्ली हे ग्रंथाचेच विभाग आहेत; सर्वत्र एकके वल्ली, अनुवाक व भाग या क्रमाने उद्धृत केली आहेत (उदा. 2.1.2), फायलींत 1–52 या क्रमाने.</p></div>
+<div class="verse-block">
+  <div class="trans-label">Śānti-mantra · शान्तिमन्त्रः</div>
+  <div class="deva verse-deva" style="font-size:1.25rem;line-height:2">ॐ सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै ।<br>तेजस्वि नावधीतमस्तु मा विद्विषावहै ॥ ॐ शान्तिः शान्तिः शान्तिः ॥</div>
+  <div class="verse-iast">oṃ saha nāvavatu | saha nau bhunaktu | saha vīryaṃ karavāvahai |<br>tejasvi nāvadhītam astu mā vidviṣāvahai ॥ oṃ śāntiḥ śāntiḥ śāntiḥ ॥</div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Oṃ. May He protect us both (teacher and pupil). May He nourish us both. May we work together with energy and vigour. May our study be luminous; may we never dislike one another. Oṃ. Peace, peace, peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ॐ. त्याने आम्हा दोघांचेही (गुरू आणि शिष्य) रक्षण करावे. त्याने आम्हा दोघांचेही पोषण करावे. आम्ही दोघेही सामर्थ्याने आणि उत्साहाने एकत्र कार्य करू या. आमचा अभ्यास तेजस्वी होवो; आम्ही कधीही एकमेकांचा द्वेष करू नये. ॐ. शांती, शांती, शांती.</p></div></div>
+</div>
+</div>
+<a class="about-card" href="overview.html">
+  <h3><span class="bl-en lang-en">About this Upaniṣad →</span><span class="bl-mr lang-mr">या उपनिषदाविषयी →</span></h3>
+  <p style="margin:0"><span class="lang-en">Where it sits in the Veda (Kṛṣṇa Yajurveda — chapters 7–9 of the Taittirīya Āraṇyaka itself), its two śānti-pāṭhas, why it is a core (mukhya) Upaniṣad, its prose form and its three movements — the discipline of study, the five kośas and the calculus of bliss, and Bhṛgu&#x27;s inquiry by tapas — and its commentaries, headed by Śaṅkara&#x27;s complete bhāṣya and Sureśvara&#x27;s Vārttika.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>हे उपनिषद वेदामध्ये कोठे आहे (कृष्णयजुर्वेद — तैत्तिरीय आरण्यकाचेच अध्याय 7–9), त्याचे दोन शान्तिपाठ, हे मुख्य उपनिषद का आहे, त्याचे गद्यरूप आणि त्याच्या तीन गती — अभ्यासाची शिस्त, पाच कोश आणि आनंदाचे गणित, आणि भृगुची तपसाने केलेली शोधयात्रा — आणि शंकराचार्यांचे संपूर्ण भाष्य व सुरेश्वरांचे वार्तिक यांपासून सुरू होणारी त्याची भाष्यपरंपरा.</span></p>
+</a>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul><li><span class="bl-en lang-en">3 sections and 52 pages, one for each mantra. The longest section is Vallī 1 (23 pages).</span><span class="bl-mr lang-mr">3 विभाग आणि 52 पाने. सर्वांत मोठा विभाग: वल्ली 1 (23 पाने).</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul><li><a href="overview.html"><span class="bl-en lang-en">Overview</span><span class="bl-mr lang-mr">विहंगावलोकन</span></a>: <span class="bl-en lang-en">the text, its place in the Veda, its commentaries and how to read this library.</span><span class="bl-mr lang-mr">ग्रंथ, वेदातील त्याचे स्थान, भाष्ये आणि हे ग्रंथालय कसे वाचावे.</span></li><li><a href="taittiriya-01/index.html"><span class="bl-en lang-en">First section</span><span class="bl-mr lang-mr">पहिला विभाग</span></a>: <span class="bl-en lang-en">Vallī 1: Śikṣāvallī — The Chapter on Study</span><span class="bl-mr lang-mr">वल्ली 1: शिक्षावल्ली — अध्ययनाचा अध्याय</span></li></ul></div>
+<h2 class="catch"><span class="bl-en lang-en">Vallīs</span><span class="bl-mr lang-mr">वल्ली</span></h2>
+
+<a class="ch-card" href="taittiriya-01/index.html">
+  <h3><span class="bl-en lang-en">Vallī 1: Śikṣāvallī — The Chapter on Study</span><span class="bl-mr lang-mr">वल्ली 1: शिक्षावल्ली — अध्ययनाचा अध्याय</span></h3>
+  <div class="deva">शिक्षावल्ली</div>
+  <p class="meta">Śaṁ no mitraḥ; sound and junction, Om, the student&#x27;s duties, and the convocation address · Units 1.1.1–1.12.1 &middot; Mantras 1.1.1–1.12.1 &middot; 23 mantras</p>
+  <div class="ovibar" title="23 pages"><i style="width:100%"></i></div>
+  <p><span class="lang-en">The first vallī teaches how sacred study itself is a discipline of knowledge: the śānti to Vāyu, the science of sound, meditations on the junctions of words and worlds, the worship of Om, the duties of teacher and pupil, and the great parting address — &#x27;speak the truth, practise dharma&#x27; — before the closing peace.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>पहिली वल्ली पवित्र अध्ययन ही स्वतःच ज्ञानाची एक शिस्त कशी आहे हे शिकवते: वायूला केलेली शांति, ध्वनीचे शास्त्र, शब्दांच्या व जगांच्या संगमांवरील ध्याने, ओंकाराची उपासना, आचार्य व शिष्य यांची कर्तव्ये, आणि समारोपाच्या शांतीपूर्वीचे महान निरोप-प्रवचन — &#x27;सत्य बोल, धर्म आचर&#x27;.</span></p>
+</a>
+<a class="ch-card" href="taittiriya-02/index.html">
+  <h3><span class="bl-en lang-en">Vallī 2: Brahmānandavallī — The Bliss of Brahman</span><span class="bl-mr lang-mr">वल्ली 2: ब्रह्मानंदवल्ली — ब्रह्मानंद</span></h3>
+  <div class="deva">ब्रह्मानन्दवल्ली</div>
+  <p class="meta">Satyaṁ jñānam anantaṁ brahma; the five kośas; the calculus of bliss · Units 2.1.1–2.9.1 &middot; Mantras 2.1.1–2.9.1 &middot; 14 mantras</p>
+  <div class="ovibar" title="14 pages"><i style="width:61%"></i></div>
+  <p><span class="lang-en">Under the saha nāvavatu śānti, the second vallī defines Brahman as truth, knowledge, infinity, and then approaches it through the person&#x27;s own layers — food, breath, mind, understanding, bliss — closing with the ascending scale of joys and the words from which speech turns back.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>सह नाववतु या शांतीखाली दुसरी वल्ली ब्रह्माची व्याख्या सत्य, ज्ञान, अनंत अशी करते, आणि मग त्याला माणसाच्या स्वतःच्या थरांतून जवळ करते — अन्न, प्राण, मन, विज्ञान, आनंद — आणि शेवटी आनंदांच्या चढत्या श्रेणीने व ज्यांतून वाणी परत फिरते त्या वचनांनी समारोप करते.</span></p>
+</a>
+<a class="ch-card" href="taittiriya-03/index.html">
+  <h3><span class="bl-en lang-en">Vallī 3: Bhṛguvallī — Bhṛgu&#x27;s Inquiry</span><span class="bl-mr lang-mr">वल्ली 3: भृगुवल्ली — भृगूची जिज्ञासा</span></h3>
+  <div class="deva">भृगुवल्ली</div>
+  <p class="meta">Bhṛgu asks Varuṇa; tapas as the method; from food to bliss; the vow of annam · Units 3.1.1–3.10.6 &middot; Mantras 3.1.1–3.10.6 &middot; 15 mantras</p>
+  <div class="ovibar" title="15 pages"><i style="width:65%"></i></div>
+  <p><span class="lang-en">Bhṛgu approaches his father Varuṇa — &#x27;Teach me Brahman&#x27; — and is sent away each time with one instruction: know by tapas. Five rounds of inquiry climb the same ladder as the kośas, and the vallī ends not in abstraction but in a vow: never revile food, never refuse the guest.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>भृगु आपला पिता वरुणाकडे जातो — &#x27;मला ब्रह्म शिकवा&#x27; — आणि प्रत्येक वेळी एकच उपदेश देऊन परत पाठवला जातो: तपाने जाण. चौकशीच्या पाच फेऱ्या कोशांचीच शिडी चढतात, आणि वल्लीचा समारोप अमूर्ततेत नव्हे तर एका व्रतात होतो: अन्नाची कधीही निंदा करू नका, अतिथीला कधीही नकार देऊ नका.</span></p>
+</a>
+
+<div class="jayjay end deva">॥ ॐ शं नो मित्रः शं वरुणः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Taittirīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">तैत्तिरीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'taittiriya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
