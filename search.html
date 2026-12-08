@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Search every passage and word of the Taittirīya Upaniṣad in Devanagari, IAST, English or Marathi.">
+<title>Search — Taittirīya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+.ovibar{height:6px;border-radius:3px;background:var(--accent-soft);margin:.5rem 0 .2rem;overflow:hidden}.ovibar i{display:block;height:100%;background:var(--accent);opacity:.75}/*BAR-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+
+.sq{width:100%;box-sizing:border-box;font-size:1.1rem;padding:.7rem .9rem;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--ink)}
+#res{list-style:none;padding:0}#res li{padding:.8rem 0;border-bottom:1px solid var(--border)}.sv{margin:.3rem 0;line-height:1.8}.sw{font-size:.92rem;color:var(--muted)}#more{margin:1rem 0;padding:.5rem 1rem}</style></head>
+<body data-lang="both" data-key="taittiriya-lang"><div class="wrap">
+<div class="apphead"><a class="brand" href="index.html"><span>&#x0950;</span> <span>Taittirīya Upaniṣad</span></a>
+<div class="langset" role="group" aria-label="Language"><button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button></div></div>
+<h1><span class="bl-en lang-en">Search by word</span><span class="bl-mr lang-mr">शब्द शोध</span></h1>
+<input class="sq" id="q" type="search" autocomplete="off" aria-label="Search" placeholder="प्राण · prana · breath · मन">
+<p class="meta" id="st" aria-live="polite"></p><ul id="res"></ul><button type="button" id="more" hidden>Show more · आणखी</button>
+<p class="meta"><a href="https://modhare88.github.io/">All libraries · सर्व ग्रंथ</a></p>
+</div><script src="search-data.js"></script><script>function N(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[‌‍]/g,'')
+.replace(/[^a-z0-9ऀ-ॣॱ-ॿ]+/g,' ').replace(/sh/g,'s').replace(/ch/g,'c').replace(/ri/g,'r').replace(/([aeiou])\1/g,'$1').replace(/w/g,'v').trim()}
+/* stem: drop a final visarga / anusvara / virama so a typed stem and an inflected form meet */
+function Q(s){return N(s).split(' ').filter(Boolean).map(function(w){return w.replace(/[ंः्]$/,'')})}
+/* 3 exact word, 2 word starts with, 1 inside a compound (Sanskrit only), 0 none */
+function score(hay,w,inside){var h=' '+hay+' ';if(h.indexOf(' '+w+' ')>-1)return 3;if(h.indexOf(' '+w)>-1)return 2;return inside&&w.length>3&&h.indexOf(w)>-1?1:0}
+(function(){var b=document.body,KEY=b.getAttribute('data-key'),q=document.getElementById('q'),ul=document.getElementById('res'),st=document.getElementById('st'),more=document.getElementById('more'),shown=30,hits=[];
+function setL(l){b.setAttribute('data-lang',l);document.querySelectorAll('[data-setlang]').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-setlang')===l)})}
+document.querySelectorAll('[data-setlang]').forEach(function(x){x.addEventListener('click',function(){var l=x.getAttribute('data-setlang');setL(l);try{localStorage.setItem(KEY,l)}catch(e){}})});
+try{var l=localStorage.getItem(KEY);if(l)setL(l)}catch(e){}
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+var D=window.SEARCH_DATA;
+D.forEach(function(v){v.w.forEach(function(w){w._s=N(w[0]+' '+w[1]+' '+w[4]);w._m=N(w[2]+' '+w[3])});v._s=N(v.d+' '+v.i);v._m=N(v.en+' '+v.mr)});
+function run(){var ws=Q(q.value);shown=30;hits=[];
+if(!ws.length||ws.join('').length<2){ul.innerHTML='';st.textContent='';more.hidden=true;return}
+D.forEach(function(v,n){var total=0,wm=[],seen={},all=ws.every(function(w){var best=Math.max(score(v._s,w,true),score(v._m,w,false));
+v.w.forEach(function(x,k){var s=Math.max(score(x._s,w,true),score(x._m,w,false));if(s){best=Math.max(best,s);if(!seen[k]){seen[k]=1;wm.push([s,x])}}});total+=best;return best>0});
+if(all)hits.push({v:v,s:total,n:n,w:wm.sort(function(a,c){return c[0]-a[0]}).slice(0,4)})});
+hits.sort(function(a,c){return c.s-a.s||a.n-c.n});draw()}
+function draw(){st.textContent=hits.length+(hits.length===1?' passage':' passages')+' · '+hits.length+' ठिकाणी';
+ul.innerHTML=hits.slice(0,shown).map(function(h){var v=h.v;return '<li><a href="'+esc(v.u)+'"><b>'+esc(v.r)+'</b></a><div class="deva sv">'+esc(v.d.length>220?v.d.slice(0,220)+'…':v.d)+'</div>'+
+h.w.map(function(m){var x=m[1];return '<div class="sw"><span class="deva">'+esc(x[0])+'</span> <i>'+esc(x[1])+'</i> <span class="lang-en">— '+esc(x[2])+'</span> <span class="lang-mr">— '+esc(x[3])+'</span></div>'}).join('')+'</li>'}).join('')||'<li>Nothing found. Try a shorter stem · काहीही सापडले नाही.</li>';
+more.hidden=hits.length<=shown}
+more.addEventListener('click',function(){shown+=60;draw()});
+var t;q.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){run();history.replaceState(null,'',q.value?'?q='+encodeURIComponent(q.value):location.pathname)},180)});
+q.value=new URLSearchParams(location.search).get('q')||'';run()})();
+</script></body></html>
